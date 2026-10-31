@@ -49,7 +49,6 @@ export const stats: CardData = {
   figure: { amount: n(145470), currency: false, label: "Homebrew installs, 12 months" },
   stats: [
     { value: n(12422531), label: "Downloads, latest 100 releases" },
-    { value: n(42971), label: "GitHub stars" },
     { value: "2026-10-25", label: "Latest release" },
     { value: "MIT", label: "License" },
   ],
@@ -58,7 +57,6 @@ export const stats: CardData = {
   receipts: [
     { what: "Homebrew installs, 12 months", value: n(145470), source: BREW_365, field: "stats", fetched: FETCHED },
     { what: "Downloads, latest 100 releases", value: n(12422531), source: "api.github.com/repos/exelban/stats/releases", field: "sum of assets[].download_count", fetched: FETCHED },
-    { what: "GitHub stars", value: n(42971), source: "api.github.com/repos/exelban/stats", field: "stargazers_count", fetched: FETCHED },
     { what: "Latest release", value: "2026-10-25", source: "api.github.com/repos/exelban/stats/releases", field: "published_at", fetched: FETCHED },
     { what: "License", value: "MIT", source: "api.github.com/repos/exelban/stats", field: "license.spdx_id", fetched: FETCHED },
     { what: "On GitHub since", value: "2019", source: "api.github.com/repos/exelban/stats", field: "created_at 2019-05-29", fetched: FETCHED },

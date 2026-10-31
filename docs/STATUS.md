@@ -15,6 +15,7 @@
   - The stamp reads "On GitHub since <repo created year>" because no first-release year is on file. The spec wants "Deploying since <first release year>"; Slice 2 has the data.
   - The medallion is an engraved monogram (no app icons in the repo yet).
   - The tier on each fixture is a material preview, not computed. Slice 2 computes it.
+- **Legibility fix (19:20, Neeraj: "Send the fixes"):** every card figure now uses Bodoni at optical size 11 (stat values at weight 600), so at 40% scale "145,470" no longer reads "115.170" and "34" no longer reads "31". Front labels have a 9 to 10px floor at 390px. To fit, Stats' front dropped "GitHub stars" (3 stats). The back face and microtext keep their small sizes.
 - **Next action:** Slice 1, the Unshipped card (BUILD-PLAN.md): import prompt, JSON schema + validator, cause of death, builder type, hide titles, OG image and PNG download. It reuses `Card` with `tier="unminted"`.
 
 ## 2026-10-31 18:40 ET — Max session (Claude Code, "Unshipped project brainstorming")
