@@ -1,0 +1,62 @@
+{
+ "resultCount": 3,
+ "results": [
+  {
+   "trackName": "Things 3",
+   "bundleId": "com.culturedcode.ThingsMac",
+   "kind": "mac-software",
+   "version": "3.24.1",
+   "currentVersionReleaseDate": "2026-09-30T08:30:21Z",
+   "releaseDate": "2017-05-18T16:42:04Z",
+   "price": 49.99,
+   "formattedPrice": "$49.99",
+   "currency": "USD",
+   "averageUserRating": 0,
+   "userRatingCount": 0,
+   "artistName": "Cultured Code GmbH & Co. KG",
+   "sellerName": "Cultured Code GmbH & Co. KG",
+   "primaryGenreName": "Productivity",
+   "trackViewUrl": "https://apps.apple.com/us/app/things-3/id904280696?mt=12&uo=4",
+   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c6/39/5a/c6395aaf-c266-182a-15d6-e3b85f3c7b11/AppIcon-0-0-85-220-0-0-6-0-2x.png/512x512bb.png",
+   "minimumOsVersion": "13.3"
+  },
+  {
+   "trackName": "Todoist: To-Do List & Calendar",
+   "bundleId": "com.todoist.mac.Todoist",
+   "kind": "mac-software",
+   "version": "9.31.0",
+   "currentVersionReleaseDate": "2026-10-04T21:11:45Z",
+   "releaseDate": "2012-12-16T17:29:28Z",
+   "price": 0.0,
+   "formattedPrice": "Free",
+   "currency": "USD",
+   "averageUserRating": 0,
+   "userRatingCount": 0,
+   "artistName": "Todoist Inc.",
+   "sellerName": "Todoist Inc.",
+   "primaryGenreName": "Productivity",
+   "trackViewUrl": "https://apps.apple.com/us/app/todoist-to-do-list-calendar/id585829637?mt=12&uo=4",
+   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/c7/98/ffc79858-8e92-24b8-c1d4-1810e91093eb/AppIcon-0-0-85-220-0-0-6-0-2x.png/512x512bb.png",
+   "minimumOsVersion": "12.0"
+  },
+  {
+   "trackName": "TickTick:To-Do List, Calendar",
+   "bundleId": "com.TickTick.task.mac",
+   "kind": "mac-software",
+   "version": "8.2.41",
+   "currentVersionReleaseDate": "2026-10-25T01:49:25Z",
+   "releaseDate": "2016-03-04T06:37:31Z",
+   "price": 0.0,
+   "formattedPrice": "Free",
+   "currency": "USD",
+   "averageUserRating": 0,
+   "userRatingCount": 0,
+   "artistName": "Appest Limited",
+   "sellerName": "Appest Limited",
+   "primaryGenreName": "Productivity",
+   "trackViewUrl": "https://apps.apple.com/us/app/ticktick-to-do-list-calendar/id966085870?mt=12&uo=4",
+   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/b7/71/bab771ac-36e2-566a-3603-329269d26535/AppIcon-0-0-85-220-0-0-6-0-2x.png/512x512bb.png",
+   "minimumOsVersion": "12.0"
+  }
+ ]
+}

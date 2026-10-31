@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "deployership",
+      "runtimeExecutable": "/opt/homebrew/bin/npx",
+      "runtimeArgs": ["next", "dev", "--webpack", "-p", "3107"],
+      "env": { "PATH": "/opt/homebrew/bin:/usr/bin:/bin" },
+      "port": 3107
+    }
+  ]
+}

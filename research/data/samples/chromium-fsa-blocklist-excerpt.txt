@@ -1,0 +1,15 @@
+# Source: https://chromium.googlesource.com/chromium/src/+/refs/heads/main/chrome/browser/file_system_access/chrome_file_system_access_permission_context.cc (fetched 2026-10-30)
+410:// firmlinks map system directories (e.g., "/Users", "/Applications",
+411-// "/Library") between the two volumes without modifying standard POSIX
+412-// `realpath` representations. Stripping this prefix allows blocklist rules
+--
+605:      // Block access to the user's Applications directory.
+606-      BlockPath::CreateRelative(base::DIR_HOME,
+607:                                FILE_PATH_LITERAL("Applications"),
+608-                                BlockType::kBlockAllChildren),
+609:      // Block access to the root Applications directory.
+610:      BlockPath::CreateAbsolute(FILE_PATH_LITERAL("/Applications"),
+611-                                BlockType::kBlockAllChildren),
+612:      BlockPath::CreateRelative(base::DIR_HOME, FILE_PATH_LITERAL("Library"),
+613-                                BlockType::kBlockAllChildren),
+614-      // Allow access to other cloud files, such as Google Drive.

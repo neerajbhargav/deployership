@@ -1,0 +1,27 @@
+{
+ "token": "handy",
+ "name": [
+  "Handy"
+ ],
+ "desc": "Speech to text application",
+ "homepage": "https://handy.computer/",
+ "url": "https://github.com/cjpais/Handy/releases/download/v0.9.8/Handy_0.9.8_aarch64.dmg",
+ "version": "0.9.8",
+ "analytics": {
+  "install": {
+   "30d": {
+    "handy": 3431
+   },
+   "90d": {
+    "handy": 6595
+   },
+   "365d": {
+    "handy": 16082
+   }
+  }
+ },
+ "auto_updates": true,
+ "deprecated": false,
+ "disabled": false,
+ "generated_date": "2026-10-31"
+}

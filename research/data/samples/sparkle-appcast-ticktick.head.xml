@@ -1,0 +1,25 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>TickTick</title>
+        <item>
+            <title>8.2.41</title>
+            <gatedLaunch>true</gatedLaunch>
+            <pubDate>Fri, 23 Oct 2026 07:38:28 +0000</pubDate>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+
+            <enclosure url="https://ticktick.com/static/getApp/download?type=mac" sparkle:version="925" sparkle:shortVersionString="8.2.41" type="application/octet-stream" sparkle:edSignature="Y2JSntwhVaWHQ7L3jKoNDemSghDopkJh5a9LoCGkXSVCFSR1H1/+IlvzrLv2zNx3CPiJEvXUefHwWyxvU9YaBQ==" length="103770818"/>
+            <description xml:lang="en">
+                <![CDATA[
+                    <div>
+                        <p>
+                            Improved Eisenhower Matrix:<br>- Multiple Matrix Views: You can now create multiple views and easily switch between work and personal tasks. Go to Eisenhower Matrix and select "Manage View" in the top-right corner to add a new view.<br>- Assignee Filter: Filter tasks assigned to you in shared lists through matrix rules to focus on your priorities.<br><br>Regular updates will be made to offer you an ever more smooth and stable journey at TickTick. <br><br>To follow what’s new, discover tips, or leave us a feedback, let’s chat on Facebook & Instagram @TickTickApp, Twitter @TickTick, or Reddit r/ticktick.
+                        </p>
+                    </div>
+                ]]>
+            </description>
+            <description xml:lang="zh">
+                <![CDATA[
+                    <div>
+                        <p>
+                           优化四象限体验：<br>- 支持多个四象限视图：现在可以创建多个视图，在工作、生活等场景之间灵活切换。前往“四象限”，点击右上角“管理视图”即可添加。<br>- 支持筛选指派人：在象限规则中筛选共享清单里指派给我的任务，方便聚焦重点、合理安排优先级。<br><br>感谢您使用滴答清单！为了让您获得更加理想的体验，我们会定期更新应用，提升稳定性和流畅性。<br><br>若您觉得滴答好用，给我们点个赞吧，您的5星好评是对我们的莫大鼓励。我们会仔细阅读每一条评论并在今后的版本规划中认真参考您的建议，如您遇到任何问题，或需要进一步的协助，请发送邮件至 [support@di

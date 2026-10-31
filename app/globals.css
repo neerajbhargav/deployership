@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/* next/font sets --font-serif, --font-sans, --font-mono on <html>. */
+@theme inline {
+  --font-display: var(--font-serif);
+  --font-body: var(--font-sans);
+  --color-page: var(--page);
+  --color-ink: var(--ink-page);
+  --color-ink-2: var(--ink-page-2);
+  --color-line: var(--line);
+}
+
+:root {
+  color-scheme: light dark;
+  --page: #e8e8e5;
+  --ink-page: #1d1e20;
+  --ink-page-2: #5f6165;
+  --line: rgb(29 30 32 / 0.12);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #141517;
+    --ink-page: #e6e5e1;
+    --ink-page-2: #96979a;
+    --line: rgb(230 229 225 / 0.12);
+  }
+}
+
+body {
+  background: var(--page);
+  color: var(--ink-page);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}

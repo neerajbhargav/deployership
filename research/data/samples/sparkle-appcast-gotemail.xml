@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+    <channel>
+        <title>GotEmail Updates</title>
+        <item>
+            <title>0.9.6</title>
+            <pubDate>Fri, 30 Oct 2026 21:27:46 +0300</pubDate>
+            <sparkle:version>45</sparkle:version>
+            <sparkle:shortVersionString>0.9.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h2>GotEmail 0.9.6</h2>
+<ul>
+<li><b>New:</b> Move mail to another account. Move To has Other Accounts, with each account&#x27;s folders: a bank confirmation from any of your accounts can go to the one Bank Transfers folder. The message is copied as it came, read and starred as it was, and only once the other account has it does it go to its own account&#x27;s Trash, so nothing is lost on the way. ⌘Z brings it back. (Not into Outlook accounts yet.)</li>
+<li><b>New:</b> Gmail labels as labels. A Gmail message can have several: Labels → Gmail Labels puts one on or takes it off, and the message stays where it is. Its labels show under the subject, and labels are marked with a tag in the sidebar and in Move To, apart from folders.</li>
+<li><b>New:</b> Search Folders… at the top of every Move To menu: type a few letters of a folder or an account&#x27;s name instead of scrolling a long list. Folders in Move To are nested as in the sidebar.</li>
+<li><b>New:</b> Gmail&#x27;s own search words in ⌘K: label:invoices before:2026/01/01 has:attachment, from: and to: work as they do on Gmail (accounts signed in with Google).</li>
+<li><b>New:</b> Message totals: Settings → Appearance → Sidebar shows how many messages the standard folders and your pinned folders hold, beside their unread (12/1,204).</li>
+<li><b>New:</b> Reorder the accounts in the rail: drag one onto another, or right-click for Move Up and Move Down.</li>
+<li><b>New:</b> A round arrow at the bottom of a long conversation takes you back to its start.</li>
+<li><b>New:</b> ⌘Z and ⇧⌘Z undo and redo what you did to your mail anywhere in the window, also after clicking into a message.</li>
+<li><b>Changed:</b> Conversations show the newest message first. Settings → Reading changes it back.</li>
+<li><b>Changed:</b> Tooltips name each button&#x27;s shortcut as Settings → Shortcuts has it, in the Gmail and Custom schemes too: Move To, Search, Search Everywhere, the sidebar, Send Later.</li>
+<li><b>Changed:</b> Trash no longer shows a number by it: it was its unread mail, which waits for no one (it said 480 where Gmail said 155).</li>
+<li><b>Changed:</b> The sidebar stays smooth with hundreds of folders: each folder&#x27;s number is counted once per change instead of over all your mail.</li>
+<li><b>Changed:</b> With Sender pictures off, the notch&#x27;s previews leave them out too.</li>
+<li><b>Fixed:</b> An account whose sign-in failed once could stay stuck until a restart with “Authentication required before creating a named connection”. It signs in again by itself, and a refused password says the server&#x27;s reason with a link to the provider&#x27;s app passwords.</li>
+<li><b>Fixed:</b> A full swipe to the left did the last button you chose instead of the first.</li>
+<li><b>Fixed:</b> A reply sent just as GotEmail was being closed could go out without its copy in Sent, so it never showed in its thread.</li>
+<li><b>Fixed:</b> The quick reply now keeps the line you&#x27;re typing in sight past its last line.</li>
+<li><b>Fixed:</b> “All Emoji &amp; Symbols…” in the quick reply closed as soon as it opened.</li>
+<li><b>Fixed:</b> Dictation stopped with some external displays&#x27; microphones, saying the keyboard&#x27;s language wasn&#x27;t supported.</li>
+<li><b>Fixed:</b> A Gmail label renamed or deleted elsewhere showed an “Unknown Mailbox” error; it now leaves the sidebar.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://gotemail.net/download/GotEmail-0.9.6.dmg"
+                sparkle:edSignature="wc4zqNCYXVJgLPVKltzGM2n7+eRUIiU5vBNQ8haDxUwbuGH1mk9zRAHIE71e5roW8vOY73QolvQgnOUYuEW9AQ=="
+                length="24923051"
+                type="application/octet-stream"/>
+        </item>
+    </channel>
+</rss>

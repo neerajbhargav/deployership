@@ -1,0 +1,233 @@
+[
+ {
+  "disable_reason": null,
+  "deprecation_date": null,
+  "token": "feather",
+  "deprecation_reason": null,
+  "version": "2.8.1",
+  "disabled": false,
+  "full_token": "feather",
+  "desc": "Monero desktop wallet",
+  "disable_date": null,
+  "deprecated": false,
+  "name": [
+   "Feather"
+  ],
+  "sha256": "a35f19be74ca59bad96f7331d3ca8e4f56ec47e82c193f5fc50ddbebce017233",
+  "tap": "homebrew/cask",
+  "artifacts": [
+   {
+    "app": [
+     "Feather.app"
+    ],
+    "target": "/Applications/Feather.app"
+   },
+   {
+    "zap": [
+     {
+      "trash": "~/Library/Application Support/FeatherWallet"
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/feather-wallet/feather/releases/download/2.8.1/feather-2.8.1-mac-arm64.zip",
+  "homepage": "https://featherwallet.org/",
+  "auto_updates": null
+ },
+ {
+  "disable_reason": null,
+  "deprecation_date": null,
+  "token": "handy",
+  "deprecation_reason": null,
+  "version": "0.9.8",
+  "disabled": false,
+  "full_token": "handy",
+  "desc": "Speech to text application",
+  "disable_date": null,
+  "deprecated": false,
+  "name": [
+   "Handy"
+  ],
+  "sha256": "81ac05aaaf4fafa62826bb40c5cf0bc0c813fb6fc8255497480e762620779417",
+  "tap": "homebrew/cask",
+  "artifacts": [
+   {
+    "app": [
+     "Handy.app"
+    ],
+    "target": "/Applications/Handy.app"
+   },
+   {
+    "zap": [
+     {
+      "trash": [
+       "~/Library/Application Support/com.pais.handy",
+       "~/Library/Caches/com.pais.handy",
+       "~/Library/LaunchAgents/Handy.plist",
+       "~/Library/WebKit/com.pais.handy"
+      ]
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/cjpais/Handy/releases/download/v0.9.8/Handy_0.9.8_aarch64.dmg",
+  "homepage": "https://handy.computer/",
+  "auto_updates": true
+ },
+ {
+  "disable_reason": "requires a signed download URL, which is not supported by Homebrew",
+  "deprecation_date": null,
+  "token": "muse",
+  "deprecation_reason": null,
+  "version": "4.0",
+  "disabled": true,
+  "full_token": "muse",
+  "desc": "AI assistant for managing tasks, projects, and long-term goals",
+  "disable_date": "2026-10-01",
+  "deprecated": false,
+  "name": [
+   "Muse"
+  ],
+  "sha256": "no_check",
+  "tap": "homebrew/cask",
+  "artifacts": [
+   {
+    "uninstall": [
+     {
+      "quit": "com.meta.endo"
+     }
+    ]
+   },
+   {
+    "app": [
+     "Muse.app"
+    ],
+    "target": "/Applications/Muse.app"
+   },
+   {
+    "zap": [
+     {
+      "trash": [
+       "~/Library/Application Support/com.meta.endo",
+       "~/Library/Caches/com.meta.endo",
+       "~/Library/HTTPStorages/com.meta.endo",
+       "~/Library/Preferences/com.meta.endo.plist",
+       "~/Library/WebKit/com.meta.endo"
+      ]
+     }
+    ]
+   }
+  ],
+  "url": "https://muse.ai/api/hatch/app-download/mac",
+  "homepage": "https://muse.ai/",
+  "auto_updates": true
+ },
+ {
+  "disable_reason": null,
+  "deprecation_date": null,
+  "token": "obsidian",
+  "deprecation_reason": null,
+  "version": "1.14.5",
+  "disabled": false,
+  "full_token": "obsidian",
+  "desc": "Knowledge base that works on top of a local folder of plain text Markdown files",
+  "disable_date": null,
+  "deprecated": false,
+  "name": [
+   "Obsidian"
+  ],
+  "sha256": "be79e6410d80fa705218aa4e8cb24ce8418cf16e13be4036227a5659b1f6aab2",
+  "tap": "homebrew/cask",
+  "artifacts": [
+   {
+    "app": [
+     "Obsidian.app"
+    ],
+    "target": "/Applications/Obsidian.app"
+   },
+   {
+    "binary": [
+     "$APPDIR/Obsidian.app/Contents/MacOS/obsidian-cli",
+     {
+      "target": "obsidian"
+     }
+    ],
+    "target": "$HOMEBREW_PREFIX/bin/obsidian"
+   },
+   {
+    "zap": [
+     {
+      "trash": [
+       "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/md.obsidian.sfl*",
+       "~/Library/Application Support/obsidian",
+       "~/Library/Preferences/md.obsidian.plist",
+       "~/Library/Saved Application State/md.obsidian.savedState"
+      ]
+     }
+    ]
+   }
+  ],
+  "url": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.14.5/Obsidian-1.14.5.dmg",
+  "homepage": "https://obsidian.md/",
+  "auto_updates": true
+ },
+ {
+  "disable_reason": null,
+  "deprecation_date": null,
+  "token": "raycast",
+  "deprecation_reason": null,
+  "version": "2.10.1.0",
+  "disabled": false,
+  "full_token": "raycast",
+  "desc": "Control your tools with a few keystrokes",
+  "disable_date": null,
+  "deprecated": false,
+  "name": [
+   "Raycast"
+  ],
+  "sha256": "b634cf2b317f16672b781673495dd790b29530095129df5091bba6c3c7bdbbfd",
+  "tap": "homebrew/cask",
+  "artifacts": [
+   {
+    "uninstall": [
+     {
+      "quit": "com.raycast.macos",
+      "login_item": "Raycast"
+     }
+    ]
+   },
+   {
+    "app": [
+     "Raycast.app"
+    ],
+    "target": "/Applications/Raycast.app"
+   },
+   {
+    "zap": [
+     {
+      "trash": [
+       "~/.config/raycast",
+       "~/Library/Application Scripts/com.raycast.macos.BrowserExtension",
+       "~/Library/Application Scripts/SY64MV22J9.com.raycast.macos.shared",
+       "~/Library/Application Support/.com.raycast.macos.backups",
+       "~/Library/Application Support/com.raycast.macos",
+       "~/Library/Application Support/com.raycast.shared",
+       "~/Library/Caches/com.raycast.macos",
+       "~/Library/Caches/SentryCrash/Raycast",
+       "~/Library/Containers/com.raycast.macos.BrowserExtension",
+       "~/Library/Cookies/com.raycast.macos.binarycookies",
+       "~/Library/Group Containers/SY64MV22J9.com.raycast.macos.shared",
+       "~/Library/HTTPStorages/com.raycast.macos",
+       "~/Library/Logs/com.raycast.macos",
+       "~/Library/Preferences/com.raycast.macos.plist",
+       "~/Library/WebKit/com.raycast.macos"
+      ]
+     }
+    ]
+   }
+  ],
+  "url": "https://x.raycast-releases.com/download?platform=macos&architecture=arm64&version=2.10.1.0",
+  "homepage": "https://raycast.com/",
+  "auto_updates": true
+ }
+]

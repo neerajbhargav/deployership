@@ -1,0 +1,304 @@
+/* Deployership card. Every length is in cqw (1% of the card width) so the card scales as one object. */
+
+@property --x { syntax: "<number>"; inherits: true; initial-value: 0.36; }
+@property --y { syntax: "<number>"; inherits: true; initial-value: 0.3; }
+@property --a { syntax: "<number>"; inherits: true; initial-value: 0; }
+
+.dc-wrap { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 14px; width: 100%; }
+
+.dc {
+  --tilt: 20deg;
+  --r: 3.7cqw; /* ISO card corner: 3.18mm on 85.6mm */
+  position: relative;
+  width: 100%;
+  aspect-ratio: 85.6 / 53.98;
+  container-type: inline-size;
+  perspective: 1600px;
+  cursor: pointer;
+  user-select: none;
+  touch-action: pan-y;
+  -webkit-tap-highlight-color: transparent;
+  transition: --x 0.9s cubic-bezier(0.2, 0.7, 0.2, 1), --y 0.9s cubic-bezier(0.2, 0.7, 0.2, 1), --a 0.9s ease;
+}
+.dc[data-live] { transition-duration: 0.12s, 0.12s, 0.5s; }
+
+.dc-tilt, .dc-flip { position: absolute; inset: 0; transform-style: preserve-3d; }
+.dc-tilt { transform: rotateX(calc((var(--y) - 0.5) * var(--tilt))) rotateY(calc((0.5 - var(--x)) * var(--tilt))); }
+.dc-flip { transition: transform 0.9s cubic-bezier(0.3, 0.7, 0.15, 1); }
+.dc-flip[data-flipped] { transform: rotateY(180deg); }
+
+.dc-face {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--r);
+  overflow: hidden;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  color: var(--ink);
+  box-shadow:
+    inset 0 0.18cqw 0.25cqw rgb(255 255 255 / var(--bevel-hi)),
+    inset 0 -0.2cqw 0.4cqw rgb(0 0 0 / 0.18),
+    0 0.3cqw 0.6cqw rgb(var(--shadow) / var(--shadow-a1, 0.16)),
+    0 2.4cqw 5cqw -1cqw rgb(var(--shadow) / var(--shadow-a2, 0.28));
+}
+.dc-back { transform: rotateY(180deg); }
+
+/* ---------- Tier palettes: m1 shadow, m2 body, m3 highlight; ink is the engraving ---------- */
+.dc {
+  --shadow: 18 20 24;
+  --bevel-hi: 0.45;
+  --grain-o: 0.5;
+  --hi: rgb(255 255 255 / 0.5);
+  --lo: rgb(0 0 0 / 0.22);
+  --rule: rgb(0 0 0 / 0.14);
+  --foil: #c9ccd0, #f7f8f8 18%, #9fa4aa 34%, #eef0f1 52%, #a8adb3 70%, #f4f5f6 86%, #c9ccd0;
+}
+.dc[data-tier="common"] { --m1: #5d5f5d; --m2: #8a8c88; --m3: #c3c4c0; --ink: #343533; --hi: rgb(255 255 255 / 0.28); --lo: rgb(0 0 0 / 0.3); --bevel-hi: 0.3; }
+.dc[data-tier="foil"] { --m1: #9a9ea3; --m2: #c6c9cc; --m3: #f2f3f3; --ink: #4a4e53; }
+.dc[data-tier="holo"] { --m1: #a2a7af; --m2: #cbd0d6; --m3: #f4f6f8; --ink: #474d56; }
+.dc[data-tier="gold"] {
+  --m1: #977544; --m2: #cfae78; --m3: #f6e5bd; --ink: #5c421c; --hue-k: 0.3;
+  --hi: rgb(255 246 220 / 0.5); --lo: rgb(70 45 0 / 0.3); --rule: rgb(70 45 0 / 0.18);
+  --foil: #b8934f, #fbe9b7 18%, #a7843f 34%, #f6dd9c 52%, #9c7a38 70%, #fff0c4 86%, #b8934f;
+}
+.dc[data-tier="secret"] {
+  --m1: #0e0f11; --m2: #222428; --m3: #4c5058; --ink: #a9adb4;
+  --hi: rgb(255 255 255 / 0.07); --lo: rgb(0 0 0 / 0.7); --rule: rgb(255 255 255 / 0.1);
+  --bevel-hi: 0.18; --grain-o: 0.35;
+  --foil: #ff9aa2, #ffd59a 16%, #f6f7a0 32%, #a6f0c0 48%, #9ad8ff 64%, #c5a6ff 80%, #ff9aa2;
+}
+.dc[data-tier="unminted"] {
+  --m1: #d2d0ca; --m2: #d8d6d0; --m3: #dedcd6; --ink: #6f6c65;
+  --hi: rgb(255 255 255 / 0.75); --lo: rgb(0 0 0 / 0.1); --rule: rgb(0 0 0 / 0.08);
+  --bevel-hi: 0.6; --grain-o: 0.22;
+}
+
+/* ---------- Material ---------- */
+.dc-material {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(101deg, var(--m1) 0%, var(--m2) 26%, var(--m3) var(--light), var(--m2) 74%, var(--m1) 100%);
+  filter: hue-rotate(calc(var(--hue) * var(--hue-k, 1)));
+}
+.dc-material::after { content: ""; position: absolute; inset: 0; background: var(--grain) 0 0 / 100% 100%; mix-blend-mode: overlay; opacity: var(--grain-o); }
+.dc[data-tier="unminted"] .dc-material { filter: none; }
+.dc-back .dc-material { filter: hue-rotate(var(--hue)) brightness(0.97) contrast(0.92); }
+
+/* Holo tier: a thin-film pastel wash in the metal, not a rainbow. */
+.dc[data-tier="holo"] .dc-material::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(118deg, #ff8fb0 0%, #7cc8ff 9%, #b49bff 18%, #7cf0c0 27%, #ffd37c 36%, #ff8fb0 45%);
+  background-size: 260% 260%;
+  background-position: calc(var(--x) * 100%) calc(var(--y) * 100%);
+  mix-blend-mode: color;
+  opacity: calc(0.22 + 0.2 * var(--a));
+}
+
+.dc-rosette {
+  position: absolute;
+  width: 40cqw;
+  right: 3cqw;
+  top: 6.5cqw;
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 0.45px;
+  opacity: 0.24;
+}
+.dc[data-tier="secret"] .dc-rosette { opacity: 0.3; }
+.dc-holo {
+  position: absolute;
+  width: 40cqw;
+  aspect-ratio: 1;
+  right: 3cqw;
+  top: 6.5cqw;
+  background: linear-gradient(calc(100deg + var(--x) * 80deg), #ff7a85, #ffc46b, #f0f36b, #6bf0a0, #6bc8ff, #a78bff, #ff7ad9, #ff7a85);
+  background-size: 220% 220%;
+  background-position: calc(var(--x) * 100%) calc(var(--y) * 100%);
+  -webkit-mask: var(--rosette-mask) center / 100% 100% no-repeat;
+  mask: var(--rosette-mask) center / 100% 100% no-repeat;
+  mix-blend-mode: color-dodge;
+  opacity: calc(0.38 + 0.4 * var(--a));
+}
+
+.dc-frame { position: absolute; inset: 2.3cqw; border-radius: 2.1cqw; border: max(0.1cqw, 0.5px) solid var(--rule); pointer-events: none; }
+.dc-frame::after {
+  content: "VERIFIED FROM PUBLIC SOURCES \00B7 HOMEBREW \00B7 GITHUB \00B7 APP STORE \00B7 VERIFIED FROM PUBLIC SOURCES \00B7 HOMEBREW \00B7 GITHUB \00B7 APP STORE";
+  position: absolute;
+  left: 50%;
+  bottom: 0.45cqw;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  font: 500 0.82cqw/1 var(--font-mono);
+  letter-spacing: 0.12em;
+  color: var(--ink);
+  opacity: 0.45;
+}
+.dc[data-tier="unminted"] .dc-frame::after { content: "UNMINTED STOCK \00B7 SHIP IT TO MINT IN METAL \00B7 UNMINTED STOCK \00B7 SHIP IT TO MINT IN METAL"; }
+
+/* ---------- Front layout ---------- */
+.dc-front {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-rows: auto 1fr auto auto;
+  column-gap: 3cqw;
+  padding: 5.4cqw 6.4cqw 4.7cqw;
+}
+.dc-front > :not(.dc-material, .dc-rosette, .dc-holo, .dc-frame, .dc-seal, .dc-sheen, .dc-glare) { position: relative; }
+
+/* Engraved: a touch darker than the metal, lit from above. */
+.dc-cut { text-shadow: 0 0.09cqw 0 var(--hi), 0 -0.09cqw 0 var(--lo); }
+
+.dc-corner {
+  font: 500 max(1.4cqw, 6px)/1 var(--font-mono);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  opacity: 0.85;
+  text-shadow: 0 0.08cqw 0 var(--hi);
+}
+.dc-tl { grid-area: 1 / 1; }
+.dc-tr { grid-area: 1 / 2; justify-self: end; font-variant-numeric: tabular-nums; }
+.dc-bl { grid-area: 4 / 1; align-self: end; }
+.dc-br { grid-area: 4 / 2; justify-self: end; align-self: end; }
+
+.dc-id { grid-area: 2 / 1; align-self: center; display: flex; align-items: center; gap: 3.2cqw; min-width: 0; }
+.dc-medal {
+  flex: none;
+  width: 11cqw;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background:
+    repeating-radial-gradient(circle at 50% 50%, rgb(255 255 255 / 0) 0 0.22cqw, rgb(0 0 0 / 0.06) 0.26cqw 0.3cqw),
+    conic-gradient(from 30deg, var(--m3), var(--m1) 12%, var(--m3) 25%, var(--m2) 38%, var(--m3) 50%, var(--m1) 62%, var(--m3) 75%, var(--m2) 88%, var(--m3));
+  box-shadow: inset 0 0.2cqw 0.3cqw var(--hi), inset 0 -0.25cqw 0.4cqw rgb(0 0 0 / 0.25), 0 0 0 0.12cqw var(--rule), 0 0.25cqw 0.5cqw rgb(0 0 0 / 0.12);
+}
+.dc-medal span { font: 500 6cqw/1 var(--font-serif); color: var(--ink); text-shadow: 0 0.1cqw 0 var(--hi), 0 -0.1cqw 0 var(--lo); transform: translateY(-0.2cqw); }
+.dc[data-tier="unminted"] .dc-medal { background: var(--m2); box-shadow: inset 0 0.25cqw 0.5cqw rgb(0 0 0 / 0.12), inset 0 -0.15cqw 0.2cqw var(--hi); }
+
+.dc-names { min-width: 0; }
+.dc-name { margin: 0; font: 500 6.6cqw/0.95 var(--font-serif); letter-spacing: -0.01em; }
+.dc-maker { margin: 1.3cqw 0 0; font: 500 max(2cqw, 8px)/1.2 var(--font-sans); letter-spacing: 0.02em; }
+.dc-line { margin: 0.5cqw 0 0; font: 400 max(1.75cqw, 7px)/1.25 var(--font-sans); opacity: 0.78; }
+
+.dc-figure { grid-area: 2 / 2; align-self: center; text-align: right; padding-top: 1cqw; }
+.dc-amount {
+  font: 500 9.6cqw/0.9 var(--font-serif);
+  font-variant-numeric: lining-nums tabular-nums;
+  letter-spacing: -0.015em;
+}
+.dc-amount:not(.is-money) { font-size: 8.4cqw; }
+.dc-flabel { margin-top: 1.4cqw; font: 500 max(1.7cqw, 7px)/1.2 var(--font-sans); letter-spacing: 0.02em; }
+.dc-fnote { margin-top: 0.5cqw; font: 400 max(1.45cqw, 6px)/1.2 var(--font-mono); opacity: 0.75; }
+.dc[data-tier="secret"] .dc-amount.is-money {
+  background: linear-gradient(calc(100deg + var(--x) * 80deg), #ff8a94, #ffd08a, #f2f48a, #8af2b4, #8ad2ff, #b59bff, #ff8ae0, #ff8a94);
+  background-size: 260% 100%;
+  background-position: calc(var(--x) * 100%) 0;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: none;
+}
+
+.dc-stats { grid-area: 3 / 1 / 4 / 3; margin: 0 17cqw 3.2cqw 0; display: flex; gap: 3.6cqw; }
+.dc-stats > div { display: flex; flex-direction: column-reverse; gap: 0.6cqw; min-width: 0; }
+.dc-stats dd { margin: 0; font: 500 3.3cqw/1 var(--font-serif); font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
+.dc-stats dt { font: 400 max(1.45cqw, 6px)/1.2 var(--font-sans); opacity: 0.8; white-space: nowrap; }
+
+.dc-pipeline { grid-area: 3 / 1 / 4 / 3; margin: 0 16cqw 3.4cqw 0; }
+.dc-bar { display: flex; gap: 0.5cqw; height: 1.5cqw; }
+.dc-bar span { border-radius: 0.4cqw; background: var(--ink); box-shadow: inset 0 0.18cqw 0.3cqw rgb(0 0 0 / 0.25), 0 0.1cqw 0 var(--hi); }
+.dc-bar span:nth-child(1) { opacity: 0.18; }
+.dc-bar span:nth-child(2) { opacity: 0.32; }
+.dc-bar span:nth-child(3) { opacity: 0.5; }
+.dc-bar span:nth-child(4) { opacity: 0.7; }
+.dc-bar span:nth-child(5) { opacity: 0.95; }
+.dc-legend { display: flex; justify-content: space-between; gap: 2cqw; list-style: none; margin: 1.2cqw 0 0; padding: 0; font: 400 max(1.45cqw, 6px)/1.2 var(--font-sans); white-space: nowrap; }
+.dc-legend b { font: 500 2.4cqw/1 var(--font-serif); margin-right: 0.3em; font-variant-numeric: lining-nums; }
+
+/* ---------- Seal: the one place foil appears on metal tiers ---------- */
+.dc-seal {
+  position: absolute;
+  right: 5.4cqw;
+  bottom: 8.6cqw;
+  width: 13cqw;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background:
+    repeating-radial-gradient(circle at 50% 50%, rgb(255 255 255 / 0) 0 0.2cqw, rgb(0 0 0 / 0.07) 0.24cqw 0.28cqw),
+    conic-gradient(from calc(var(--x) * 240deg - 60deg), var(--foil));
+  box-shadow: inset 0 0.2cqw 0.3cqw rgb(255 255 255 / 0.6), inset 0 -0.3cqw 0.5cqw rgb(0 0 0 / 0.25), 0 0.3cqw 0.7cqw rgb(0 0 0 / 0.22);
+}
+.dc-seal svg { width: 100%; height: 100%; display: block; }
+.dc-seal-rim { fill: none; stroke: rgb(0 0 0 / 0.28); stroke-width: 0.8; }
+.dc-seal-text { font: 600 8.2px var(--font-mono); letter-spacing: 0.06em; fill: rgb(0 0 0 / 0.55); }
+.dc-seal-mark { font: 500 26px var(--font-serif); text-anchor: middle; fill: rgb(0 0 0 / 0.5); }
+.dc[data-tier="unminted"] .dc-seal {
+  background: var(--m2);
+  box-shadow: inset 0 0.3cqw 0.6cqw rgb(0 0 0 / 0.12), inset 0 -0.15cqw 0.2cqw var(--hi);
+}
+.dc[data-tier="unminted"] .dc-seal-text, .dc[data-tier="unminted"] .dc-seal-mark { fill: var(--ink); }
+.dc[data-tier="unminted"] .dc-seal-rim { stroke: rgb(0 0 0 / 0.1); }
+
+/* ---------- Light ---------- */
+.dc-sheen, .dc-glare { position: absolute; inset: 0; pointer-events: none; }
+.dc-sheen {
+  background: linear-gradient(112deg, transparent 36%, rgb(255 255 255 / 0.7) 47%, rgb(255 255 255 / 0.15) 52%, transparent 62%);
+  background-size: 280% 280%;
+  background-position: calc(var(--x) * 100%) calc(var(--y) * 100%);
+  mix-blend-mode: soft-light;
+  opacity: calc(0.6 + 0.4 * var(--a));
+}
+.dc-glare {
+  background: radial-gradient(farthest-corner circle at calc(var(--x) * 100%) calc(var(--y) * 100%), rgb(255 255 255 / 0.5), rgb(255 255 255 / 0.1) 32%, rgb(0 0 0 / 0.16) 95%);
+  mix-blend-mode: overlay;
+  opacity: calc(0.45 + 0.4 * var(--a));
+}
+.dc[data-tier="unminted"] .dc-sheen { opacity: 0.18; }
+.dc[data-tier="unminted"] .dc-glare { opacity: calc(0.25 + 0.15 * var(--a)); }
+
+/* ---------- Back: the receipts ---------- */
+.dc-backbody { position: absolute; inset: 0; padding: 4.6cqw 6.4cqw 4.4cqw; display: flex; flex-direction: column; gap: 1.4cqw; }
+.dc-backhead { display: flex; justify-content: space-between; font: 500 max(1.4cqw, 6px)/1 var(--font-mono); letter-spacing: 0.16em; text-transform: uppercase; text-shadow: 0 0.08cqw 0 var(--hi); }
+.dc-receipts { list-style: none; margin: 0; padding: 0; }
+.dc-receipts li { display: grid; grid-template-columns: 1fr auto; column-gap: 2cqw; padding: 0.55cqw 0 0.6cqw; border-top: max(0.1cqw, 0.5px) solid var(--rule); }
+.dc-rwhat { font: 500 max(1.75cqw, 7.5px)/1.25 var(--font-sans); }
+.dc-rval { font: 500 max(1.9cqw, 8px)/1.2 var(--font-serif); font-variant-numeric: lining-nums tabular-nums; }
+.dc-rsrc {
+  grid-column: 1 / -1;
+  font: 400 max(1.3cqw, 6px)/1.3 var(--font-mono);
+  opacity: 0.72;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.dc-method { margin: 0; font: 400 max(1.5cqw, 6.5px)/1.35 var(--font-sans); opacity: 0.85; text-wrap: pretty; }
+.dc-claim { margin-top: auto; align-self: flex-start; font: 500 max(1.6cqw, 7px)/1.2 var(--font-sans); color: inherit; text-underline-offset: 0.3em; text-decoration-thickness: max(0.1cqw, 0.5px); }
+.dc-back .dc-sheen { opacity: calc(0.3 + 0.3 * var(--a)); }
+
+/* ---------- Controls ---------- */
+.dc-button {
+  font: 500 13px/1 var(--font-sans);
+  letter-spacing: 0.02em;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 8px 2px;
+  opacity: 0.7;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 30%, transparent);
+  text-underline-offset: 0.35em;
+}
+.dc-button:hover { opacity: 1; }
+.dc-button:focus-visible, .dc-claim:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; border-radius: 2px; }
+
+@media (prefers-color-scheme: dark) {
+  .dc { --shadow: 0 0 0; --shadow-a1: 0.5; --shadow-a2: 0.7; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dc, .dc-flip { transition: none; }
+}

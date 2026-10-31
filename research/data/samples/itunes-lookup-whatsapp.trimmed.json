@@ -1,0 +1,24 @@
+{
+ "resultCount": 1,
+ "results": [
+  {
+   "trackName": "WhatsApp Messenger",
+   "bundleId": "net.whatsapp.WhatsApp",
+   "kind": "software",
+   "version": "26.42.77",
+   "currentVersionReleaseDate": "2026-10-30T10:26:45Z",
+   "releaseDate": "2009-05-04T02:43:49Z",
+   "price": 0.0,
+   "formattedPrice": "Free",
+   "currency": "USD",
+   "averageUserRating": 4.68297,
+   "userRatingCount": 18871551,
+   "artistName": "WhatsApp Inc.",
+   "sellerName": "WhatsApp Inc.",
+   "primaryGenreName": "Social Networking",
+   "trackViewUrl": "https://apps.apple.com/us/app/whatsapp-messenger/id310633997?uo=4",
+   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/20/fb/af/20fbaf91-8768-faec-4b39-a77c2f77668b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg",
+   "minimumOsVersion": "15.1"
+  }
+ ]
+}

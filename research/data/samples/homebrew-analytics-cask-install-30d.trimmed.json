@@ -1,0 +1,69 @@
+{
+ "category": "cask_install",
+ "total_items": 13818,
+ "start_date": "2026-09-29",
+ "end_date": "2026-10-29",
+ "total_count": 2389473,
+ "items": [
+  {
+   "number": 1,
+   "cask": "codex",
+   "count": "188,584",
+   "percent": "7.89"
+  },
+  {
+   "number": 2,
+   "cask": "android-platform-tools",
+   "count": "71,193",
+   "percent": "2.98"
+  },
+  {
+   "number": 3,
+   "cask": "claude-code",
+   "count": "61,658",
+   "percent": "2.58"
+  },
+  {
+   "number": 4,
+   "cask": "gcloud-cli",
+   "count": "56,776",
+   "percent": "2.38"
+  },
+  {
+   "number": 5,
+   "cask": "android-commandlinetools",
+   "count": "56,624",
+   "percent": "2.37"
+  },
+  {
+   "number": 6,
+   "cask": "libreoffice",
+   "count": "56,446",
+   "percent": "2.36"
+  },
+  {
+   "number": 7,
+   "cask": "azure-cli",
+   "count": "49,043",
+   "percent": "2.05"
+  },
+  {
+   "number": 8,
+   "cask": "docker-desktop",
+   "count": "39,554",
+   "percent": "1.66"
+  },
+  {
+   "number": 9,
+   "cask": "visual-studio-code",
+   "count": "36,716",
+   "percent": "1.54"
+  },
+  {
+   "number": 10,
+   "cask": "blender",
+   "count": "31,606",
+   "percent": "1.32"
+  }
+ ]
+}
