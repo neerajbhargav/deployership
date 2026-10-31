@@ -58,7 +58,7 @@ deployership/
 
 ## Testing
 
-- Unit-test `lib/match.ts` against `research/data/samples/system-profiler-applications.trimmed.json` and the cask catalog sample. Cover: duplicate app names (`firefox.app`), `{target}` artifacts, App Store apps with no cask, renamed apps.
+- Unit-test `lib/match.ts` against a neutral, committed `system_profiler` fixture (same JSON shape as the gitignored `research/private/system-profiler-applications.trimmed.json`) and the cask catalog sample. Cover: duplicate app names (`firefox.app`), `{target}` artifacts, App Store apps with no cask, renamed apps.
 - Unit-test `lib/unshipped.ts` with good, partial and hallucinated-looking JSON (missing dates or chat titles must be dropped).
 - Unit-test tier rules and dollar math on fixed fixtures.
 - Typecheck with `npx tsc --noEmit`. Build with `npx next build --webpack`.

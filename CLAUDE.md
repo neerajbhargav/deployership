@@ -21,7 +21,7 @@ Data already gathered:
 - `research/data/series1-candidates.md|json` — 197 small-builder, open-source Mac apps ranked by Homebrew installs (generated 2026-10-31 by `reference/build_series1_candidates.py`; re-run before launch). Series 1 of the collection is picked from these.
 - `research/private/sample-mac-scan-neeraj.json` — a real scan of Neeraj's Mac, test data for the Your Mac card.
 - `reference/scan_probe.py` — working matcher prototype (app name to Homebrew cask).
-- `reference/unshipped-card-mockup.html` — the original Unshipped card mockup. Layout seed for the Unshipped card. Its "22 got code" is wrong: the idea board says 24 (repo 9 + built 8 + deployed 5 + building 2).
+- `research/private/unshipped-card-mockup.html` (gitignored: it shows real idea names) — the original Unshipped card mockup. Layout seed for the Unshipped card. Its "22 got code" is wrong: the idea board says 24 (repo 9 + built 8 + deployed 5 + building 2).
 - `~/ideas-board` (a separate project, read only) — Neeraj's working pipeline that pulls ideas out of AI chat histories (`scan/extract.py`, `scan/curated.py`). It is the reference for the Unshipped importers.
 
 ## Hard rules

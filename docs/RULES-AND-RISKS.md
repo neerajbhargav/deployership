@@ -12,8 +12,8 @@
 
 ## Before the repo goes public
 - `research/private/` stays gitignored (planning chat, Neeraj's real Mac scans).
-- `research/data/samples/system-profiler-applications.trimmed.json` and DATA-SOURCES.md §4–§6 name apps from Neeraj's own Mac. Decide: keep (low risk) or swap for a neutral sample.
-- `reference/unshipped-card-mockup.html` shows Neeraj's real idea names. Keep only if he is happy for them to be public.
+- Done 2026-10-31 (DECISIONS.md #25): the `system_profiler` sample and the Unshipped mockup moved to `research/private/` and were never committed.
+- DATA-SOURCES.md §4–§6 still name apps from Neeraj's own Mac. Decide: keep (low risk) or swap for neutral examples.
 - Grep for personal details before the first push: `grep -rniE 'stem opt|f-1|visa|landair|job (hunt|search)' --exclude-dir=private .`
 
 ## Risks and mitigations

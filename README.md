@@ -14,7 +14,7 @@ docs/                     decisions, product, build plan, card system, data sour
                           share pipeline, stack, precedents, launch, rules and risks
 research/inspiration/     23 design reference screenshots + INSPIRATION.md + CARD-LIBRARIES.md
 research/precedents/      18 competitor/precedent screenshots (analysis in docs/PRECEDENTS.md)
-research/data/            Series 1 candidates (197 apps) + 12 trimmed real API samples
-research/private/         gitignored: the original planning chat, Neeraj's own Mac scans
-reference/                scan probe + candidate builder scripts, the original Unshipped card mockup
+research/data/            Series 1 candidates (197 apps) + 11 trimmed real API samples
+research/private/         gitignored: the original planning chat, Neeraj's own Mac scans, the Unshipped mockup
+reference/                scan probe + candidate builder scripts
 ```

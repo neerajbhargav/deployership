@@ -21,6 +21,7 @@ Source key: **N** = Neeraj's own words · **A** = Aside's suggestion, kept · **
 | 14 | **Metrics:** Vercel Web Analytics page views + counting X posts that link the site, by hand. No tracking pixels. | R4-Q4 |
 | 15 | Facts, not verdicts; unclaimed cards show public data only; curated drops, no mass tagging; license hygiene. | A, kept |
 | 16 | Folder `~/deployership`, its own git repo. | R4-Q2 (brand updated) |
+| 25 | **The Unshipped mockup (real idea names) and the `system_profiler` sample (apps from Neeraj's Mac) stay out of the repo,** in gitignored `research/private/`. | N, 10-31: "Move them" |
 
 ## Superseded
 - "Proof, not lists" and "Mac first" as the frame (A, 10-30): replaced by the lifecycle (#3). Mac and Homebrew data stay as evidence sources.
