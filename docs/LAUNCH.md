@@ -21,7 +21,7 @@ Attach: his Unshipped card next to one Deployership card, as a short screen reco
 2. Day 0: launch post + site live.
 3. Days 1–12: reveal Series 1 two cards a day, each post tagging that builder by hand ("@cj_pais, your card is ready"). Builders repost; that's the engine. Curated, never automated.
 4. Weekly: a new drop, a data post ("most installed free Mac apps by indie builders this month"), milestone cards for apps that crossed thresholds.
-5. Pledges due Dec 31 produce shipped-or-not cards in early January: a second share wave ("build the one you keep coming back to").
+5. Pledges due Dec 31 produce shipped-or-not cards in early January: a second share wave ("build the one you keep coming back to"). This needs pledges (Slice 4, after launch) live by mid-December (BUILD-PLAN.md "Launch scope").
 6. Seed: reply with cards under big builder accounts' posts about their idea graveyards; Show HN, r/SideProject, r/macapps, Product Hunt.
 
 ## Metric that matters

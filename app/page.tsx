@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Card, { MotionPermission, type Tier } from "@/components/Card";
 import { handy, stats, unshipped } from "@/lib/fixtures";
 
@@ -15,7 +16,9 @@ export default function Page() {
     <main className="mx-auto max-w-[1180px] px-4 pb-24 sm:px-8">
       <header className="flex items-baseline justify-between py-6 text-ink-2">
         <span className="font-display text-[19px] text-ink">Deployership</span>
-        <span className="text-[13px]">Card component</span>
+        <Link href="/unshipped" className="text-[13px] underline decoration-line underline-offset-4">
+          Make your Unshipped card
+        </Link>
       </header>
 
       <section className="mx-auto flex max-w-[660px] flex-col items-center pt-10 pb-24 sm:pt-20">

@@ -73,7 +73,7 @@ for cask in casks:
 - **Endpoints used:**
   - `GET https://api.github.com/repos/{owner}/{repo}` → `stargazers_count, forks_count, open_issues_count, created_at, pushed_at, archived, disabled, license, homepage, topics, owner.login, owner.avatar_url`. Sample: `samples/github-repo-handy.trimmed.json`
   - `GET /repos/{o}/{r}/releases/latest` → `tag_name, published_at, prerelease, assets[].download_count`. Sample: `samples/github-release-latest-handy.trimmed.json`
-  - `GET /repos/{o}/{r}/releases?per_page=100` (paginate with the `Link` header). Sum `assets[].download_count` to get total release downloads. **Handy: 66 releases, 6,192,280 downloads.**
+  - `GET /repos/{o}/{r}/releases?per_page=100` (paginate with the `Link` header). Sum `assets[].download_count` **only for app files** (`reference/downloads.py`, tested on real asset names): installers (.dmg .pkg .exe .msi .deb .rpm .AppImage) plus the file type the Homebrew cask installs (Maccy ships only `Maccy.app.zip`). Never count updater manifests (.json, .xml, .yml), signatures, checksums, `.blockmap`, `.delta`, dSYM debug symbols, or archives the cask doesn't install. **Gotcha (found 2026-10-31):** the all-asset sum inflated Handy from 1,523,624 to 6,224,046, because 4.57M were fetches of the Tauri updater's `latest.json`. App files can still include auto-updates (Maccy's Sparkle appcast points at the same `Maccy.app.zip`), so the card says "release downloads" and the receipt says "installers only; may include auto-updates; not unique users". **Handy: 66 releases, 1,523,624 release downloads (2026-10-31).**
   - `GET /repos/{o}/{r}/languages` → bytes per language. Sample: `samples/github-languages-handy.json`
   - `GET /users/{login}` → `name, followers, twitter_username, avatar_url`. Use it for the maker line on the card.
 - **Rate limits** (https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api):
@@ -171,7 +171,7 @@ Read it with Python `plistlib`, `defaults read "/Applications/X.app/Contents/Inf
   - Also consider dropping i18n JSON (`-x json`).
 - **Built-in LOCOMO:** `scc --locomo` or `--cost-comparison` estimates the **LLM cost to regenerate** the code (tokens, $, hours). scc itself says LOCOMO is "not an industry-standard model … a conversation starter". That's the exact "2016 cost vs 2026 with AI" contrast card, already built in.
 - **Illustrative run (my own Python line count, NOT scc)** on a shallow clone of `cjpais/Handy`: about 51.4K non-comment code lines across 320 files (rs/ts/tsx/css/py/swift/…, vendor/target/node_modules excluded). Organic defaults give **about 150 person-months, about 16.8 months, about 8.9 people, about $1.69M**. Treat this as a rough figure. scc's language-aware counting will differ.
-- **COCOMO II:** the modern successor (Boehm et al.) with scale factors and effort multipliers. It's what academic studies like the HBS "Value of Open Source Software" paper use. Basic COCOMO is enough for a card **if it's labeled "estimate"** and shown as a range (e.g. ±25%).
+- **COCOMO II:** the modern successor (Boehm et al.) with scale factors and effort multipliers. It's what academic studies like the HBS "Value of Open Source Software" paper use. Basic COCOMO is enough for a card **if it's labeled "estimate"**. Show one number, not a ± range: a range needs calibration against projects with known cost first (DECISIONS.md #32).
 - **Server-side:** don't clone repos per request. Precompute for Series 1 apps in a script (clone `--depth 1` → scc json2 → store the result).
 
 ---
@@ -185,7 +185,7 @@ Read it with Python `plistlib`, `defaults read "/Applications/X.app/Contents/Inf
   - Average margin of listed profitable SaaS: 71% (2024 and 2025). Average time on market: 81 days.
   - Buyers anchor on verified historical profit, not forecasts.
 - **TrustMRR verification model:** founders verify revenue by connecting a **read-only Stripe API key** (Marc Lou, https://newsletter.marclou.com/p/i-made-an-app-in-24-hours-and-20-378-the-next-day). TrustMRR listing pages show "Revenue is verified with Stripe API key", and other providers too (e.g. "DodoPayment API key" on the TryMacApps listing: https://trustmrr.com/startup/trymacapps).
-- **Rule:** show a market-value range only when the builder connects a payment provider (Stripe restricted key with read access to charges/balance). Calculate it as trailing-12-month profit × a 3–5x band and label it "estimate, not an appraisal". **Never guess revenue for someone else's app.** Weekend v0 skips this entirely.
+- **Rule (DECISIONS.md #33):** show a market valuation scenario only when the builder connects a payment provider (Stripe restricted key with read access to charges/balance). Stripe gives **revenue, not profit**. Profit needs expenses the builder enters, each with its provenance; otherwise show a clearly labeled revenue-based scenario. The multiple is an assumption, shown as one; never call the result an appraisal. **Never guess revenue for someone else's app.** Ships after launch (#30).
 
 ---
 

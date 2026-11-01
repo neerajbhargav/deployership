@@ -1,0 +1,115 @@
+{
+ "slug": "stats",
+ "cask": "stats",
+ "name": "Stats",
+ "desc": "System monitor for the menu bar",
+ "homepage": "https://github.com/exelban/stats",
+ "repo": "exelban/stats",
+ "maker": {
+  "login": "exelban",
+  "name": "Serhiy Mytrovtsiy",
+  "x": null,
+  "type": "User"
+ },
+ "fetched_at": "2026-11-01T00:28:55Z",
+ "facts": {
+  "installs_365d": {
+   "value": 145686,
+   "source_url": "https://formulae.brew.sh/api/cask/stats.json",
+   "field": "analytics.install.365d.stats",
+   "fetched_at": "2026-11-01T00:28:55Z",
+   "note": "install events, not people"
+  },
+  "installs_90d": {
+   "value": 30778,
+   "source_url": "https://formulae.brew.sh/api/cask/stats.json",
+   "field": "analytics.install.90d.stats",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  },
+  "installs_30d": {
+   "value": 12108,
+   "source_url": "https://formulae.brew.sh/api/cask/stats.json",
+   "field": "analytics.install.30d.stats",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  },
+  "cask_deprecated": {
+   "value": false,
+   "source_url": "https://formulae.brew.sh/api/cask/stats.json",
+   "field": "deprecated or disabled",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  },
+  "stars": {
+   "value": 43000,
+   "source_url": "https://api.github.com/repos/exelban/stats",
+   "field": "stargazers_count",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  },
+  "license": {
+   "value": "MIT",
+   "source_url": "https://api.github.com/repos/exelban/stats",
+   "field": "license.spdx_id",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  },
+  "created_at": {
+   "value": "2019-05-29",
+   "source_url": "https://api.github.com/repos/exelban/stats",
+   "field": "created_at",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  },
+  "pushed_at": {
+   "value": "2026-10-31",
+   "source_url": "https://api.github.com/repos/exelban/stats",
+   "field": "pushed_at",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  },
+  "archived": {
+   "value": false,
+   "source_url": "https://api.github.com/repos/exelban/stats",
+   "field": "archived",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  },
+  "releases": {
+   "value": 100,
+   "source_url": "https://api.github.com/repos/exelban/stats/releases?per_page=100",
+   "field": "count of the 100 releases read; more exist",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  },
+  "release_downloads": {
+   "value": 12442362,
+   "source_url": "https://api.github.com/repos/exelban/stats/releases?per_page=100",
+   "field": "assets[].download_count, app files only, latest 100 releases",
+   "fetched_at": "2026-11-01T00:28:55Z",
+   "note": "installers only; may include auto-updates; not unique users"
+  },
+  "latest_release": {
+   "value": "2026-10-25",
+   "source_url": "https://api.github.com/repos/exelban/stats/releases?per_page=100",
+   "field": "max published_at",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  },
+  "oldest_release_seen": {
+   "value": "2024-09-08",
+   "source_url": "https://api.github.com/repos/exelban/stats/releases?per_page=100",
+   "field": "min published_at of the releases read",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  },
+  "first_release": {
+   "value": null,
+   "source_url": "https://api.github.com/repos/exelban/stats/releases?per_page=100",
+   "field": "min published_at, all releases read",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  },
+  "release_months_12": {
+   "value": 12,
+   "source_url": "https://api.github.com/repos/exelban/stats/releases?per_page=100",
+   "field": "calendar months with a release, of the last 12",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  },
+  "homepage_status": {
+   "value": 200,
+   "source_url": "https://github.com/exelban/stats",
+   "field": "HTTP status (HEAD, then GET)",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  }
+ }
+}

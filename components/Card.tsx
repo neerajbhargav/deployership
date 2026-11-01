@@ -1,12 +1,14 @@
 "use client";
 
 import { useEffect, useId, useMemo, useRef, useState, type CSSProperties } from "react";
+import { TIER_NAME } from "@/lib/evidence";
 import { material } from "@/lib/seed";
 import "./card.css";
 
 export type Tier = "common" | "foil" | "holo" | "gold" | "secret" | "unminted";
+export { TIER_NAME };
 
-export type Receipt = { what: string; value: string; source: string; field: string; fetched: string };
+export type Receipt = { what: string; value: string; source: string; url?: string; field: string; fetched: string };
 
 export type CardData = {
   slug: string;
@@ -16,21 +18,17 @@ export type CardData = {
   figure: { amount: string; currency: boolean; label: string; note?: string };
   stats: { value: string; label: string }[];
   pipeline?: { label: string; count: number }[];
+  /** Short facts above the pipeline. A null value is a hidden title, drawn as a redaction bar. */
+  facts?: { label: string; value: string | null; note?: string }[];
   stamp?: string;
+  /** Who stands behind the numbers, e.g. "Self-reported". Replaces the serial; verified cards leave it out. */
+  provenance?: string;
   fetched: string;
   method?: string;
   receipts: Receipt[];
   claimUrl?: string;
 };
 
-const TIER_NAME: Record<Tier, string> = {
-  common: "Common",
-  foil: "Foil",
-  holo: "Holo",
-  gold: "Gold",
-  secret: "Secret rare",
-  unminted: "Unminted",
-};
 
 const svgUrl = (svg: string) => `url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
 
@@ -136,7 +134,7 @@ export default function Card({ data, tier, className }: { data: CardData; tier: 
       <div ref={ref} className="dc" data-tier={tier} style={style} onClick={() => setFlipped((f) => !f)}>
         <div className="dc-tilt">
           <div className="dc-flip" data-flipped={flipped || undefined}>
-            <section className="dc-face dc-front" aria-hidden={flipped} aria-label={`${data.name} card`}>
+            <section className={`dc-face dc-front ${data.facts ? "has-facts" : ""}`} aria-hidden={flipped} aria-label={`${data.name} card`}>
               <div className="dc-material" />
               {!matte && (
                 <svg className="dc-rosette" viewBox="-52 -52 104 104" aria-hidden>
@@ -152,7 +150,7 @@ export default function Card({ data, tier, className }: { data: CardData; tier: 
               <div className="dc-frame" aria-hidden />
 
               <div className="dc-corner dc-tl">Deployership</div>
-              <div className="dc-corner dc-tr">No. {matte ? "____ ____" : m.serial}</div>
+              <div className="dc-corner dc-tr">{data.provenance ?? `No. ${matte ? "____ ____" : m.serial}`}</div>
 
               <div className="dc-id">
                 <div className="dc-medal" aria-hidden>
@@ -170,6 +168,18 @@ export default function Card({ data, tier, className }: { data: CardData; tier: 
                 <div className="dc-flabel dc-cut">{figure.label}</div>
                 {figure.note && <div className="dc-fnote dc-cut">{figure.note}</div>}
               </div>
+
+              {data.facts && (
+                <dl className="dc-facts">
+                  {data.facts.map((f) => (
+                    <div key={f.label}>
+                      <dt className="dc-cut">{f.label}</dt>
+                      <dd className="dc-cut">{f.value ?? <span className="dc-redact" aria-label="Title hidden" />}</dd>
+                      {f.note && <dd className="dc-fnote-sm dc-cut">{f.note}</dd>}
+                    </div>
+                  ))}
+                </dl>
+              )}
 
               {data.pipeline ? (
                 <div className="dc-pipeline">
@@ -229,7 +239,7 @@ export default function Card({ data, tier, className }: { data: CardData; tier: 
               <div className="dc-backbody">
                 <header className="dc-backhead">
                   <span>Receipts</span>
-                  <span>No. {matte ? "____ ____" : m.serial}</span>
+                  <span>{data.provenance ?? `No. ${matte ? "____ ____" : m.serial}`}</span>
                 </header>
                 <ol className="dc-receipts">
                   {data.receipts.map((r) => (

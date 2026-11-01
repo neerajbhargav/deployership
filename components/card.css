@@ -135,7 +135,7 @@
   color: var(--ink);
   opacity: 0.45;
 }
-.dc[data-tier="unminted"] .dc-frame::after { content: "UNMINTED STOCK \00B7 SHIP IT TO MINT IN METAL \00B7 UNMINTED STOCK \00B7 SHIP IT TO MINT IN METAL"; }
+.dc[data-tier="unminted"] .dc-frame::after { content: "SELF-REPORTED \00B7 UNMINTED STOCK \00B7 SHIP IT TO MINT IN METAL \00B7 SELF-REPORTED \00B7 UNMINTED STOCK \00B7 SHIP IT TO MINT IN METAL"; }
 
 /* ---------- Front layout ---------- */
 .dc-front {
@@ -213,6 +213,19 @@
 .dc-bar span:nth-child(5) { opacity: 0.95; }
 .dc-legend { display: flex; justify-content: space-between; gap: 2cqw; list-style: none; margin: 1.2cqw 0 0; padding: 0; font: 400 max(1.45cqw, 9px)/1.2 var(--font-sans); white-space: nowrap; }
 .dc-legend b { font: 600 max(2.4cqw, 10px)/1 var(--font-serif); margin-right: 0.3em; }
+
+/* Unshipped facts: keep coming back to, cause of death, builder type. */
+.dc-front.has-facts { grid-template-rows: auto 1fr auto auto auto; }
+.has-facts .dc-pipeline { grid-area: 4 / 1 / 5 / 3; margin-bottom: 2.6cqw; }
+.has-facts .dc-bl { grid-area: 5 / 1; }
+.has-facts .dc-br { display: none; } /* the seal sits in this corner and already says it */
+.has-facts .dc-seal { bottom: 3.4cqw; width: 11.5cqw; }
+.dc-facts { grid-area: 3 / 1 / 4 / 3; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3cqw; margin: 0 0 3.4cqw; }
+.dc-facts > div { min-width: 0; }
+.dc-facts dt { font: 400 max(1.45cqw, 9px)/1.2 var(--font-sans); opacity: 0.85; }
+.dc-facts dd { margin: 0.7cqw 0 0; font: 500 max(2.3cqw, 11px)/1.15 var(--font-serif); text-wrap: balance; }
+.dc-facts .dc-fnote-sm { margin-top: 0.5cqw; font: 400 max(1.45cqw, 9px)/1.25 var(--font-sans); opacity: 0.8; text-wrap: pretty; }
+.dc-redact { display: inline-block; width: 13cqw; height: 0.75em; border-radius: 0.2em; background: currentColor; opacity: 0.22; vertical-align: -0.05em; }
 
 /* ---------- Seal: the one place foil appears on metal tiers ---------- */
 .dc-seal {

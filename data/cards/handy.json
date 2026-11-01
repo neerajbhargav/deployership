@@ -1,0 +1,115 @@
+{
+ "slug": "handy",
+ "cask": "handy",
+ "name": "Handy",
+ "desc": "Speech to text application",
+ "homepage": "https://handy.computer/",
+ "repo": "cjpais/Handy",
+ "maker": {
+  "login": "cjpais",
+  "name": "CJ Pais",
+  "x": "cj_pais",
+  "type": "User"
+ },
+ "fetched_at": "2026-11-01T00:28:55Z",
+ "facts": {
+  "installs_365d": {
+   "value": 16422,
+   "source_url": "https://formulae.brew.sh/api/cask/handy.json",
+   "field": "analytics.install.365d.handy",
+   "fetched_at": "2026-11-01T00:28:55Z",
+   "note": "install events, not people"
+  },
+  "installs_90d": {
+   "value": 6717,
+   "source_url": "https://formulae.brew.sh/api/cask/handy.json",
+   "field": "analytics.install.90d.handy",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  },
+  "installs_30d": {
+   "value": 3631,
+   "source_url": "https://formulae.brew.sh/api/cask/handy.json",
+   "field": "analytics.install.30d.handy",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  },
+  "cask_deprecated": {
+   "value": false,
+   "source_url": "https://formulae.brew.sh/api/cask/handy.json",
+   "field": "deprecated or disabled",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  },
+  "stars": {
+   "value": 35905,
+   "source_url": "https://api.github.com/repos/cjpais/Handy",
+   "field": "stargazers_count",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  },
+  "license": {
+   "value": "MIT",
+   "source_url": "https://api.github.com/repos/cjpais/Handy",
+   "field": "license.spdx_id",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  },
+  "created_at": {
+   "value": "2025-02-13",
+   "source_url": "https://api.github.com/repos/cjpais/Handy",
+   "field": "created_at",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  },
+  "pushed_at": {
+   "value": "2026-10-27",
+   "source_url": "https://api.github.com/repos/cjpais/Handy",
+   "field": "pushed_at",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  },
+  "archived": {
+   "value": false,
+   "source_url": "https://api.github.com/repos/cjpais/Handy",
+   "field": "archived",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  },
+  "releases": {
+   "value": 66,
+   "source_url": "https://api.github.com/repos/cjpais/Handy/releases?per_page=100",
+   "field": "count of releases",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  },
+  "release_downloads": {
+   "value": 1523748,
+   "source_url": "https://api.github.com/repos/cjpais/Handy/releases?per_page=100",
+   "field": "assets[].download_count, app files only, latest 66 releases",
+   "fetched_at": "2026-11-01T00:28:55Z",
+   "note": "installers only; may include auto-updates; not unique users"
+  },
+  "latest_release": {
+   "value": "2026-10-03",
+   "source_url": "https://api.github.com/repos/cjpais/Handy/releases?per_page=100",
+   "field": "max published_at",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  },
+  "oldest_release_seen": {
+   "value": "2025-06-16",
+   "source_url": "https://api.github.com/repos/cjpais/Handy/releases?per_page=100",
+   "field": "min published_at of the releases read",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  },
+  "first_release": {
+   "value": "2025-06-16",
+   "source_url": "https://api.github.com/repos/cjpais/Handy/releases?per_page=100",
+   "field": "min published_at, all releases read",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  },
+  "release_months_12": {
+   "value": 10,
+   "source_url": "https://api.github.com/repos/cjpais/Handy/releases?per_page=100",
+   "field": "calendar months with a release, of the last 12",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  },
+  "homepage_status": {
+   "value": 200,
+   "source_url": "https://handy.computer/",
+   "field": "HTTP status (HEAD, then GET)",
+   "fetched_at": "2026-11-01T00:28:55Z"
+  }
+ }
+}

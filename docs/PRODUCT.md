@@ -14,14 +14,14 @@ Deployership turns what you build into status cards people share, from the ideas
 ## Who it is for
 1. **Anyone who builds with AI, including non-coders** ("GitHub for normies"): import the ideas you talked through with your AI, track them, share your Unshipped card.
 2. **Builders who ship:** a Deployership card is a credential for X, a README, LinkedIn, a resume or a pitch.
-3. **Developers looking for what to build:** validated ideas and Wanted cards say what people want; open source is rewarded.
+3. **Developers looking for what to build:** idea interest and Wanted cards show what people say and what they already pay for; the developer decides. Open source is rewarded.
 4. **Regular users:** the collection, weekly drops, and the Your Mac card.
 
 ## The lifecycle
 | Stage | What happens | Card | Evidence |
 |---|---|---|---|
 | **Unshipped** | Ideas imported from your AI chats | Unshipped card: N ideas, how many got code, how many are live, the one you keep coming back to, cause of death, builder type | Each idea needs a date and a source chat title. The export file or local history is the "accurate mode". |
-| **Validated** | Others say they'd use it; demand data | The idea card shows "N people want this"; Wanted cards | Votes by signed-in users; anonymous, opt-in scan aggregates |
+| **Validated** | Others say they'd use it (interest, not demand) | The idea card shows "N people are interested"; Wanted cards | Votes by signed-in users, with their problem, workaround, willingness to test and beta sign-up; anonymous, opt-in, deduplicated scan aggregates |
 | **Building** | Pledge a ship date; "resurrect" gives a build brief | Pledge card, then a shipped-or-not card on the deadline | A linked repo's activity |
 | **Shipped** | Verified live and used | **Deployership card:** tier, dollar figure, proof stats, receipts, QR to the proof page | GitHub repo and releases, live URL, Homebrew, App Store, Sparkle, `shipped.json` |
 | **Collection** | Shipped, open-source apps join the public collection | Series drops, builder cards, milestone cards, Your Mac card | Same as Shipped |
@@ -33,12 +33,12 @@ Deployership turns what you build into status cards people share, from the ideas
    - (c) `npx deployership`: reads Claude Code, Codex and Cursor history locally (port of `~/ideas-board/scan/extract.py`) and groups prompts through the user's own `claude -p` or `codex exec`.
 2. **Idea tracker:** your ideas on a board with stages (the `~/ideas-board` model, multi-user). Private by default.
 3. **Pitch page:** every idea or project page doubles as a one-page pitch (problem, demand, proof, status). Share it as an image or a link.
-4. **Validation:** "I'd use this" on public idea cards. A **Wanted board** built from opt-in Mac scans: the paid apps people run, times their price, shows what an open-source alternative would give away. Aim it at big-company subscription software, not $9 indie apps.
+4. **Validation:** "I'd use this" on public idea cards, counted as interest, with optional answers: the problem, the current workaround, willingness to test, and a beta sign-up. A **Wanted board** built from opt-in Mac scans: the paid apps people run (observed, kept apart from hand-picked apps), times their price, as estimated spend on that app. Dedupe and anti-abuse rules come before any aggregate. It never claims a developer should build something. Aim it at big-company subscription software, not $9 indie apps.
 5. **Building:** pledges with a deadline; "resurrect" gives a copyable build brief and a starter prompt for Claude Code or Lovable.
 6. **Deployership card and proof page,** with receipts. Builders claim cards through GitHub ownership.
-7. **Dollar figures:** value given away, rebuild cost, and market value (opt-in). Rules are in CARD-SYSTEM.md.
-8. **Open-source rewards:** Secret rare needs public code. Value given away counts only free or open-source apps. A "Bounty claimed" milestone card is minted when a Wanted card gets built in the open.
-9. **Collection:** shelves, Series drops (Series 1 = 24 solo makers), builder cards, milestone cards, plain-English app pages ("is it alive, is it safe, how to install it"), and a `.md` version of each page for AI agents.
+7. **Dollar figures:** estimated replacement spend, rebuild cost, and a market valuation scenario (opt-in, after launch). Each stays visibly distinct; rules are in CARD-SYSTEM.md.
+8. **Open-source rewards:** Secret rare needs public code. Estimated replacement spend counts only free or open-source apps. A "Bounty claimed" milestone card is minted when a Wanted card gets built in the open.
+9. **Collection:** shelves, Series drops (Series 1 = 24 solo makers), builder cards, milestone cards, plain-English app pages ("is it maintained, who makes it and where its code lives, how to install it"; never a "safe" verdict), and a `.md` version of each page for AI agents.
 10. **Your Mac card:** a tap-to-pick icon grid on a phone, or paste `system_profiler` output on a desktop. "Your Mac runs $X of free software built by N indie builders", plus a "thank them" list that links to each builder's own sponsor page.
 11. **Share:** OG image, Share on X, PNG download, tilt video, README badge, embed.
 12. **AI connector:** an MCP endpoint so Claude and ChatGPT can recommend tools that are verified alive.

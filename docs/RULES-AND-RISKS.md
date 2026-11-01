@@ -9,6 +9,9 @@
 - No automated mass mentions; curated drops only.
 - License hygiene: no GPL code copied in (simeydotme repos are GPL-3.0; prismo and the prabinpebam guilloche repo have no license).
 - No personal data in the public repo (see the checklist below).
+- Illustrative figures never go public. Handy's $1.69M rebuild cost is a rough Python line count (not scc) used only as a test fixture: it never appears in an OG image, a share link or a screenshot meant for posting. Per DECISIONS.md #18 and #31, Handy leads with estimated replacement spend once its price lookup lands.
+- Never call an app "safe", "secure" or "trustworthy". Cards and pages state checkable facts (signed by a named developer, maintained, where the code lives); safety is a verdict we cannot verify.
+- Self-reported numbers stay labeled as self-reported (Unshipped cards) and never earn a metal finish or a verified tier.
 
 ## Before the repo goes public
 - `research/private/` stays gitignored (planning chat, Neeraj's real Mac scans).
@@ -33,5 +36,5 @@
 | Hype dies after week one (TrustMRR pattern) | Pledges due Dec 31, milestone cards, weekly drops |
 | shipped.vc overlaps on evidence | Pitch the lifecycle, cards for unclaimed builders, $ with receipts, OSS rewards; read `shipped.json` as an extra source |
 | `scc` can't run on this Mac | Run it in GitHub Actions |
-| Homebrew analytics undercount | Label as "Homebrew installs" and "at least", never "users" |
+| Homebrew analytics undercount, and installs are events, not people | Label as "Homebrew installs", never "users"; no "at least" (DECISIONS.md #31) |
 | GitHub rate limits | Authenticated token (5,000/hr), cache, precompute |

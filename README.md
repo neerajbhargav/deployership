@@ -4,7 +4,7 @@
 
 **Status:** Slice 0 (the card component) is built; see `docs/STATUS.md`. Scope: everything discussed ships as v1.
 
-Run it: `npm install`, then `npm run dev` (webpack). Build: `npx next build --webpack`. Tests: `npm test`.
+Run it: `npm install`, then `npm run dev` (webpack). Build: `npx next build --webpack`. Tests: `npm test` (add `BASE_URL=http://localhost:3107` to also hit the share routes) and `python3 reference/test_downloads.py`. Card evidence: `python3 scripts/refresh.py handy stats` (needs `gh` logged in).
 
 Start with `CLAUDE.md`. It lists the read order and the hard rules.
 

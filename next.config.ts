@@ -4,6 +4,13 @@ const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
   devIndicators: false,
+  // Pretty URLs for the plain-text proof page and the README badge.
+  async rewrites() {
+    return [
+      { source: "/p/:slug.md", destination: "/p/:slug/md" },
+      { source: "/badge/:slug.svg", destination: "/badge/:slug" },
+    ];
+  },
   // When an AI agent runs `next dev`, Next writes AGENTS.md and CLAUDE.md into the repo root. Dev only.
   agentRules: false,
 };
