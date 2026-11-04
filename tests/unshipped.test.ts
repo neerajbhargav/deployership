@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { decodeShare, encodeShare, IMPORT_PROMPT, NO_HISTORY_REPLY, parseImport, summarize, type Idea, type Stage } from "../lib/unshipped.ts";
+import { daysInProgress, decodeShare, encodeShare, IMPORT_PROMPT, NO_HISTORY_REPLY, parseImport, toProject, unshippedCard, type Project } from "../lib/unshipped.ts";
 
 const idea = (over: Record<string, unknown> = {}) => ({
   title: "Recipe scaler",
@@ -76,113 +76,91 @@ test("ideas without a date or a source chat title are dropped, with the reason",
   assert.match(r.dropped[1].reason, /chat title/);
 });
 
-test("stage synonyms are read, unknown stages and causes are named", () => {
+test("stage synonyms are read, shipped projects are turned away, an old cause_of_death is ignored", () => {
   const r = parseImport(
     wrap([
       idea({ title: "Shipped one", stage: "Deployed", cause_of_death: null }),
+      idea({ title: "Planned", stage: "planning" }),
+      idea({ title: "Started", stage: "started" }),
       idea({ title: "Odd stage", stage: "dreaming" }),
-      idea({ title: "Odd cause", stage: "chat", cause_of_death: "boredom" }),
+      idea({ title: "Old cause", stage: "chat", cause_of_death: "boredom" }),
       idea({ title: "No count", chats: undefined }),
     ]),
   );
   assert.equal(r.ok, true);
   if (!r.ok) return;
-  assert.equal(r.ideas.find((i) => i.title === "Shipped one")?.stage, "live");
-  assert.match(r.dropped.find((d) => d.title === "Odd cause")?.reason ?? "", /cause_of_death "boredom"/);
+  assert.match(r.dropped.find((d) => d.title === "Shipped one")?.reason ?? "", /Deployership card/);
+  assert.equal(r.ideas.find((i) => i.title === "Planned")?.stage, "chat");
+  assert.equal(r.ideas.find((i) => i.title === "Started")?.stage, "repo");
+  assert.equal(r.ideas.find((i) => i.title === "Old cause")?.cause, null);
   assert.equal(r.ideas.find((i) => i.title === "No count")?.chats, 1);
   assert.match(r.dropped.find((d) => d.title === "Odd stage")?.reason ?? "", /stage "dreaming"/);
 });
 
-test("the same idea listed twice is kept once", () => {
+test("the same project listed twice is kept once", () => {
   const r = parseImport(wrap([idea(), idea({ title: "recipe Scaler " })]));
   assert.equal(r.ok, true);
   if (!r.ok) return;
   assert.equal(r.ideas.length, 1);
 });
 
-const many = (counts: Partial<Record<Stage, number>>, extra: Partial<Idea> = {}): Idea[] =>
-  Object.entries(counts).flatMap(([stage, n]) =>
-    Array.from({ length: n }, (_, k) => ({
-      title: `${stage} ${k}`,
-      firstMentioned: "2026-01-01",
-      sourceChat: `Chat ${stage} ${k}`,
-      chats: 1,
-      stage: stage as Stage,
-      hasCode: stage !== "chat",
-      cause: null,
-      ...extra,
-    })),
-  );
+const project = (over: Partial<Project> = {}): Project => ({ title: "Recipe scaler", firstMentioned: "2026-03-14", chats: 6, stage: "building", hasCode: true, ...over });
 
-test("Neeraj's real counts: 34 ideas, 24 got code, 5 live, a Repo Collector", () => {
-  const s = summarize(many({ chat: 10, repo: 9, built: 8, building: 2, live: 5 }));
-  assert.equal(s.ideas, 34);
-  assert.equal(s.gotCode, 24);
-  assert.equal(s.live, 5);
-  assert.deepEqual(s.pipeline, { chat: 10, repo: 9, built: 8, building: 2, live: 5 });
-  assert.equal(s.builder, "repo_collector");
+test("days in progress count from the first chat, the first day included", () => {
+  assert.equal(daysInProgress("2026-11-04", "2026-11-04"), 1);
+  assert.equal(daysInProgress("2026-11-01", "2026-11-04"), 4);
+  assert.equal(daysInProgress("2026-03-14", "2026-11-04"), 236);
 });
 
-test("the one you keep coming back to is the idea in the most chats, and needs at least 2", () => {
-  const ideas = many({ chat: 3 });
-  assert.equal(summarize(ideas).comeback, null);
-  ideas[1] = { ...ideas[1], title: "Pocket CRM", chats: 9, firstMentioned: "2026-07-11" };
-  ideas[2] = { ...ideas[2], title: "Plant timer", chats: 9, firstMentioned: "2026-08-02" };
-  assert.deepEqual(summarize(ideas).comeback, { title: "Pocket CRM", chats: 9, since: "2026-07-11", sourceChat: "Chat chat 1" });
+test("an Unshipped card is one project, self-reported, with no cause of death and no builder type", () => {
+  const card = unshippedCard(project(), { source: "ChatGPT, your chat history", date: "2026-11-04" });
+  assert.equal(card.name, "Recipe scaler");
+  assert.equal(card.provenance, "Self-reported");
+  assert.equal(card.figure.amount, "236");
+  assert.equal(card.figure.label, "Days in progress");
+  assert.deepEqual(card.stats.map((st) => st.label), ["Stage", "Chats", "Code"]);
+  assert.equal(card.figure.note, "Since Mar 2026");
+  assert.equal(card.stats[0].value, "Building");
+  assert.equal(card.stamp, "Not yet shipped");
+  assert.ok(!JSON.stringify(card).match(/cause of death|builder type/i));
+  assert.ok(card.receipts.every((r) => r.source.startsWith("Self-reported")));
+  assert.equal(unshippedCard(project({ title: null }), { source: "x", date: "2026-11-04" }).name, "Unshipped project");
 });
 
-test("top cause of death counts only ideas that stopped", () => {
-  const ideas = [
-    ...many({ chat: 2 }, { cause: "already_built" }),
-    ...many({ repo: 3 }, { cause: "newer_idea" }),
-    ...many({ live: 4 }),
-  ];
-  assert.deepEqual(summarize(ideas).topCause, { cause: "newer_idea", count: 3, of: 5 });
-  assert.equal(summarize(many({ live: 2 })).topCause, null);
-});
-
-test("builder types follow the fixed rules", () => {
-  assert.equal(summarize(many({ chat: 2, live: 1 })).builder, "lurker");
-  assert.equal(summarize(many({ chat: 4, repo: 2, live: 4 })).builder, "finisher");
-  assert.equal(summarize(many({ chat: 9, repo: 1 })).builder, "architect");
-  assert.equal(summarize([...many({ chat: 5 }, { cause: "newer_idea" }), ...many({ repo: 3, live: 1 })]).builder, "pivoter");
-  assert.equal(summarize([...many({ chat: 5 }, { cause: "scope_grew" }), ...many({ repo: 3, live: 1 })]).builder, "serial_starter");
-});
-
-test("a share link carries the summary, and hidden titles stay out of it", () => {
-  const ideas = many({ chat: 10, repo: 9, built: 8, building: 2, live: 5 }, { cause: "already_built" });
-  ideas[0] = { ...ideas[0], title: "Pocket CRM 日本", chats: 9, firstMentioned: "2026-07-11" };
-  const s = summarize(ideas);
-  assert.deepEqual(decodeShare(encodeShare(s, false)), { ...s, comeback: { ...s.comeback!, sourceChat: null } });
-  const hidden = encodeShare(s, true);
-  assert.equal(decodeShare(hidden)?.comeback?.title, null);
-  assert.equal(decodeShare(hidden)?.comeback?.chats, 9);
+test("a share link carries one project, and a hidden title stays out of it", () => {
+  const p = project({ title: "Pocket CRM 日本" });
+  assert.deepEqual(decodeShare(encodeShare(p, false), "2026-11-04"), p);
+  const hidden = encodeShare(p, true);
+  assert.equal(decodeShare(hidden, "2026-11-04")?.title, null);
   assert.ok(!Buffer.from(hidden, "base64url").toString().includes("Pocket"));
-});
-
-test("a tampered share link is refused", () => {
-  const enc = (o: unknown) => Buffer.from(JSON.stringify(o)).toString("base64url");
-  assert.equal(decodeShare("not base64 at all!"), null);
-  assert.equal(decodeShare(enc({ p: [1, 2, 3, 4, -5] })), null);
-  assert.equal(decodeShare(enc({ p: [0, 0, 0, 0, 0] })), null);
-  assert.equal(decodeShare(enc({ p: [5, 0, 0, 0, 1], d: ["never_left_chat", 9, 5] })), null);
-  assert.equal(decodeShare(enc({ p: [5, 0, 0, 0, 1], d: ["boredom", 1, 5] })), null);
-  assert.equal(decodeShare(enc({ p: [5, 0, 0, 0, 1], g: 1, c: ["x", 1, "2026-01-01"] })), null);
-  assert.equal(decodeShare(enc({ p: [5, 0, 0, 0, 1], g: 7 })), null);
-  assert.equal(decodeShare(enc({ p: [5, 0, 0, 0, 1] })), null);
+  const r = parseImport(wrap([idea()]));
+  assert.ok(r.ok && !encodeShare(toProject(r.ideas[0]), false).includes("Scaling"), "the chat title never travels");
 });
 
 const enc = (o: unknown) => Buffer.from(JSON.stringify(o)).toString("base64url");
 const HOSTILE = ["__proto__", "constructor", "toString", "hasOwnProperty"];
+const wire = (over: Record<string, unknown> = {}) => enc({ v: 2, t: "x", s: "building", f: "2026-03-14", c: 2, h: true, ...over });
 
-test("inherited object keys are never read as causes, stages or aliases", () => {
+test("a tampered share link is refused", () => {
+  assert.equal(decodeShare("not base64 at all!"), null);
+  assert.ok(decodeShare(wire(), "2026-11-04"));
+  assert.equal(decodeShare(wire({ v: 1 }), "2026-11-04"), null);
+  assert.equal(decodeShare(wire({ s: "live" }), "2026-11-04"), null, "a shipped project is not an Unshipped card");
+  assert.equal(decodeShare(wire({ c: 0 }), "2026-11-04"), null);
+  assert.equal(decodeShare(wire({ f: "2026-02-31" }), "2026-11-04"), null);
+  assert.equal(decodeShare(wire({ f: "2099-01-01" }), "2026-11-04"), null);
+  assert.equal(decodeShare(wire({ h: "yes" }), "2026-11-04"), null);
+  assert.equal(decodeShare(wire({ t: "x".repeat(81) }), "2026-11-04"), null);
+});
+
+test("inherited object keys are never read as stages or aliases", () => {
   for (const key of HOSTILE) {
-    assert.equal(decodeShare(enc({ p: [1, 1, 1, 0, 0], g: 2, d: [key, 1, 3] })), null, `share cause ${key}`);
-    const r = parseImport(wrap([idea({ title: "Stage", stage: key }), idea({ title: "Cause", stage: "chat", cause_of_death: key })]));
+    assert.equal(decodeShare(wire({ s: key }), "2026-11-04"), null, `share stage ${key}`);
+    const r = parseImport(wrap([idea({ title: "Stage", stage: key })]));
     assert.equal(r.ok, true);
     if (!r.ok) continue;
     assert.deepEqual(r.ideas, [], `import ${key}`);
-    assert.equal(r.dropped.length, 2);
+    assert.equal(r.dropped.length, 1);
   }
 });
 
@@ -203,39 +181,34 @@ test("the reply must carry the schema version and say whether history was visibl
   if (!noAccess.ok) assert.match(noAccess.error, /history_access/);
 });
 
-test("got code counts only ideas with code evidence, whatever their stage", () => {
+test("code shows only with code evidence, whatever the stage", () => {
   const r = parseImport(
     wrap([
-      idea({ title: "Building, no code yet", stage: "building", has_code: false, cause_of_death: null }),
-      idea({ title: "Building with a repo", stage: "building", has_code: true, cause_of_death: null }),
+      idea({ title: "Building, no code yet", stage: "building", has_code: false }),
       idea({ title: "Unsaid", stage: "chat", has_code: undefined }),
     ]),
   );
   assert.equal(r.ok, true);
   if (!r.ok) return;
-  assert.equal(summarize(r.ideas).gotCode, 1);
+  const card = unshippedCard(toProject(r.ideas[0]), { source: "x", date: "2026-11-04" });
+  assert.equal(card.stats.find((st) => st.label === "Code")?.value, "Not yet");
   assert.equal(r.ideas.find((i) => i.title === "Unsaid")?.hasCode, false);
-});
-
-test("share links survive a round trip with the got-code count", () => {
-  const ideas = many({ chat: 3, building: 2 }, { hasCode: false });
-  ideas[0] = { ...ideas[0], hasCode: true };
-  const s = summarize(ideas);
-  assert.equal(s.gotCode, 1);
-  assert.equal(decodeShare(encodeShare(s, true))?.gotCode, 1);
 });
 
 // Against a running server: BASE_URL=http://localhost:3107 npm test
 const BASE = process.env.BASE_URL;
 test("crafted share links get a controlled answer from /u and /u/og, never a 500 or a hang", { skip: !BASE }, async () => {
-  for (const key of [...HOSTILE, "boredom"]) {
-    const c = enc({ p: [1, 1, 1, 0, 0], g: 2, d: [key, 1, 3] });
+  for (const key of [...HOSTILE, "live", "boredom"]) {
+    const c = wire({ s: key });
     const og = await fetch(`${BASE}/u/og?c=${c}`, { signal: AbortSignal.timeout(5000) });
     assert.equal(og.status, 400, `og ${key}`);
     const page = await fetch(`${BASE}/u?c=${c}`, { signal: AbortSignal.timeout(5000) });
     assert.equal(page.status, 200, `page ${key}`);
     assert.match(await page.text(), /This card link doesn/);
   }
+  const good = await fetch(`${BASE}/u/og?c=${wire()}&d=2026-11-04`, { signal: AbortSignal.timeout(10000) });
+  assert.equal(good.status, 200);
+  assert.equal(good.headers.get("content-type"), "image/png");
 });
 
 test("the prompt's own no-history reply is recognized, and its template parses", () => {

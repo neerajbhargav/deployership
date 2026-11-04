@@ -1,0 +1,6361 @@
+{
+ "milestones": {
+  "activitywatch": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2016-06-29",
+      "source_url": "https://api.github.com/repos/ActivityWatch/activitywatch/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://activitywatch.net/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "aerial": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2020-07-24",
+      "source_url": "https://api.github.com/repos/AerialScreensaver/Aerial/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://aerialscreensaver.github.io/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "alt-tab": {
+   "v1": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Update feed version",
+      "value": "11.10.1",
+      "source_url": "https://raw.githubusercontent.com/lwouis/alt-tab-macos/master/appcast.xml",
+      "field": "newest item: version, pubDate",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 62956,
+      "source_url": "https://formulae.brew.sh/api/cask/alt-tab.json",
+      "field": "analytics.install.365d.alt-tab",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1890657,
+      "source_url": "https://api.github.com/repos/lwouis/alt-tab-macos/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 22 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "altair-graphql-client": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2022-06-24",
+      "source_url": "https://api.github.com/repos/imolorhe/altair/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://altairgraphql.dev/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "amical": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2025-07-05",
+      "source_url": "https://api.github.com/repos/amicalhq/amical/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://amical.ai/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "another-redis-desktop-manager": {
+   "v1": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Mac App Store version",
+      "value": "v1.7.4",
+      "source_url": "https://itunes.apple.com/lookup?bundleId=me.qii404.another-redis-desktop-manager&entity=macSoftware&country=us",
+      "field": "results[kind=mac-software]: version, currentVersionReleaseDate, price",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2019-02-22",
+      "source_url": "https://api.github.com/repos/qishibo/AnotherRedisDesktopManager/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/qishibo/AnotherRedisDesktopManager/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 13377,
+      "source_url": "https://formulae.brew.sh/api/cask/another-redis-desktop-manager.json",
+      "field": "analytics.install.365d.another-redis-desktop-manager",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 3148850,
+      "source_url": "https://api.github.com/repos/qishibo/AnotherRedisDesktopManager/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 55 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "appflowy": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2024-01-04",
+      "source_url": "https://api.github.com/repos/AppFlowy-IO/AppFlowy/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://www.appflowy.io/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "applite": {
+   "v1": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Update feed version",
+      "value": "1.4.2",
+      "source_url": "https://raw.githubusercontent.com/milanvarady/Applite/main/appcast.xml",
+      "field": "newest item: version, pubDate",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2023-08-04",
+      "source_url": "https://api.github.com/repos/milanvarady/Applite/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://applite.app/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 15962,
+      "source_url": "https://formulae.brew.sh/api/cask/applite.json",
+      "field": "analytics.install.365d.applite",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   }
+  },
+  "atoll": {
+   "v1": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Update feed version",
+      "value": "2.3.3",
+      "source_url": "https://github.com/Ebullioscopic/Atoll/releases/download/v2.3.3-beta.3/appcast.xml",
+      "field": "newest item: version, pubDate",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2025-09-06",
+      "source_url": "https://api.github.com/repos/Ebullioscopic/Atoll/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://getatoll.app/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "atv-remote": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2021-03-25",
+      "source_url": "https://api.github.com/repos/bsharper/atv-desktop-remote/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/bsharper/atv-desktop-remote",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "balenaetcher": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2022-12-08",
+      "source_url": "https://api.github.com/repos/balena-io/etcher/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://balena.io/etcher",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 34548,
+      "source_url": "https://formulae.brew.sh/api/cask/balenaetcher.json",
+      "field": "analytics.install.365d.balenaetcher",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 51764069,
+      "source_url": "https://api.github.com/repos/balena-io/etcher/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "bambu-studio": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2022-07-17",
+      "source_url": "https://api.github.com/repos/bambulab/BambuStudio/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://bambulab.com/en/download/studio",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 11017,
+      "source_url": "https://formulae.brew.sh/api/cask/bambu-studio.json",
+      "field": "analytics.install.365d.bambu-studio",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 19189376,
+      "source_url": "https://api.github.com/repos/bambulab/BambuStudio/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 79 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "block-goose": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2025-07-15",
+      "source_url": "https://api.github.com/repos/block/goose/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://block.github.io/goose/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 11162,
+      "source_url": "https://formulae.brew.sh/api/cask/block-goose.json",
+      "field": "analytics.install.365d.block-goose",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   }
+  },
+  "bruno": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2024-03-19",
+      "source_url": "https://api.github.com/repos/usebruno/bruno/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://www.usebruno.com/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 72647,
+      "source_url": "https://formulae.brew.sh/api/cask/bruno.json",
+      "field": "analytics.install.365d.bruno",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 13688558,
+      "source_url": "https://api.github.com/repos/usebruno/bruno/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "buzz": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2022-09-27",
+      "source_url": "https://api.github.com/repos/chidiwilliams/buzz/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/chidiwilliams/buzz",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1132643,
+      "source_url": "https://api.github.com/repos/chidiwilliams/buzz/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 48 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "calendr": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2023-09-22",
+      "source_url": "https://api.github.com/repos/pakerwreah/Calendr/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/pakerwreah/Calendr",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "cc-switch": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2025-08-22",
+      "source_url": "https://api.github.com/repos/farion1231/cc-switch/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/farion1231/cc-switch",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 116236,
+      "source_url": "https://formulae.brew.sh/api/cask/cc-switch.json",
+      "field": "analytics.install.365d.cc-switch",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 11920631,
+      "source_url": "https://api.github.com/repos/farion1231/cc-switch/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 79 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "cherry-studio": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2025-08-30",
+      "source_url": "https://api.github.com/repos/CherryHQ/cherry-studio/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://www.cherry-ai.com/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 3979473,
+      "source_url": "https://api.github.com/repos/CherryHQ/cherry-studio/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "clash-mi": {
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1247584,
+      "source_url": "https://api.github.com/repos/KaringX/clashmi/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 27 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "clipy": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2015-07-01",
+      "source_url": "https://api.github.com/repos/Clipy/Clipy/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://clipy-app.com/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 11184,
+      "source_url": "https://formulae.brew.sh/api/cask/clipy.json",
+      "field": "analytics.install.365d.clipy",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 2128218,
+      "source_url": "https://api.github.com/repos/Clipy/Clipy/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 23 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "codexbar": {
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 30441,
+      "source_url": "https://formulae.brew.sh/api/cask/codexbar.json",
+      "field": "analytics.install.365d.codexbar",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1960673,
+      "source_url": "https://api.github.com/repos/steipete/CodexBar/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "corelocationcli": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2014-08-27",
+      "source_url": "https://api.github.com/repos/fulldecent/corelocationcli/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/fulldecent/corelocationcli",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "cryptomator": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2021-09-22",
+      "source_url": "https://api.github.com/repos/cryptomator/cryptomator/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://cryptomator.org/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 4674576,
+      "source_url": "https://api.github.com/repos/cryptomator/cryptomator/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "cutter": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2017-11-21",
+      "source_url": "https://api.github.com/repos/rizinorg/cutter/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://cutter.re/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "dbgate": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2025-06-13",
+      "source_url": "https://api.github.com/repos/dbgate/dbgate/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://dbgate.org/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "easydict": {
+   "v1": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Update feed version",
+      "value": "2.26.0",
+      "source_url": "https://raw.githubusercontent.com/tisfeng/Easydict/dev/appcast.xml",
+      "field": "newest item: version, pubDate",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2023-01-03",
+      "source_url": "https://api.github.com/repos/tisfeng/Easydict/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/tisfeng/Easydict/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 10228,
+      "source_url": "https://formulae.brew.sh/api/cask/easydict.json",
+      "field": "analytics.install.365d.easydict",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   }
+  },
+  "elasticvue": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2020-11-20",
+      "source_url": "https://api.github.com/repos/cars10/elasticvue/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://elasticvue.com/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "electerm": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2025-10-13",
+      "source_url": "https://api.github.com/repos/electerm/electerm/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://electerm.org/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1423545,
+      "source_url": "https://api.github.com/repos/electerm/electerm/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "emdash": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2025-09-23",
+      "source_url": "https://api.github.com/repos/generalaction/emdash/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://www.emdash.sh/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "ente-auth": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2024-12-13",
+      "source_url": "https://api.github.com/repos/ente-io/ente/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://ente.io/auth/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "eqmac": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2017-12-02",
+      "source_url": "https://api.github.com/repos/bitgapp/eqMac/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://eqmac.app/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 2537981,
+      "source_url": "https://api.github.com/repos/bitgapp/eqMac/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 53 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "espanso": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2019-09-21",
+      "source_url": "https://api.github.com/repos/espanso/espanso/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://espanso.org/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 10588,
+      "source_url": "https://formulae.brew.sh/api/cask/espanso.json",
+      "field": "analytics.install.365d.espanso",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   }
+  },
+  "excalidrawz": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2023-01-12",
+      "source_url": "https://api.github.com/repos/chocoford/ExcalidrawZ/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://excalidrawz.chocoford.com/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "expo-orbit": {
+   "v1": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Update feed version",
+      "value": "2.8.1",
+      "source_url": "https://raw.githubusercontent.com/expo/orbit/main/appcast.xml",
+      "field": "newest item: version, pubDate",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2023-08-09",
+      "source_url": "https://api.github.com/repos/expo/orbit/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/expo/orbit/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "ferdium": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2024-05-17",
+      "source_url": "https://api.github.com/repos/ferdium/ferdium-app/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://ferdium.org/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 3976366,
+      "source_url": "https://api.github.com/repos/ferdium/ferdium-app/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "finetune": {
+   "v1": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Update feed version",
+      "value": "1.9.0",
+      "source_url": "https://raw.githubusercontent.com/ronitsingh10/FineTune/main/appcast.xml",
+      "field": "newest item: version, pubDate",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 19023,
+      "source_url": "https://formulae.brew.sh/api/cask/finetune.json",
+      "field": "analytics.install.365d.finetune",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   }
+  },
+  "flashspace": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2025-01-20",
+      "source_url": "https://api.github.com/repos/wojciech-kulik/FlashSpace/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/wojciech-kulik/FlashSpace",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "floorp": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2025-05-23",
+      "source_url": "https://api.github.com/repos/Floorp-Projects/Floorp/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://floorp.app/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "flowvision": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2024-06-10",
+      "source_url": "https://api.github.com/repos/netdcy/FlowVision/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://flowvision.app/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "fluidvoice": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2025-09-22",
+      "source_url": "https://api.github.com/repos/altic-dev/FluidVoice/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://altic.dev/fluid",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 12443,
+      "source_url": "https://formulae.brew.sh/api/cask/fluidvoice.json",
+      "field": "analytics.install.365d.fluidvoice",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   }
+  },
+  "folo": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2024-10-23",
+      "source_url": "https://api.github.com/repos/RSSNext/Folo/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://folo.is/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "freac": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2017-08-31",
+      "source_url": "https://api.github.com/repos/enzo1982/freac/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://www.freac.org/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 2879466,
+      "source_url": "https://api.github.com/repos/enzo1982/freac/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 29 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "freecad": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2025-04-28",
+      "source_url": "https://api.github.com/repos/FreeCAD/FreeCAD/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://www.freecad.org/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 26453,
+      "source_url": "https://formulae.brew.sh/api/cask/freecad.json",
+      "field": "analytics.install.365d.freecad",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 9524447,
+      "source_url": "https://api.github.com/repos/FreeCAD/FreeCAD/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "freelens": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2025-01-15",
+      "source_url": "https://api.github.com/repos/freelensapp/freelens/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://freelens.app/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 15675,
+      "source_url": "https://formulae.brew.sh/api/cask/freelens.json",
+      "field": "analytics.install.365d.freelens",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   }
+  },
+  "fsnotes": {
+   "v1": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Mac App Store version",
+      "value": "7.4.0",
+      "source_url": "https://itunes.apple.com/lookup?bundleId=co.fluder.FSNotes&entity=macSoftware&country=us",
+      "field": "results[kind=mac-software]: version, currentVersionReleaseDate, price",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2021-10-10",
+      "source_url": "https://api.github.com/repos/glushchenko/fsnotes/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://fsnot.es/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "gitify": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2015-06-06",
+      "source_url": "https://api.github.com/repos/gitify-app/gitify/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/gitify-app/gitify",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "gitup-app": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2015-08-18",
+      "source_url": "https://api.github.com/repos/git-up/GitUp/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://gitup.co/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "halloy": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2023-06-30",
+      "source_url": "https://api.github.com/repos/squidowl/halloy/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://halloy.chat/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "handy": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2025-06-16",
+      "source_url": "https://api.github.com/repos/cjpais/Handy/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://handy.computer/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 16598,
+      "source_url": "https://formulae.brew.sh/api/cask/handy.json",
+      "field": "analytics.install.365d.handy",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1523903,
+      "source_url": "https://api.github.com/repos/cjpais/Handy/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 66 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "headlamp": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2022-08-18",
+      "source_url": "https://api.github.com/repos/headlamp-k8s/headlamp/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://headlamp.dev/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 18074,
+      "source_url": "https://formulae.brew.sh/api/cask/headlamp.json",
+      "field": "analytics.install.365d.headlamp",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   }
+  },
+  "helium-browser": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2025-09-11",
+      "source_url": "https://api.github.com/repos/imputnet/helium-macos/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://helium.computer/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 15333,
+      "source_url": "https://formulae.brew.sh/api/cask/helium-browser.json",
+      "field": "analytics.install.365d.helium-browser",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   }
+  },
+  "heroic": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2021-02-19",
+      "source_url": "https://api.github.com/repos/Heroic-Games-Launcher/HeroicGamesLauncher/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 3123622,
+      "source_url": "https://api.github.com/repos/Heroic-Games-Launcher/HeroicGamesLauncher/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "hiddenbar": {
+   "v1": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Mac App Store version",
+      "value": "1.8",
+      "source_url": "https://itunes.apple.com/lookup?bundleId=com.dwarvesv.minimalbar&entity=macSoftware&country=us",
+      "field": "results[kind=mac-software]: version, currentVersionReleaseDate, price",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2019-02-12",
+      "source_url": "https://api.github.com/repos/dwarvesf/hidden/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/dwarvesf/hidden/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 29216,
+      "source_url": "https://formulae.brew.sh/api/cask/hiddenbar.json",
+      "field": "analytics.install.365d.hiddenbar",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   }
+  },
+  "http-toolkit": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2019-07-29",
+      "source_url": "https://api.github.com/repos/httptoolkit/httptoolkit-desktop/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://httptoolkit.tech/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1438277,
+      "source_url": "https://api.github.com/repos/httptoolkit/httptoolkit-desktop/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "iloader": {
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 2014341,
+      "source_url": "https://api.github.com/repos/nab138/iloader/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 51 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "insomnia": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2024-10-16",
+      "source_url": "https://api.github.com/repos/Kong/insomnia/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://insomnia.rest/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 15560,
+      "source_url": "https://formulae.brew.sh/api/cask/insomnia.json",
+      "field": "analytics.install.365d.insomnia",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 4663206,
+      "source_url": "https://api.github.com/repos/Kong/insomnia/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "iptvnator": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2020-09-05",
+      "source_url": "https://api.github.com/repos/4gray/iptvnator/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/4gray/iptvnator",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "jupyterlab-app": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2017-08-04",
+      "source_url": "https://api.github.com/repos/jupyterlab/jupyterlab-desktop/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/jupyterlab/jupyterlab-desktop",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "keycastr": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2015-06-06",
+      "source_url": "https://api.github.com/repos/keycastr/keycastr/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/keycastr/keycastr",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 13568,
+      "source_url": "https://formulae.brew.sh/api/cask/keycastr.json",
+      "field": "analytics.install.365d.keycastr",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   }
+  },
+  "keyclu": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2023-07-19",
+      "source_url": "https://api.github.com/repos/Anze/KeyCluCask/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://sergii.tatarenkov.name/apps/keyclu/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 2337029,
+      "source_url": "https://api.github.com/repos/Anze/KeyCluCask/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 33 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "keystore-explorer": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2015-11-22",
+      "source_url": "https://api.github.com/repos/kaikramer/keystore-explorer/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://keystore-explorer.org/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 3032050,
+      "source_url": "https://api.github.com/repos/kaikramer/keystore-explorer/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 22 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "kitty": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2019-09-23",
+      "source_url": "https://api.github.com/repos/kovidgoyal/kitty/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/kovidgoyal/kitty",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 52337,
+      "source_url": "https://formulae.brew.sh/api/cask/kitty.json",
+      "field": "analytics.install.365d.kitty",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 2409290,
+      "source_url": "https://api.github.com/repos/kovidgoyal/kitty/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "knockknock": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2021-02-26",
+      "source_url": "https://api.github.com/repos/objective-see/KnockKnock/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://objective-see.org/products/knockknock.html",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1149615,
+      "source_url": "https://api.github.com/repos/objective-see/KnockKnock/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 19 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "kopiaui": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2019-05-10",
+      "source_url": "https://api.github.com/repos/kopia/kopia/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://kopia.io/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "lapce": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2021-10-06",
+      "source_url": "https://api.github.com/repos/lapce/lapce/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://lapce.dev/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "legcord": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2024-10-11",
+      "source_url": "https://api.github.com/repos/legcord/legcord/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://legcord.app/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "localsend": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2023-01-04",
+      "source_url": "https://api.github.com/repos/localsend/localsend/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://localsend.org/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 68066,
+      "source_url": "https://formulae.brew.sh/api/cask/localsend.json",
+      "field": "analytics.install.365d.localsend",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 11016015,
+      "source_url": "https://api.github.com/repos/localsend/localsend/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 27 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "logseq": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2021-09-15",
+      "source_url": "https://api.github.com/repos/logseq/logseq/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/logseq/logseq",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 4182700,
+      "source_url": "https://api.github.com/repos/logseq/logseq/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "losslesscut": {
+   "v1": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Mac App Store version",
+      "value": "1.14",
+      "source_url": "https://itunes.apple.com/lookup?bundleId=no.mifi.losslesscut-mac&entity=macSoftware&country=us",
+      "field": "results[kind=mac-software]: version, currentVersionReleaseDate, price",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2017-09-14",
+      "source_url": "https://api.github.com/repos/mifi/lossless-cut/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://losslesscut.app/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1465871,
+      "source_url": "https://api.github.com/repos/mifi/lossless-cut/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "lulu": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2017-09-18",
+      "source_url": "https://api.github.com/repos/objective-see/LuLu/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://objective-see.org/products/lulu.html",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 17931,
+      "source_url": "https://formulae.brew.sh/api/cask/lulu.json",
+      "field": "analytics.install.365d.lulu",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 5141883,
+      "source_url": "https://api.github.com/repos/objective-see/LuLu/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 63 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "maccy": {
+   "v1": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Mac App Store version",
+      "value": "2.8.0",
+      "source_url": "https://itunes.apple.com/lookup?bundleId=org.p0deje.Maccy&entity=macSoftware&country=us",
+      "field": "results[kind=mac-software]: version, currentVersionReleaseDate, price",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Update feed version",
+      "value": "2.8.0",
+      "source_url": "https://raw.githubusercontent.com/p0deje/Maccy/master/appcast.xml",
+      "field": "newest item: version, pubDate",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2018-01-31",
+      "source_url": "https://api.github.com/repos/p0deje/Maccy/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://maccy.app/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 111017,
+      "source_url": "https://formulae.brew.sh/api/cask/maccy.json",
+      "field": "analytics.install.365d.maccy",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 2861809,
+      "source_url": "https://api.github.com/repos/p0deje/Maccy/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 92 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "macsyzones": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2024-10-11",
+      "source_url": "https://api.github.com/repos/rohanrhu/MacsyZones/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://macsyzones.com/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "macvim-app": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2016-01-15",
+      "source_url": "https://api.github.com/repos/macvim-dev/macvim/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/macvim-dev/macvim",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 2861044,
+      "source_url": "https://api.github.com/repos/macvim-dev/macvim/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "maestro": {
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 13772,
+      "source_url": "https://formulae.brew.sh/api/cask/maestro.json",
+      "field": "analytics.install.365d.maestro",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   }
+  },
+  "markedit": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2023-02-08",
+      "source_url": "https://api.github.com/repos/MarkEdit-app/MarkEdit/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/MarkEdit-app/MarkEdit",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 17783,
+      "source_url": "https://formulae.brew.sh/api/cask/markedit.json",
+      "field": "analytics.install.365d.markedit",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   }
+  },
+  "meetingbar": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2020-05-07",
+      "source_url": "https://api.github.com/repos/leits/MeetingBar/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/leits/MeetingBar",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "menumeters": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2016-12-25",
+      "source_url": "https://api.github.com/repos/yujitach/MenuMeters/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://member.ipmu.jp/yuji.tachikawa/MenuMetersElCapitan/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "miaoyan": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2020-05-28",
+      "source_url": "https://api.github.com/repos/tw93/MiaoYan/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://miaoyan.app/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "middleclick": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2019-08-08",
+      "source_url": "https://api.github.com/repos/artginzburg/MiddleClick/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/artginzburg/MiddleClick",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "mockoon": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2018-08-07",
+      "source_url": "https://api.github.com/repos/mockoon/mockoon/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://mockoon.com/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "monitorcontrol": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2017-09-24",
+      "source_url": "https://api.github.com/repos/MonitorControl/MonitorControl/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/MonitorControl/MonitorControl",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 33195,
+      "source_url": "https://formulae.brew.sh/api/cask/monitorcontrol.json",
+      "field": "analytics.install.365d.monitorcontrol",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1925180,
+      "source_url": "https://api.github.com/repos/MonitorControl/MonitorControl/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 27 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "moonlight": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2018-07-28",
+      "source_url": "https://api.github.com/repos/moonlight-stream/moonlight-qt/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://moonlight-stream.org/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 15689,
+      "source_url": "https://formulae.brew.sh/api/cask/moonlight.json",
+      "field": "analytics.install.365d.moonlight",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 10533559,
+      "source_url": "https://api.github.com/repos/moonlight-stream/moonlight-qt/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 49 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "mqttx": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2019-11-11",
+      "source_url": "https://api.github.com/repos/emqx/MQTTX/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://mqttx.app/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "music-decoy": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2023-11-02",
+      "source_url": "https://api.github.com/repos/FuzzyIdeas/MusicDecoy/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://lowtechguys.com/musicdecoy",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "neohtop": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2024-10-30",
+      "source_url": "https://api.github.com/repos/Abdenasser/neohtop/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://abdenasser.github.io/neohtop/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "neovide-app": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2020-01-26",
+      "source_url": "https://api.github.com/repos/neovide/neovide/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/neovide/neovide",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "netnewswire": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2022-04-05",
+      "source_url": "https://api.github.com/repos/Ranchero-Software/NetNewsWire/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://netnewswire.com/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "nodebox": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2017-06-15",
+      "source_url": "https://api.github.com/repos/nodebox/nodebox/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://www.nodebox.net/node/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "notesnook": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2025-09-09",
+      "source_url": "https://api.github.com/repos/streetwriters/notesnook/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://notesnook.com/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "only-switch": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2021-12-06",
+      "source_url": "https://api.github.com/repos/jacklandrin/OnlySwitch/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/jacklandrin/OnlySwitch",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "open-design": {
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1042033,
+      "source_url": "https://api.github.com/repos/nexu-io/open-design/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 41 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "open-video-downloader": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2020-04-02",
+      "source_url": "https://api.github.com/repos/jely2002/youtube-dl-gui/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/jely2002/youtube-dl-gui",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1295359,
+      "source_url": "https://api.github.com/repos/jely2002/youtube-dl-gui/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 38 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "openineditor-lite": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2019-04-12",
+      "source_url": "https://api.github.com/repos/Ji4n1ng/OpenInTerminal/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/Ji4n1ng/OpenInTerminal",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "openinterminal": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2019-04-12",
+      "source_url": "https://api.github.com/repos/Ji4n1ng/OpenInTerminal/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/Ji4n1ng/OpenInTerminal",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "openinterminal-lite": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2019-04-12",
+      "source_url": "https://api.github.com/repos/Ji4n1ng/OpenInTerminal/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/Ji4n1ng/OpenInTerminal",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "openmtp": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2018-12-15",
+      "source_url": "https://api.github.com/repos/ganeshrvel/openmtp/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://openmtp.ganeshrvel.com/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 28089,
+      "source_url": "https://formulae.brew.sh/api/cask/openmtp.json",
+      "field": "analytics.install.365d.openmtp",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 2207690,
+      "source_url": "https://api.github.com/repos/ganeshrvel/openmtp/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 54 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "openra": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2014-02-07",
+      "source_url": "https://api.github.com/repos/OpenRA/OpenRA/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://www.openra.net/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 3938598,
+      "source_url": "https://api.github.com/repos/OpenRA/OpenRA/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "openwhispr": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2025-07-24",
+      "source_url": "https://api.github.com/repos/OpenWhispr/openwhispr/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/OpenWhispr/openwhispr",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "orcaslicer": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2022-07-16",
+      "source_url": "https://api.github.com/repos/OrcaSlicer/OrcaSlicer/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/OrcaSlicer/OrcaSlicer",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 8172742,
+      "source_url": "https://api.github.com/repos/OrcaSlicer/OrcaSlicer/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 81 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "orchard": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2025-06-18",
+      "source_url": "https://api.github.com/repos/andrew-waters/orchard/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/andrew-waters/orchard",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "osaurus": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2025-08-21",
+      "source_url": "https://api.github.com/repos/osaurus-ai/osaurus/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://osaurus.ai/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "pdfsam-basic": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2014-10-25",
+      "source_url": "https://api.github.com/repos/torakiki/pdfsam/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://pdfsam.org/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 21657399,
+      "source_url": "https://api.github.com/repos/torakiki/pdfsam/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 77 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "petrichor": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2025-07-08",
+      "source_url": "https://api.github.com/repos/kushalpandya/Petrichor/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://petrichor.page/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "pika": {
+   "v1": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Mac App Store version",
+      "value": "2.0.2",
+      "source_url": "https://itunes.apple.com/lookup?bundleId=com.superhighfives.Pika&entity=macSoftware&country=us",
+      "field": "results[kind=mac-software]: version, currentVersionReleaseDate, price",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2021-01-02",
+      "source_url": "https://api.github.com/repos/superhighfives/pika/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://superhighfives.com/pika",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "playcover-community": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2022-07-12",
+      "source_url": "https://api.github.com/repos/PlayCover/PlayCover/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/PlayCover/PlayCover",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 2654522,
+      "source_url": "https://api.github.com/repos/PlayCover/PlayCover/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 17 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "pluginval": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2018-05-17",
+      "source_url": "https://api.github.com/repos/Tracktion/pluginval/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://www.tracktion.com/develop/pluginval",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "prismlauncher": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2022-10-19",
+      "source_url": "https://api.github.com/repos/PrismLauncher/PrismLauncher/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://prismlauncher.org/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 11142,
+      "source_url": "https://formulae.brew.sh/api/cask/prismlauncher.json",
+      "field": "analytics.install.365d.prismlauncher",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 12968412,
+      "source_url": "https://api.github.com/repos/PrismLauncher/PrismLauncher/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 34 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "proxy-audio-device": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2019-02-15",
+      "source_url": "https://api.github.com/repos/briankendall/proxy-audio-device/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/briankendall/proxy-audio-device",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "prusaslicer": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2020-12-12",
+      "source_url": "https://api.github.com/repos/prusa3d/PrusaSlicer/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://www.prusa3d.com/slic3r-prusa-edition/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 3016481,
+      "source_url": "https://api.github.com/repos/prusa3d/PrusaSlicer/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "puremac": {
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 15992,
+      "source_url": "https://formulae.brew.sh/api/cask/puremac.json",
+      "field": "analytics.install.365d.puremac",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   }
+  },
+  "qdirstat": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2024-02-12",
+      "source_url": "https://api.github.com/repos/jesusha123/qdirstat-macos/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/jesusha123/qdirstat-macos/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "qlmarkdown": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2020-12-26",
+      "source_url": "https://api.github.com/repos/sbarex/QLMarkdown/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/sbarex/QLMarkdown",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 34158,
+      "source_url": "https://formulae.brew.sh/api/cask/qlmarkdown.json",
+      "field": "analytics.install.365d.qlmarkdown",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   }
+  },
+  "qmk-toolbox": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2017-09-01",
+      "source_url": "https://api.github.com/repos/qmk/qmk_toolbox/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://qmk.fm/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1708055,
+      "source_url": "https://api.github.com/repos/qmk/qmk_toolbox/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 33 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "quicklook-video": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2014-07-16",
+      "source_url": "https://api.github.com/repos/Marginal/QuickLookVideo/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/Marginal/QuickLookVideo",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "rancher": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2021-05-03",
+      "source_url": "https://api.github.com/repos/rancher-sandbox/rancher-desktop/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://rancherdesktop.io/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 29305,
+      "source_url": "https://formulae.brew.sh/api/cask/rancher.json",
+      "field": "analytics.install.365d.rancher",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 5265779,
+      "source_url": "https://api.github.com/repos/rancher-sandbox/rancher-desktop/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 64 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "rclone-ui": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2025-02-01",
+      "source_url": "https://api.github.com/repos/rclone-ui/rclone-ui/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/rclone-ui/rclone-ui",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "reactotron": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2024-02-14",
+      "source_url": "https://api.github.com/repos/infinitered/reactotron/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/infinitered/reactotron",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "readest": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2025-01-04",
+      "source_url": "https://api.github.com/repos/readest/readest/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://readest.com/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1072291,
+      "source_url": "https://api.github.com/repos/readest/readest/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "reminders-menubar": {
+   "v1": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Update feed version",
+      "value": "2.2.0",
+      "source_url": "https://raw.githubusercontent.com/DamascenoRafael/reminders-menubar/master/appcast.xml",
+      "field": "newest item: version, pubDate",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2021-01-02",
+      "source_url": "https://api.github.com/repos/DamascenoRafael/reminders-menubar/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/DamascenoRafael/reminders-menubar",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "requestly": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2022-06-06",
+      "source_url": "https://api.github.com/repos/requestly/requestly-desktop-app/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://requestly.com/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "rio": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2024-08-16",
+      "source_url": "https://api.github.com/repos/raphamorim/rio/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/raphamorim/rio/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "robbietilton-compositor": {
+   "v1": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Update feed version",
+      "value": "1.5.12",
+      "source_url": "https://raw.githubusercontent.com/robbietilton/Compositor/main/appcast.xml",
+      "field": "newest item: version, pubDate",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "rustdesk": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2021-03-27",
+      "source_url": "https://api.github.com/repos/rustdesk/rustdesk/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://rustdesk.com/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 31786,
+      "source_url": "https://formulae.brew.sh/api/cask/rustdesk.json",
+      "field": "analytics.install.365d.rustdesk",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 70304745,
+      "source_url": "https://api.github.com/repos/rustdesk/rustdesk/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 41 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "secretive": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2020-03-15",
+      "source_url": "https://api.github.com/repos/maxgoedjen/secretive/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/maxgoedjen/secretive",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "session": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2024-12-20",
+      "source_url": "https://api.github.com/repos/session-foundation/session-desktop/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://getsession.org/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 2660761,
+      "source_url": "https://api.github.com/repos/session-foundation/session-desktop/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 37 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "shotcut": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2020-11-14",
+      "source_url": "https://api.github.com/repos/mltframework/shotcut/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://www.shotcut.org/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 5949093,
+      "source_url": "https://api.github.com/repos/mltframework/shotcut/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "siyuan": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2025-02-27",
+      "source_url": "https://api.github.com/repos/siyuan-note/siyuan/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/siyuan-note/siyuan",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "sol": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2025-06-22",
+      "source_url": "https://api.github.com/repos/ospfranco/sol/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/ospfranco/sol",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "standard-notes": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2025-07-23",
+      "source_url": "https://api.github.com/repos/standardnotes/app/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://standardnotes.com/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1628164,
+      "source_url": "https://api.github.com/repos/standardnotes/app/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "stats": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2024-09-08",
+      "source_url": "https://api.github.com/repos/exelban/stats/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/exelban/stats",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 145752,
+      "source_url": "https://formulae.brew.sh/api/cask/stats.json",
+      "field": "analytics.install.365d.stats",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 12442953,
+      "source_url": "https://api.github.com/repos/exelban/stats/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "super-productivity": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2025-07-20",
+      "source_url": "https://api.github.com/repos/super-productivity/super-productivity/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://super-productivity.com/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "swiftbar": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2020-11-05",
+      "source_url": "https://api.github.com/repos/swiftbar/SwiftBar/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://swiftbar.app/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 31114,
+      "source_url": "https://formulae.brew.sh/api/cask/swiftbar.json",
+      "field": "analytics.install.365d.swiftbar",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   }
+  },
+  "swiftformat-for-xcode": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2022-07-15",
+      "source_url": "https://api.github.com/repos/nicklockwood/SwiftFormat/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/nicklockwood/SwiftFormat",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "switchhosts": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2015-12-03",
+      "source_url": "https://api.github.com/repos/oldj/SwitchHosts/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://switchhosts.vercel.app/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1856499,
+      "source_url": "https://api.github.com/repos/oldj/SwitchHosts/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 61 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "syncthing-app": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2016-06-12",
+      "source_url": "https://api.github.com/repos/syncthing/syncthing-macos/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://syncthing.net/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 14236,
+      "source_url": "https://formulae.brew.sh/api/cask/syncthing-app.json",
+      "field": "analytics.install.365d.syncthing-app",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 2020768,
+      "source_url": "https://api.github.com/repos/syncthing/syncthing-macos/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 96 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "syntax-highlight": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2019-10-27",
+      "source_url": "https://api.github.com/repos/sbarex/SourceCodeSyntaxHighlight/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/sbarex/SourceCodeSyntaxHighlight",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "t3-code": {
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 15938,
+      "source_url": "https://formulae.brew.sh/api/cask/t3-code.json",
+      "field": "analytics.install.365d.t3-code",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   }
+  },
+  "tabby": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2021-01-27",
+      "source_url": "https://api.github.com/repos/Eugeny/tabby/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://eugeny.github.io/tabby/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 11537,
+      "source_url": "https://formulae.brew.sh/api/cask/tabby.json",
+      "field": "analytics.install.365d.tabby",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 12893334,
+      "source_url": "https://api.github.com/repos/Eugeny/tabby/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "taskexplorer": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2025-04-30",
+      "source_url": "https://api.github.com/repos/objective-see/TaskExplorer/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://objective-see.org/products/taskexplorer.html",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "thaw": {
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 30374,
+      "source_url": "https://formulae.brew.sh/api/cask/thaw.json",
+      "field": "analytics.install.365d.thaw",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   }
+  },
+  "thorium": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2018-03-19",
+      "source_url": "https://api.github.com/repos/edrlab/thorium-reader/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://www.edrlab.org/software/thorium-reader/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1178530,
+      "source_url": "https://api.github.com/repos/edrlab/thorium-reader/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 39 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "trex": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2021-02-20",
+      "source_url": "https://api.github.com/repos/amebalabs/TRex/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/amebalabs/TRex/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "trilium-notes": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2023-02-19",
+      "source_url": "https://api.github.com/repos/TriliumNext/Trilium/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://triliumnext.github.io/Docs/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "twine-app": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2018-01-23",
+      "source_url": "https://api.github.com/repos/klembot/twinejs/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://twinery.org/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1678791,
+      "source_url": "https://api.github.com/repos/klembot/twinejs/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 68 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "ultimaker-cura": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2016-08-02",
+      "source_url": "https://api.github.com/repos/Ultimaker/Cura/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://ultimaker.com/software/ultimaker-cura",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 24713363,
+      "source_url": "https://api.github.com/repos/Ultimaker/Cura/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 96 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "ungoogled-chromium": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2024-02-10",
+      "source_url": "https://api.github.com/repos/ungoogled-software/ungoogled-chromium-macos/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://ungoogled-software.github.io/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 23606,
+      "source_url": "https://formulae.brew.sh/api/cask/ungoogled-chromium.json",
+      "field": "analytics.install.365d.ungoogled-chromium",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   }
+  },
+  "unnaturalscrollwheels": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2020-07-26",
+      "source_url": "https://api.github.com/repos/ther0n/UnnaturalScrollWheels/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/ther0n/UnnaturalScrollWheels",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "unsloth": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2024-07-03",
+      "source_url": "https://api.github.com/repos/unslothai/unsloth/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://unsloth.ai/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "utm": {
+   "v1": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Mac App Store version",
+      "value": "5.0.8",
+      "source_url": "https://itunes.apple.com/lookup?bundleId=com.utmapp.UTM&entity=macSoftware&country=us",
+      "field": "results[kind=mac-software]: version, currentVersionReleaseDate, price",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2021-01-17",
+      "source_url": "https://api.github.com/repos/utmapp/UTM/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://mac.getutm.app/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 69112,
+      "source_url": "https://formulae.brew.sh/api/cask/utm.json",
+      "field": "analytics.install.365d.utm",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 13247063,
+      "source_url": "https://api.github.com/repos/utmapp/UTM/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "vcmi": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2014-07-01",
+      "source_url": "https://api.github.com/repos/vcmi/vcmi/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://vcmi.eu/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "vesktop": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2023-04-04",
+      "source_url": "https://api.github.com/repos/Vencord/Vesktop/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/Vencord/Vesktop",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1532267,
+      "source_url": "https://api.github.com/repos/Vencord/Vesktop/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 47 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "vimr": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2022-02-12",
+      "source_url": "https://api.github.com/repos/qvacua/vimr/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/qvacua/vimr",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "virtualbuddy": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2022-06-25",
+      "source_url": "https://api.github.com/repos/insidegui/VirtualBuddy/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/insidegui/VirtualBuddy",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "vorssaint": {
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 40584,
+      "source_url": "https://formulae.brew.sh/api/cask/vorssaint.json",
+      "field": "analytics.install.365d.vorssaint",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1017210,
+      "source_url": "https://api.github.com/repos/vorssaint/vorssaint-utils/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 94 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "vorta": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2018-10-27",
+      "source_url": "https://api.github.com/repos/borgbase/vorta/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/borgbase/vorta",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "vscodium": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2024-02-29",
+      "source_url": "https://api.github.com/repos/VSCodium/vscodium/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/VSCodium/vscodium",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 38601,
+      "source_url": "https://formulae.brew.sh/api/cask/vscodium.json",
+      "field": "analytics.install.365d.vscodium",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 50962937,
+      "source_url": "https://api.github.com/repos/VSCodium/vscodium/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "wailbrew": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2025-07-04",
+      "source_url": "https://api.github.com/repos/wickenico/WailBrew/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/wickenico/WailBrew",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 10505,
+      "source_url": "https://formulae.brew.sh/api/cask/wailbrew.json",
+      "field": "analytics.install.365d.wailbrew",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   }
+  },
+  "xcodes-app": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2021-01-19",
+      "source_url": "https://api.github.com/repos/XcodesOrg/XcodesApp/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/XcodesOrg/XcodesApp",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 20696,
+      "source_url": "https://formulae.brew.sh/api/cask/xcodes-app.json",
+      "field": "analytics.install.365d.xcodes-app",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "install events, not people"
+     }
+    ]
+   }
+  },
+  "yaak": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2024-10-15",
+      "source_url": "https://api.github.com/repos/mountain-loop/yaak/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://yaak.app/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "yacreader": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2018-06-03",
+      "source_url": "https://api.github.com/repos/YACReader/yacreader/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://www.yacreader.com/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1796414,
+      "source_url": "https://api.github.com/repos/YACReader/yacreader/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 33 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "zettlr": {
+   "one-year": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2020-07-24",
+      "source_url": "https://api.github.com/repos/Zettlr/Zettlr/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://www.zettlr.com/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-11-01",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1683281,
+      "source_url": "https://api.github.com/repos/Zettlr/Zettlr/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-11-01T01:19:02Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  }
+ },
+ "below": {
+  "activitywatch": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "aerial": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "agentsview": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "alt-tab": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "altair-graphql-client": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "amical": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "another-redis-desktop-manager": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "appflowy": {
+   "on": "2026-11-01",
+   "ids": [
+    "v1",
+    "10k-installs"
+   ]
+  },
+  "applite": {
+   "on": "2026-11-01",
+   "ids": [
+    "1m-downloads"
+   ]
+  },
+  "atoll": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "atv-remote": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "balenaetcher": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "bambu-studio": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "bettercapture": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "bettercmdtab": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "block-goose": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "brewy": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "bruno": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "buzz": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "calendr": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "caskhub": {
+   "on": "2026-11-01",
+   "ids": [
+    "v1",
+    "one-year",
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "cc-switch": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "cherry-studio": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "clash-mi": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "claude-devtools": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "claudebar": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "clipy": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "codexbar": {
+   "on": "2026-11-01",
+   "ids": [
+    "v1",
+    "one-year"
+   ]
+  },
+  "corelocationcli": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "crisp": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "cryptomator": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "cutter": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "dbgate": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "dbx": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "deskreen": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "easydict": {
+   "on": "2026-11-01",
+   "ids": [
+    "1m-downloads"
+   ]
+  },
+  "elasticvue": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "electerm": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "emdash": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "ente-auth": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "eqmac": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "espanso": {
+   "on": "2026-11-01",
+   "ids": [
+    "1m-downloads"
+   ]
+  },
+  "excalidrawz": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "expo-orbit": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "ferdium": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "finetune": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "1m-downloads"
+   ]
+  },
+  "flashspace": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "floorp": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "flowvision": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "fluidvoice": {
+   "on": "2026-11-01",
+   "ids": [
+    "1m-downloads"
+   ]
+  },
+  "folo": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "freac": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "freecad": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "freelens": {
+   "on": "2026-11-01",
+   "ids": [
+    "1m-downloads"
+   ]
+  },
+  "fsnotes": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "gitify": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "gitup-app": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "glide": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "gonhanh": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "halloy": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "handy": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "headlamp": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "helium-browser": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "heroic": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "hiddenbar": {
+   "on": "2026-11-01",
+   "ids": [
+    "1m-downloads"
+   ]
+  },
+  "hop": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "http-toolkit": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "iloader": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "10k-installs"
+   ]
+  },
+  "impactor": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "insomnia": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "iptvnator": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "jupyterlab-app": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "keycastr": {
+   "on": "2026-11-01",
+   "ids": [
+    "1m-downloads"
+   ]
+  },
+  "keyclu": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "keystore-explorer": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "kitty": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "knockknock": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "kopiaui": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "lapce": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "legcord": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "localsend": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "logseq": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "losslesscut": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "lulu": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "mac-sai": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "maccy": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "macshot": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "macsyzones": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "mactools": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "macusb": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "macvim-app": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "maestro": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "1m-downloads"
+   ]
+  },
+  "markdown-preview": {
+   "on": "2026-11-01",
+   "ids": [
+    "v1",
+    "one-year",
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "markedit": {
+   "on": "2026-11-01",
+   "ids": [
+    "1m-downloads"
+   ]
+  },
+  "meetingbar": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "menumeters": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "miaoyan": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "middleclick": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "mockoon": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "monitorcontrol": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "moonlight": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "mqttx": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "music-decoy": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "neohtop": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "neovide-app": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "netnewswire": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "netron": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "nodebox": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "notchi": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "notesnook": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "omniwm": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "only-switch": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "open-design": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "10k-installs"
+   ]
+  },
+  "open-video-downloader": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "openchamber": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "openineditor-lite": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "openinterminal": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "openinterminal-lite": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "openmtp": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "openpencil": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "openra": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "openusage": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "openwhispr": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "orcaslicer": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "orchard": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "osaurus": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "pcsx2": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "pdfsam-basic": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "petrichor": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "pika": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "playcover-community": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "pluginval": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "prismlauncher": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "proxy-audio-device": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "prusaslicer": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "puremac": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "1m-downloads"
+   ]
+  },
+  "qdirstat": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "qlmarkdown": {
+   "on": "2026-11-01",
+   "ids": [
+    "1m-downloads"
+   ]
+  },
+  "qmk-toolbox": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "quicklook-video": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "radix": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "rancher": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "rclone-ui": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "reactotron": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "readest": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "reminders-menubar": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "repobar": {
+   "on": "2026-11-01",
+   "ids": [
+    "v1",
+    "one-year",
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "requestly": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "rio": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "robbietilton-compositor": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "rsyncui": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "rustdesk": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "secretive": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "session": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "shotcut": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "siyuan": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "snapzy": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "sol": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "standard-notes": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "stats": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "super-productivity": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "swiftbar": {
+   "on": "2026-11-01",
+   "ids": [
+    "1m-downloads"
+   ]
+  },
+  "swiftformat-for-xcode": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "switchhosts": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "syncthing-app": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "syntax-highlight": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "t3-code": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "t3-code@nightly": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "tabby": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "tablepro": {
+   "on": "2026-11-01",
+   "ids": [
+    "v1",
+    "10k-installs"
+   ]
+  },
+  "taskexplorer": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "textream": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "thaw": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "1m-downloads"
+   ]
+  },
+  "thaw@beta": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year",
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "thorium": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "tolaria": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "trex": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "trilium-notes": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "twine-app": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "ultimaker-cura": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "ungoogled-chromium": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "unnaturalscrollwheels": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "unsloth": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "utm": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "vcmi": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "vesktop": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "vimr": {
+   "on": "2026-11-01",
+   "ids": [
+    "v1",
+    "10k-installs"
+   ]
+  },
+  "virtualbuddy": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "visualdiffer": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "vorssaint": {
+   "on": "2026-11-01",
+   "ids": [
+    "one-year"
+   ]
+  },
+  "vorta": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs",
+    "1m-downloads"
+   ]
+  },
+  "vscodium": {
+   "on": "2026-11-01",
+   "ids": []
+  },
+  "wailbrew": {
+   "on": "2026-11-01",
+   "ids": [
+    "1m-downloads"
+   ]
+  },
+  "xcodes-app": {
+   "on": "2026-11-01",
+   "ids": [
+    "1m-downloads"
+   ]
+  },
+  "yaak": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "yacreader": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  },
+  "zettlr": {
+   "on": "2026-11-01",
+   "ids": [
+    "10k-installs"
+   ]
+  }
+ }
+}

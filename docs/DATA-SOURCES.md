@@ -74,6 +74,7 @@ for cask in casks:
   - `GET https://api.github.com/repos/{owner}/{repo}` → `stargazers_count, forks_count, open_issues_count, created_at, pushed_at, archived, disabled, license, homepage, topics, owner.login, owner.avatar_url`. Sample: `samples/github-repo-handy.trimmed.json`
   - `GET /repos/{o}/{r}/releases/latest` → `tag_name, published_at, prerelease, assets[].download_count`. Sample: `samples/github-release-latest-handy.trimmed.json`
   - `GET /repos/{o}/{r}/releases?per_page=100` (paginate with the `Link` header). Sum `assets[].download_count` **only for app files** (`reference/downloads.py`, tested on real asset names): installers (.dmg .pkg .exe .msi .deb .rpm .AppImage) plus the file type the Homebrew cask installs (Maccy ships only `Maccy.app.zip`). Never count updater manifests (.json, .xml, .yml), signatures, checksums, `.blockmap`, `.delta`, dSYM debug symbols, or archives the cask doesn't install. **Gotcha (found 2026-10-31):** the all-asset sum inflated Handy from 1,523,624 to 6,224,046, because 4.57M were fetches of the Tauri updater's `latest.json`. App files can still include auto-updates (Maccy's Sparkle appcast points at the same `Maccy.app.zip`), so the card says "release downloads" and the receipt says "installers only; may include auto-updates; not unique users". **Handy: 66 releases, 1,523,624 release downloads (2026-10-31).**
+  - **Prereleases** (`prerelease: true`: weekly builds, release candidates) are left out of "latest release" and the Gold month count, except for channel casks such as `thaw@beta`. GitHub's `/releases/latest` also skips them. Found in the 2026-11-01 spot check: FreeCAD's five newest releases were all prereleases (docs/SPOT-CHECK.md).
   - `GET /repos/{o}/{r}/languages` → bytes per language. Sample: `samples/github-languages-handy.json`
   - `GET /users/{login}` → `name, followers, twitter_username, avatar_url`. Use it for the maker line on the card.
 - **Rate limits** (https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api):
@@ -186,6 +187,30 @@ Read it with Python `plistlib`, `defaults read "/Applications/X.app/Contents/Inf
   - Buyers anchor on verified historical profit, not forecasts.
 - **TrustMRR verification model:** founders verify revenue by connecting a **read-only Stripe API key** (Marc Lou, https://newsletter.marclou.com/p/i-made-an-app-in-24-hours-and-20-378-the-next-day). TrustMRR listing pages show "Revenue is verified with Stripe API key", and other providers too (e.g. "DodoPayment API key" on the TryMacApps listing: https://trustmrr.com/startup/trymacapps).
 - **Rule (DECISIONS.md #33):** show a market valuation scenario only when the builder connects a payment provider (Stripe restricted key with read access to charges/balance). Stripe gives **revenue, not profit**. Profit needs expenses the builder enters, each with its provenance; otherwise show a clearly labeled revenue-based scenario. The multiple is an assumption, shown as one; never call the result an appraisal. **Never guess revenue for someone else's app.** Ships after launch (#30).
+
+---
+
+## 10. How `scripts/refresh.py` finds the optional sources (2026-11-01)
+- **Mac App Store:** the bundle ID comes from the cask itself: the `uninstall` step's `quit` value, else a `~/Library/Preferences/<id>.plist` or `~/Library/Containers/<id>` zap path. Then `lookup?bundleId=<id>&entity=macSoftware&country=us`, keeping only `kind == "mac-software"`. One call every 3.2 s across all threads (Apple's ~20 a minute). No name search: a name match can be a different app.
+- **Sparkle:** an `appcast*.xml` asset on one of the five newest GitHub releases, else `appcast.xml` at the repo root. Dates are RFC 822 in most feeds, but some write an ISO date (Maccy); both are read.
+- **Raw responses:** every response is kept gzipped in `data/raw/<cask>/` (gitignored; the daily workflow keeps it as an artifact for 90 days).
+
+## 11. `shipped.json` (builder-supplied, optional)
+A builder can add `shipped.json` to the root of the repo's default branch. Deployership reads it with the GitHub contents API. It is **self-reported**: the receipts show it as "says the builder", and it never changes a tier or a number.
+
+```json
+{
+  "deployership": 1,
+  "name": "Handy",
+  "homepage": "https://handy.computer",
+  "x": "cj_pais",
+  "shipped": "2025-06-16",
+  "sponsor": "https://github.com/sponsors/cjpais"
+}
+```
+- `deployership` must be `1` (the spec version); otherwise the file is ignored.
+- Every other field is optional: strings of 1 to 200 characters. `shipped` must be `YYYY-MM-DD`; `homepage` and `sponsor` must start with `https://`. Anything else is dropped.
+- `sponsor` is the builder's own sponsor page. Links go straight to the builder; no money passes through Deployership.
 
 ---
 

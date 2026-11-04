@@ -1,0 +1,251 @@
+{
+  "SPApplicationsDataType": [
+    {
+      "_name": "Safari",
+      "arch_kind": "arch_arm",
+      "lastModified": "2026-10-01T12:00:00Z",
+      "obtained_from": "apple",
+      "path": "/Applications/Safari.app",
+      "signed_by": [
+        "Software Signing",
+        "Apple Code Signing Certification Authority",
+        "Apple Root CA"
+      ],
+      "version": "26.0"
+    },
+    {
+      "_name": "Xcode",
+      "arch_kind": "arch_arm",
+      "lastModified": "2026-10-01T12:00:00Z",
+      "obtained_from": "mac_app_store",
+      "path": "/Applications/Xcode.app",
+      "signed_by": [
+        "Apple Mac OS Application Signing",
+        "Apple Worldwide Developer Relations Certification Authority",
+        "Apple Root CA"
+      ],
+      "version": "26.1"
+    },
+    {
+      "_name": "Firefox",
+      "arch_kind": "arch_arm",
+      "lastModified": "2026-10-01T12:00:00Z",
+      "obtained_from": "identified_developer",
+      "path": "/Applications/Firefox.app",
+      "signed_by": [
+        "Developer ID Application: Example Developer (ABCDE12345)",
+        "Developer ID Certification Authority",
+        "Apple Root CA"
+      ],
+      "version": "144.0"
+    },
+    {
+      "_name": "plugin-container",
+      "arch_kind": "arch_arm",
+      "lastModified": "2026-10-01T12:00:00Z",
+      "obtained_from": "identified_developer",
+      "path": "/Applications/Firefox.app/Contents/MacOS/plugin-container.app",
+      "signed_by": [
+        "Developer ID Application: Example Developer (ABCDE12345)",
+        "Developer ID Certification Authority",
+        "Apple Root CA"
+      ],
+      "version": "1.0"
+    },
+    {
+      "_name": "Thorium",
+      "arch_kind": "arch_arm",
+      "lastModified": "2026-10-01T12:00:00Z",
+      "obtained_from": "identified_developer",
+      "path": "/Applications/Thorium Browser.app",
+      "signed_by": [
+        "Developer ID Application: Example Developer (ABCDE12345)",
+        "Developer ID Certification Authority",
+        "Apple Root CA"
+      ],
+      "version": "130.0"
+    },
+    {
+      "_name": "Telegram",
+      "arch_kind": "arch_arm",
+      "lastModified": "2026-10-01T12:00:00Z",
+      "obtained_from": "identified_developer",
+      "path": "/Applications/Telegram.app",
+      "signed_by": [
+        "Developer ID Application: Example Developer (ABCDE12345)",
+        "Developer ID Certification Authority",
+        "Apple Root CA"
+      ],
+      "version": "12.1"
+    },
+    {
+      "_name": "Maccy",
+      "arch_kind": "arch_arm",
+      "lastModified": "2026-10-01T12:00:00Z",
+      "obtained_from": "identified_developer",
+      "path": "/Applications/Maccy.app",
+      "signed_by": [
+        "Developer ID Application: Example Developer (ABCDE12345)",
+        "Developer ID Certification Authority",
+        "Apple Root CA"
+      ],
+      "version": "2.6.1"
+    },
+    {
+      "_name": "Stats",
+      "arch_kind": "arch_arm",
+      "lastModified": "2026-10-01T12:00:00Z",
+      "obtained_from": "identified_developer",
+      "path": "/Users/test/Applications/Stats.app",
+      "signed_by": [
+        "Developer ID Application: Example Developer (ABCDE12345)",
+        "Developer ID Certification Authority",
+        "Apple Root CA"
+      ],
+      "version": "3.0.1"
+    },
+    {
+      "_name": "Stats",
+      "arch_kind": "arch_arm",
+      "lastModified": "2026-10-01T12:00:00Z",
+      "obtained_from": "identified_developer",
+      "path": "/Applications/Stats.app",
+      "signed_by": [
+        "Developer ID Application: Example Developer (ABCDE12345)",
+        "Developer ID Certification Authority",
+        "Apple Root CA"
+      ],
+      "version": "3.0.1"
+    },
+    {
+      "_name": "Handy",
+      "arch_kind": "arch_arm",
+      "lastModified": "2026-10-01T12:00:00Z",
+      "obtained_from": "identified_developer",
+      "path": "/Applications/Handy Dictation.app",
+      "signed_by": [
+        "Developer ID Application: Example Developer (ABCDE12345)",
+        "Developer ID Certification Authority",
+        "Apple Root CA"
+      ],
+      "version": "0.6.0"
+    },
+    {
+      "_name": "LuLu",
+      "arch_kind": "arch_arm",
+      "lastModified": "2026-10-01T12:00:00Z",
+      "obtained_from": "identified_developer",
+      "path": "/Applications/LuLu.app",
+      "signed_by": [
+        "Developer ID Application: Example Developer (ABCDE12345)",
+        "Developer ID Certification Authority",
+        "Apple Root CA"
+      ],
+      "version": "4.1.0"
+    },
+    {
+      "_name": "KnockKnock",
+      "arch_kind": "arch_arm",
+      "lastModified": "2026-10-01T12:00:00Z",
+      "obtained_from": "identified_developer",
+      "path": "/Applications/KnockKnock.app",
+      "signed_by": [
+        "Developer ID Application: Example Developer (ABCDE12345)",
+        "Developer ID Certification Authority",
+        "Apple Root CA"
+      ],
+      "version": "3.1.0"
+    },
+    {
+      "_name": "Hidden Bar",
+      "arch_kind": "arch_arm",
+      "lastModified": "2026-10-01T12:00:00Z",
+      "obtained_from": "identified_developer",
+      "path": "/Applications/Hidden Bar.app",
+      "signed_by": [
+        "Developer ID Application: Example Developer (ABCDE12345)",
+        "Developer ID Certification Authority",
+        "Apple Root CA"
+      ],
+      "version": "1.9"
+    },
+    {
+      "_name": "CleanShot X",
+      "arch_kind": "arch_arm",
+      "lastModified": "2026-10-01T12:00:00Z",
+      "obtained_from": "identified_developer",
+      "path": "/Applications/Setapp/CleanShot X.app",
+      "signed_by": [
+        "Developer ID Application: Example Developer (ABCDE12345)",
+        "Developer ID Certification Authority",
+        "Apple Root CA"
+      ],
+      "version": "4.8"
+    },
+    {
+      "_name": "Amphetamine",
+      "arch_kind": "arch_arm",
+      "lastModified": "2026-10-01T12:00:00Z",
+      "obtained_from": "mac_app_store",
+      "path": "/Applications/Amphetamine.app",
+      "signed_by": [
+        "Apple Mac OS Application Signing",
+        "Apple Worldwide Developer Relations Certification Authority",
+        "Apple Root CA"
+      ],
+      "version": "5.3.2"
+    },
+    {
+      "_name": "Acme Notes",
+      "arch_kind": "arch_arm",
+      "lastModified": "2026-10-01T12:00:00Z",
+      "obtained_from": "unknown",
+      "path": "/Applications/Acme Notes.app",
+      "signed_by": [
+        "Developer ID Application: Example Developer (ABCDE12345)",
+        "Developer ID Certification Authority",
+        "Apple Root CA"
+      ],
+      "version": "0.1"
+    },
+    {
+      "_name": "Updater",
+      "arch_kind": "arch_arm",
+      "lastModified": "2026-10-01T12:00:00Z",
+      "obtained_from": "identified_developer",
+      "path": "/Users/test/Library/Application Support/Acme/Updater.app",
+      "signed_by": [
+        "Developer ID Application: Example Developer (ABCDE12345)",
+        "Developer ID Certification Authority",
+        "Apple Root CA"
+      ],
+      "version": "1.0"
+    },
+    {
+      "_name": "Old Thing",
+      "arch_kind": "arch_arm",
+      "lastModified": "2026-10-01T12:00:00Z",
+      "obtained_from": "unknown",
+      "path": "/Users/test/.Trash/Old Thing.app",
+      "signed_by": [
+        "Developer ID Application: Example Developer (ABCDE12345)",
+        "Developer ID Certification Authority",
+        "Apple Root CA"
+      ],
+      "version": "1.0"
+    },
+    {
+      "_name": "Spotlight",
+      "arch_kind": "arch_arm",
+      "lastModified": "2026-10-01T12:00:00Z",
+      "obtained_from": "apple",
+      "path": "/System/Library/Services/Spotlight.service",
+      "signed_by": [
+        "Software Signing",
+        "Apple Code Signing Certification Authority",
+        "Apple Root CA"
+      ],
+      "version": "1.0"
+    }
+  ]
+}

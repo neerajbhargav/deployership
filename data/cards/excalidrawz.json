@@ -1,0 +1,115 @@
+{
+ "slug": "excalidrawz",
+ "cask": "excalidrawz",
+ "name": "ExcalidrawZ",
+ "desc": "Excalidraw client",
+ "homepage": "https://excalidrawz.chocoford.com/",
+ "repo": "chocoford/ExcalidrawZ",
+ "maker": {
+  "login": "chocoford",
+  "name": "Chocoford",
+  "x": null,
+  "type": "User"
+ },
+ "fetched_at": "2026-11-01T01:19:02Z",
+ "facts": {
+  "installs_365d": {
+   "value": 2560,
+   "source_url": "https://formulae.brew.sh/api/cask/excalidrawz.json",
+   "field": "analytics.install.365d.excalidrawz",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "install events, not people"
+  },
+  "installs_90d": {
+   "value": 634,
+   "source_url": "https://formulae.brew.sh/api/cask/excalidrawz.json",
+   "field": "analytics.install.90d.excalidrawz",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "installs_30d": {
+   "value": 223,
+   "source_url": "https://formulae.brew.sh/api/cask/excalidrawz.json",
+   "field": "analytics.install.30d.excalidrawz",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "cask_deprecated": {
+   "value": false,
+   "source_url": "https://formulae.brew.sh/api/cask/excalidrawz.json",
+   "field": "deprecated or disabled",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "stars": {
+   "value": 1533,
+   "source_url": "https://api.github.com/repos/chocoford/ExcalidrawZ",
+   "field": "stargazers_count",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "license": {
+   "value": "MIT",
+   "source_url": "https://api.github.com/repos/chocoford/ExcalidrawZ",
+   "field": "license.spdx_id",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "created_at": {
+   "value": "2022-12-26",
+   "source_url": "https://api.github.com/repos/chocoford/ExcalidrawZ",
+   "field": "created_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "pushed_at": {
+   "value": "2026-10-24",
+   "source_url": "https://api.github.com/repos/chocoford/ExcalidrawZ",
+   "field": "pushed_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "archived": {
+   "value": false,
+   "source_url": "https://api.github.com/repos/chocoford/ExcalidrawZ",
+   "field": "archived",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "releases": {
+   "value": 56,
+   "source_url": "https://api.github.com/repos/chocoford/ExcalidrawZ/releases?per_page=100",
+   "field": "count of releases",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_downloads": {
+   "value": 51073,
+   "source_url": "https://api.github.com/repos/chocoford/ExcalidrawZ/releases?per_page=100",
+   "field": "assets[].download_count, app files only, latest 56 releases",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "installers only; may include auto-updates; not unique users"
+  },
+  "latest_release": {
+   "value": "2026-10-24",
+   "source_url": "https://api.github.com/repos/chocoford/ExcalidrawZ/releases?per_page=100",
+   "field": "max published_at, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "oldest_release_seen": {
+   "value": "2023-01-12",
+   "source_url": "https://api.github.com/repos/chocoford/ExcalidrawZ/releases?per_page=100",
+   "field": "min published_at of the releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "first_release": {
+   "value": "2023-01-12",
+   "source_url": "https://api.github.com/repos/chocoford/ExcalidrawZ/releases?per_page=100",
+   "field": "min published_at, all releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_months_12": {
+   "value": 6,
+   "source_url": "https://api.github.com/repos/chocoford/ExcalidrawZ/releases?per_page=100",
+   "field": "calendar months with a release, of the 12 complete months, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "homepage_status": {
+   "value": 200,
+   "source_url": "https://excalidrawz.chocoford.com/",
+   "field": "HTTP status (HEAD, then GET)",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  }
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "slug": "vimr",
+ "cask": "vimr",
+ "name": "VimR",
+ "desc": "GUI for the Neovim text editor",
+ "homepage": "https://github.com/qvacua/vimr",
+ "repo": "qvacua/vimr",
+ "maker": {
+  "login": "qvacua",
+  "name": "Tae Won Ha",
+  "x": "hataewon",
+  "type": "User"
+ },
+ "fetched_at": "2026-11-01T01:19:02Z",
+ "facts": {
+  "installs_365d": {
+   "value": 1568,
+   "source_url": "https://formulae.brew.sh/api/cask/vimr.json",
+   "field": "analytics.install.365d.vimr",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "install events, not people"
+  },
+  "installs_90d": {
+   "value": 240,
+   "source_url": "https://formulae.brew.sh/api/cask/vimr.json",
+   "field": "analytics.install.90d.vimr",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "installs_30d": {
+   "value": 81,
+   "source_url": "https://formulae.brew.sh/api/cask/vimr.json",
+   "field": "analytics.install.30d.vimr",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "cask_deprecated": {
+   "value": false,
+   "source_url": "https://formulae.brew.sh/api/cask/vimr.json",
+   "field": "deprecated or disabled",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "stars": {
+   "value": 7013,
+   "source_url": "https://api.github.com/repos/qvacua/vimr",
+   "field": "stargazers_count",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "license": {
+   "value": "MIT",
+   "source_url": "https://api.github.com/repos/qvacua/vimr",
+   "field": "license.spdx_id",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "created_at": {
+   "value": "2014-02-28",
+   "source_url": "https://api.github.com/repos/qvacua/vimr",
+   "field": "created_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "pushed_at": {
+   "value": "2026-10-10",
+   "source_url": "https://api.github.com/repos/qvacua/vimr",
+   "field": "pushed_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "archived": {
+   "value": false,
+   "source_url": "https://api.github.com/repos/qvacua/vimr",
+   "field": "archived",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "releases": {
+   "value": 100,
+   "source_url": "https://api.github.com/repos/qvacua/vimr/releases?per_page=100",
+   "field": "count of the 100 releases read; more exist",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_downloads": {
+   "value": 130912,
+   "source_url": "https://api.github.com/repos/qvacua/vimr/releases?per_page=100",
+   "field": "assets[].download_count, app files only, latest 100 releases",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "installers only; may include auto-updates; not unique users"
+  },
+  "latest_release": {
+   "value": "2026-10-10",
+   "source_url": "https://api.github.com/repos/qvacua/vimr/releases?per_page=100",
+   "field": "max published_at, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "oldest_release_seen": {
+   "value": "2022-02-12",
+   "source_url": "https://api.github.com/repos/qvacua/vimr/releases?per_page=100",
+   "field": "min published_at of the releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "first_release": {
+   "value": null,
+   "source_url": "https://api.github.com/repos/qvacua/vimr/releases?per_page=100",
+   "field": "min published_at, all releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_months_12": {
+   "value": 9,
+   "source_url": "https://api.github.com/repos/qvacua/vimr/releases?per_page=100",
+   "field": "calendar months with a release, of the 12 complete months, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "homepage_status": {
+   "value": 200,
+   "source_url": "https://github.com/qvacua/vimr",
+   "field": "HTTP status (HEAD, then GET)",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "sparkle": {
+   "value": {
+    "version": "v0.67.0",
+    "date": "2026-10-10"
+   },
+   "source_url": "https://raw.githubusercontent.com/qvacua/vimr/master/appcast.xml",
+   "field": "newest item: version, pubDate",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  }
+ }
+}

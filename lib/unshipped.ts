@@ -1,10 +1,15 @@
-// Unshipped import: the prompt the user runs in their own AI, and the validator for what it returns.
-// Pure functions only. The pasted reply is parsed in the browser and never uploaded; only a share link's summary reaches our servers.
+// Unshipped: projects being worked on that have not shipped yet (DECISIONS.md #42, #43). The prompt the user runs in
+// their own AI lists them; this validates what comes back and draws one Unshipped card per project.
+// Pure functions only. The pasted reply is parsed in the browser and never uploaded; only a shared card's own fields reach our servers.
 import type { CardData } from "@/components/Card";
 
+// Wire names kept from unshipped/v1. "live" is read only so it can be turned away: a shipped project gets a Deployership card.
 export const STAGES = ["chat", "repo", "built", "building", "live"] as const;
 export type Stage = (typeof STAGES)[number];
+/** The stages an Unshipped card can show, in order of progress. */
+export const UNSHIPPED_STAGES = ["chat", "repo", "building", "built"] as const satisfies readonly Stage[];
 
+// Kept for saved board rows and the resurrect brief. The import no longer asks for it and the cards never show it (#43).
 export const CAUSES = {
   already_built: "Someone already built it",
   newer_idea: "A newer idea showed up",
@@ -17,26 +22,25 @@ export type Cause = keyof typeof CAUSES;
 // The reply an assistant must give when it cannot read past chats. The prompt quotes it verbatim.
 export const NO_HISTORY_REPLY = '{"deployership":"unshipped/v1","history_access":false,"ideas":[]}';
 
-export const IMPORT_PROMPT = `Help me make my Unshipped card on Deployership.
+export const IMPORT_PROMPT = `Help me make Unshipped cards on Deployership for the projects I'm working on.
 
 First, check whether you can actually read my past conversations with you (chat history, memory, or a search over past chats). If you cannot, do not guess and do not use this conversation. Reply with exactly this and nothing else:
 ${NO_HISTORY_REPLY}
 
-If you can, look through my past conversations and list the app, product or startup ideas I talked about. For each idea give:
+If you can, look through my past conversations and list the apps, products or projects I am still working on that have not shipped yet. Leave out projects that are already live (people can use them at a public link or in a store) and projects I stopped working on. For each project give:
 - title: a short name, 6 words or fewer
 - first_mentioned: the date of the first chat where it came up, as YYYY-MM-DD
 - source_chat: the title of that chat, exactly as it appears in my chat list
 - chats: how many separate chats it came up in
-- stage: chat (only talked about), repo (I made a repo or project folder), built (I had a working version), building (I am still working on it), or live (people can use it at a public link or in a store)
+- stage: planning (talked through, nothing built yet), started (a repo or project folder exists), building (I am actively building it), or built (a working version exists, not public yet)
 - has_code: true only if the chats show code exists for it (a repo, a project folder or a working version), otherwise false
-- cause_of_death: for ideas that are not building or live, the main reason it stopped: already_built (someone already built it), newer_idea (a newer idea showed up), payments_or_login_wall (hit the payments or login wall), scope_grew (scope kept growing), or never_left_chat (never left the chat). Use null for building or live ideas.
 
 Rules:
-- Only list an idea if you can see the chat it came from. Never invent a date, a chat title or an idea. Leave out anything you are unsure about.
-- One entry per idea. If it came up in several chats, list it once and count the chats.
+- Only list a project if you can see the chat it came from. Never invent a date, a chat title or a project. Leave out anything you are unsure about.
+- One entry per project. If it came up in several chats, list it once and count the chats.
 - Reply with only the JSON, in one code block, in this shape:
 
-{"deployership":"unshipped/v1","history_access":true,"assistant":"ChatGPT, Claude or Gemini","ideas":[{"title":"","first_mentioned":"YYYY-MM-DD","source_chat":"","chats":1,"stage":"chat","has_code":false,"cause_of_death":"never_left_chat"}]}`;
+{"deployership":"unshipped/v1","history_access":true,"assistant":"ChatGPT, Claude or Gemini","ideas":[{"title":"","first_mentioned":"YYYY-MM-DD","source_chat":"","chats":1,"stage":"building","has_code":true}]}`;
 
 export type Idea = {
   title: string;
@@ -121,8 +125,8 @@ function syntaxError(text: string, offset: number, json: string): string {
 }
 
 const STAGE_ALIASES: Record<string, Stage> = {
-  idea: "chat", discussed: "chat", proposed: "chat", exploring: "chat", parked: "chat", archived: "chat",
-  prototype: "built", in_progress: "building", deployed: "live", shipped: "live", launched: "live",
+  planning: "chat", idea: "chat", discussed: "chat", proposed: "chat", exploring: "chat", parked: "chat", archived: "chat",
+  started: "repo", prototype: "built", working: "built", in_progress: "building", deployed: "live", shipped: "live", launched: "live",
 };
 const FIRST_AI_CHAT = "2022-11-30"; // ChatGPT's public launch: no chat history can be older.
 
@@ -144,9 +148,8 @@ function readIdea(raw: Raw, today: string): Idea | string {
   const said = text(raw.stage).toLowerCase().replace(/[\s-]+/g, "_");
   // Object.hasOwn, never `in` or a bare lookup: "constructor" or "__proto__" must not resolve to Object.prototype.
   const stage = (STAGES as readonly string[]).includes(said) ? (said as Stage) : Object.hasOwn(STAGE_ALIASES, said) ? STAGE_ALIASES[said] : undefined;
-  if (!stage) return `stage "${text(raw.stage)}" is not one of ${STAGES.join(", ")}`;
-  const cause = text(raw.cause_of_death);
-  if (cause && !Object.hasOwn(CAUSES, cause)) return `cause_of_death "${cause}" is not one of ${Object.keys(CAUSES).join(", ")}`;
+  if (!stage) return `stage "${text(raw.stage)}" is not one of planning, started, building, built`;
+  if (stage === "live") return "already shipped, so it gets a Deployership card instead";
   return {
     title: text(raw.title).slice(0, 80),
     firstMentioned: date,
@@ -154,7 +157,7 @@ function readIdea(raw: Raw, today: string): Idea | string {
     chats: Math.min(chats as number, 9999),
     stage,
     hasCode: raw.has_code === true,
-    cause: stage !== "building" && stage !== "live" && cause ? (cause as Cause) : null,
+    cause: null, // not asked for any more (#43); a cause_of_death in an older reply is ignored
   };
 }
 
@@ -203,66 +206,23 @@ export function parseImport(text: string, now = new Date()): ImportResult {
   return { ok: true, assistant: typeof d.assistant === "string" ? d.assistant.slice(0, 40) : null, ideas, dropped };
 }
 
-export const BUILDERS = {
-  lurker: { name: "The Lurker", line: "Reads every launch. Saves the ideas for later." },
-  finisher: { name: "The Finisher", line: "Starts few, ships most." },
-  architect: { name: "The Architect", line: "Plans it all. Builds a little." },
-  repo_collector: { name: "The Repo Collector", line: "Ships code fast, ships URLs less often." },
-  pivoter: { name: "The Pivoter", line: "Moves on the moment the ground shifts." },
-  serial_starter: { name: "The Serial Starter", line: "Always one new idea away." },
-} as const;
-export type Builder = keyof typeof BUILDERS;
+// ---------- One Unshipped card per project ----------
+export const STAGE_LABEL: Record<Stage, string> = { chat: "Planning", repo: "Started", building: "Building", built: "Built, not launched", live: "Live" };
 
-export type Summary = {
-  ideas: number;
-  gotCode: number;
-  live: number;
-  pipeline: Record<Stage, number>;
-  // title is null when hidden; sourceChat is null on a shared card (it never travels in the link).
-  comeback: { title: string | null; chats: number; since: string; sourceChat: string | null } | null;
-  topCause: { cause: Cause; count: number; of: number } | null;
-  builder: Builder;
-};
+/** What an Unshipped card shows about one project. title is null when hidden. */
+export type Project = { title: string | null; firstMentioned: string; chats: number; stage: Stage; hasCode: boolean };
+export const toProject = (i: Idea): Project => ({ title: i.title, firstMentioned: i.firstMentioned, chats: i.chats, stage: i.stage, hasCode: i.hasCode });
 
-const stopped = (i: Idea) => i.stage !== "building" && i.stage !== "live";
+const DAY = 86_400_000;
+/** Whole days from the first chat to `today`, counting the first day. Self-reported start, so the card says so. */
+export const daysInProgress = (since: string, today: string) => Math.max(1, Math.floor((Date.parse(`${today}T00:00:00Z`) - Date.parse(`${since}T00:00:00Z`)) / DAY) + 1);
 
-// Fixed rules, first match wins, so two cards with the same counts always get the same type.
-function builderType(s: Omit<Summary, "builder">): Builder {
-  if (s.ideas < 5) return "lurker";
-  if (s.live / s.ideas >= 0.3 || (s.gotCode >= 3 && s.live / s.gotCode >= 0.5)) return "finisher";
-  if (s.gotCode / s.ideas < 0.25) return "architect";
-  if (s.gotCode / s.ideas >= 0.5 && s.live / s.gotCode < 0.35) return "repo_collector";
-  if (s.topCause?.cause === "newer_idea" || s.topCause?.cause === "already_built") return "pivoter";
-  return "serial_starter";
-}
+const monthYear = (d: string) => new Date(`${d}T00:00:00Z`).toLocaleDateString("en-US", { month: "short", year: "numeric", timeZone: "UTC" });
+const realDay = (d: unknown): d is string => typeof d === "string" && /^\d{4}-\d{2}-\d{2}$/.test(d) && new Date(`${d}T00:00:00Z`).toISOString().slice(0, 10) === d;
 
-export function summarize(ideas: Idea[]): Summary {
-  const pipeline = Object.fromEntries(STAGES.map((st) => [st, ideas.filter((i) => i.stage === st).length])) as Record<Stage, number>;
-  const top = [...ideas].sort((a, b) => b.chats - a.chats || a.firstMentioned.localeCompare(b.firstMentioned))[0];
-  const dead = ideas.filter(stopped);
-  const causes = (Object.keys(CAUSES) as Cause[]).map((cause) => ({ cause, count: dead.filter((i) => i.cause === cause).length }));
-  const cause = causes.reduce((best, c) => (c.count > best.count ? c : best), causes[0]);
-  return summaryFromCounts(
-    pipeline,
-    ideas.filter((i) => i.hasCode).length,
-    top && top.chats >= 2 ? { title: top.title, chats: top.chats, since: top.firstMentioned, sourceChat: top.sourceChat } : null,
-    cause.count ? { ...cause, of: dead.length } : null,
-  );
-}
-
-export function summaryFromCounts(
-  pipeline: Record<Stage, number>,
-  gotCode: number,
-  comeback: Summary["comeback"] = null,
-  topCause: Summary["topCause"] = null,
-): Summary {
-  const ideas = STAGES.reduce((n, st) => n + pipeline[st], 0);
-  const s = { ideas, gotCode, live: pipeline.live, pipeline, comeback, topCause };
-  return { ...s, builder: builderType(s) };
-}
-
-// Share link: only the summary travels, never the idea list or chat titles. The URL is untrusted, so decoding re-checks everything.
-type Wire = { p?: unknown; g?: unknown; c?: unknown; d?: unknown };
+// Share link: only this project's card fields travel, never the reply, the chat title or other projects. The URL is untrusted,
+// so decoding re-checks everything.
+type Wire = { v?: unknown; t?: unknown; s?: unknown; f?: unknown; c?: unknown; h?: unknown };
 
 const toB64 = (s: string) => {
   let bin = "";
@@ -272,88 +232,56 @@ const toB64 = (s: string) => {
 const fromB64 = (s: string) =>
   new TextDecoder().decode(Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/")), (c) => c.charCodeAt(0)));
 
-export function encodeShare(s: Summary, hideTitles: boolean): string {
-  const w: Wire = { p: STAGES.map((st) => s.pipeline[st]), g: s.gotCode };
-  if (s.comeback) w.c = [hideTitles ? null : s.comeback.title, s.comeback.chats, s.comeback.since];
-  if (s.topCause) w.d = [s.topCause.cause, s.topCause.count, s.topCause.of];
+export function encodeShare(p: Project, hideTitle: boolean): string {
+  const w: Wire = { v: 2, t: hideTitle ? null : p.title, s: p.stage, f: p.firstMentioned, c: p.chats, h: p.hasCode };
   return toB64(JSON.stringify(w));
 }
 
-export function decodeShare(code: string): Summary | null {
+export function decodeShare(code: string, today = new Date().toISOString().slice(0, 10)): Project | null {
   let w: Wire;
   try {
     w = JSON.parse(fromB64(code));
   } catch {
     return null;
   }
-  const whole = (n: unknown, min: number, max: number): n is number => Number.isInteger(n) && (n as number) >= min && (n as number) <= max;
-  if (!w || !Array.isArray(w.p) || w.p.length !== STAGES.length || !w.p.every((n) => whole(n, 0, 99999))) return null;
-  const pipeline = Object.fromEntries(STAGES.map((st, k) => [st, (w.p as number[])[k]])) as Record<Stage, number>;
-  const ideas = (w.p as number[]).reduce((a, b) => a + b, 0);
-  if (!ideas || !whole(w.g, 0, ideas)) return null;
-
-  let comeback: Summary["comeback"] = null;
-  if (w.c !== undefined) {
-    if (!Array.isArray(w.c)) return null;
-    const [title, chats, since] = w.c;
-    const titleOk = title === null || (typeof title === "string" && title.trim() !== "" && title.length <= 80);
-    if (!titleOk || !whole(chats, 2, 9999) || typeof since !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(since)) return null;
-    comeback = { title, chats, since, sourceChat: null };
-  }
-
-  let topCause: Summary["topCause"] = null;
-  if (w.d !== undefined) {
-    if (!Array.isArray(w.d)) return null;
-    const [cause, count, of] = w.d;
-    const dead = pipeline.chat + pipeline.repo + pipeline.built;
-    if (typeof cause !== "string" || !Object.hasOwn(CAUSES, cause) || !whole(of, 1, dead) || of !== dead || !whole(count, 1, of)) return null;
-    topCause = { cause: cause as Cause, count, of };
-  }
-
-  return summaryFromCounts(pipeline, w.g as number, comeback, topCause);
+  if (!w || typeof w !== "object" || w.v !== 2) return null;
+  const titleOk = w.t === null || (typeof w.t === "string" && w.t.trim() !== "" && w.t.length <= 80);
+  const stageOk = typeof w.s === "string" && (UNSHIPPED_STAGES as readonly string[]).includes(w.s);
+  const chatsOk = Number.isInteger(w.c) && (w.c as number) >= 1 && (w.c as number) <= 9999;
+  if (!titleOk || !stageOk || !chatsOk || typeof w.h !== "boolean" || !realDay(w.f) || w.f > today || w.f < FIRST_AI_CHAT) return null;
+  return { title: w.t as string | null, stage: w.s as Stage, firstMentioned: w.f, chats: w.c as number, hasCode: w.h };
 }
 
-export const STAGE_LABEL: Record<Stage, string> = { chat: "Chat only", repo: "Repo", built: "Built", building: "Building", live: "Live" };
-const pct = (a: number, b: number) => `${Math.round((a / b) * 100)}%`;
-const monthYear = (d: string) => new Date(`${d}T00:00:00Z`).toLocaleDateString("en-US", { month: "short", year: "numeric", timeZone: "UTC" });
-
-// The Unshipped card for a summary. `source` names where the ideas came from; it is printed on the receipts.
-// Unshipped counts are self-reported (pasted from the user's own AI), so the card says so and never carries a verified tier.
-export function unshippedCard(s: Summary, opts: { hideTitles: boolean; source: string; date: string; dropped?: number }): CardData {
-  const { comeback, topCause } = s;
-  const builder = BUILDERS[s.builder];
-  const facts: NonNullable<CardData["facts"]> = [];
-  if (comeback)
-    facts.push({
-      label: "Keep coming back to",
-      value: opts.hideTitles || comeback.title === null ? null : comeback.title,
-      note: `${comeback.chats} chats, since ${monthYear(comeback.since)}`,
-    });
-  if (topCause) facts.push({ label: "Top cause of death", value: CAUSES[topCause.cause], note: `${topCause.count} of ${topCause.of} ideas` });
-  facts.push({ label: "Builder type", value: builder.name, note: builder.line });
-
-  const receipt = (what: string, value: string, field: string) => ({ what, value, source: `Self-reported: ${opts.source}`, field, fetched: opts.date });
+// The Unshipped card for one project. Everything on it is self-reported (read from the user's own AI or export), so it
+// says so, sits on matte unminted stock and never carries a verified tier. It mints into a Deployership card when it ships.
+export function unshippedCard(
+  p: Project,
+  opts: { source: string; date: string; provenance?: "Self-reported" | "Imported from history" },
+): CardData {
+  const provenance = opts.provenance ?? "Self-reported";
+  const days = opts.date ? daysInProgress(p.firstMentioned, opts.date) : null;
+  const receipt = (what: string, value: string, field: string) => ({ what, value, source: `${provenance}: ${opts.source}`, field, fetched: opts.date });
   return {
     slug: "unshipped",
-    name: "Unshipped",
-    provenance: "Self-reported",
-    line: "Ideas from your AI chats",
-    figure: { amount: String(s.ideas), currency: false, label: `Ideas, ${s.gotCode} got code, ${s.live} live` },
-    stats: [],
-    facts,
-    pipeline: STAGES.map((st) => ({ label: STAGE_LABEL[st], count: s.pipeline[st] })),
-    stamp: "Unminted",
+    name: p.title ?? "Unshipped project",
+    provenance,
+    line: p.title ? "Not shipped yet" : "Title hidden by its builder",
+    figure: days
+      ? { amount: days.toLocaleString("en-US"), currency: false, label: days === 1 ? "Day in progress" : "Days in progress", note: `Since ${monthYear(p.firstMentioned)}` }
+      : { amount: monthYear(p.firstMentioned), currency: false, label: "In progress since" },
+    stats: [
+      { value: STAGE_LABEL[p.stage], label: "Stage" },
+      { value: p.chats.toLocaleString("en-US"), label: p.chats === 1 ? "Chat" : "Chats" },
+      { value: p.hasCode ? "Yes" : "Not yet", label: "Code" },
+    ],
+    stamp: "Not yet shipped",
     fetched: opts.date,
-    method: `Counted from the ideas your assistant listed, each with a date and a chat title${opts.dropped ? `; ${opts.dropped} without one were left out` : ""}. Builder type and cause of death come from fixed lists.`,
+    method: `Self-reported. Days in progress count from the first chat where this project came up. The stage and the code flag are what the builder's assistant read, checked by the builder. When it ships and the public record shows it, it mints into a Deployership card.`,
     receipts: [
-      receipt("Ideas", String(s.ideas), "ideas with a date and a chat title"),
-      receipt("Got code", String(s.gotCode), "ideas marked has_code: true"),
-      receipt("Live", String(s.live), "stage live"),
-      ...(comeback
-        ? [receipt("Keep coming back to", `${comeback.chats} chats`, opts.hideTitles || !comeback.sourceChat ? `first ${comeback.since}` : `first ${comeback.since} in "${comeback.sourceChat}"`)]
-        : []),
-      ...(topCause ? [receipt("Top cause of death", `${topCause.count} of ${topCause.of}`, CAUSES[topCause.cause])] : []),
-      receipt("Builder type", builder.name, `${pct(s.gotCode, s.ideas)} got code, ${s.gotCode ? pct(s.live, s.gotCode) : "0%"} of those live`),
+      receipt("Days in progress", days ? String(days) : "not counted", `from first_mentioned ${p.firstMentioned}`),
+      receipt("Stage", STAGE_LABEL[p.stage], "stage"),
+      receipt("Chats", String(p.chats), "chats it came up in"),
+      receipt("Code", p.hasCode ? "exists" : "none yet", "has_code"),
     ],
   };
 }

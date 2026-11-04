@@ -1,0 +1,115 @@
+{
+ "slug": "qdirstat",
+ "cask": "qdirstat",
+ "name": "QDirStat",
+ "desc": "Disk utilisation visualiser",
+ "homepage": "https://github.com/jesusha123/qdirstat-macos/",
+ "repo": "jesusha123/qdirstat-macos",
+ "maker": {
+  "login": "jesusha123",
+  "name": "Jesus Herrera Arroyo",
+  "x": null,
+  "type": "User"
+ },
+ "fetched_at": "2026-11-01T01:19:02Z",
+ "facts": {
+  "installs_365d": {
+   "value": 1777,
+   "source_url": "https://formulae.brew.sh/api/cask/qdirstat.json",
+   "field": "analytics.install.365d.qdirstat",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "install events, not people"
+  },
+  "installs_90d": {
+   "value": 432,
+   "source_url": "https://formulae.brew.sh/api/cask/qdirstat.json",
+   "field": "analytics.install.90d.qdirstat",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "installs_30d": {
+   "value": 158,
+   "source_url": "https://formulae.brew.sh/api/cask/qdirstat.json",
+   "field": "analytics.install.30d.qdirstat",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "cask_deprecated": {
+   "value": false,
+   "source_url": "https://formulae.brew.sh/api/cask/qdirstat.json",
+   "field": "deprecated or disabled",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "stars": {
+   "value": 137,
+   "source_url": "https://api.github.com/repos/jesusha123/qdirstat-macos",
+   "field": "stargazers_count",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "license": {
+   "value": "GPL-2.0",
+   "source_url": "https://api.github.com/repos/jesusha123/qdirstat-macos",
+   "field": "license.spdx_id",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "created_at": {
+   "value": "2024-02-12",
+   "source_url": "https://api.github.com/repos/jesusha123/qdirstat-macos",
+   "field": "created_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "pushed_at": {
+   "value": "2026-09-27",
+   "source_url": "https://api.github.com/repos/jesusha123/qdirstat-macos",
+   "field": "pushed_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "archived": {
+   "value": false,
+   "source_url": "https://api.github.com/repos/jesusha123/qdirstat-macos",
+   "field": "archived",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "releases": {
+   "value": 6,
+   "source_url": "https://api.github.com/repos/jesusha123/qdirstat-macos/releases?per_page=100",
+   "field": "count of releases",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_downloads": {
+   "value": 14454,
+   "source_url": "https://api.github.com/repos/jesusha123/qdirstat-macos/releases?per_page=100",
+   "field": "assets[].download_count, app files only, latest 6 releases",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "installers only; may include auto-updates; not unique users"
+  },
+  "latest_release": {
+   "value": "2026-09-27",
+   "source_url": "https://api.github.com/repos/jesusha123/qdirstat-macos/releases?per_page=100",
+   "field": "max published_at, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "oldest_release_seen": {
+   "value": "2024-02-12",
+   "source_url": "https://api.github.com/repos/jesusha123/qdirstat-macos/releases?per_page=100",
+   "field": "min published_at of the releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "first_release": {
+   "value": "2024-02-12",
+   "source_url": "https://api.github.com/repos/jesusha123/qdirstat-macos/releases?per_page=100",
+   "field": "min published_at, all releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_months_12": {
+   "value": 4,
+   "source_url": "https://api.github.com/repos/jesusha123/qdirstat-macos/releases?per_page=100",
+   "field": "calendar months with a release, of the 12 complete months, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "homepage_status": {
+   "value": 200,
+   "source_url": "https://github.com/jesusha123/qdirstat-macos/",
+   "field": "HTTP status (HEAD, then GET)",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  }
+ }
+}

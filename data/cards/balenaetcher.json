@@ -1,0 +1,115 @@
+{
+ "slug": "balenaetcher",
+ "cask": "balenaetcher",
+ "name": "Etcher",
+ "desc": "Tool to flash OS images to SD cards & USB drives",
+ "homepage": "https://balena.io/etcher",
+ "repo": "balena-io/etcher",
+ "maker": {
+  "login": "balena-io",
+  "name": "balena",
+  "x": null,
+  "type": "Organization"
+ },
+ "fetched_at": "2026-11-01T01:19:02Z",
+ "facts": {
+  "installs_365d": {
+   "value": 34548,
+   "source_url": "https://formulae.brew.sh/api/cask/balenaetcher.json",
+   "field": "analytics.install.365d.balenaetcher",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "install events, not people"
+  },
+  "installs_90d": {
+   "value": 8554,
+   "source_url": "https://formulae.brew.sh/api/cask/balenaetcher.json",
+   "field": "analytics.install.90d.balenaetcher",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "installs_30d": {
+   "value": 3461,
+   "source_url": "https://formulae.brew.sh/api/cask/balenaetcher.json",
+   "field": "analytics.install.30d.balenaetcher",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "cask_deprecated": {
+   "value": false,
+   "source_url": "https://formulae.brew.sh/api/cask/balenaetcher.json",
+   "field": "deprecated or disabled",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "stars": {
+   "value": 34628,
+   "source_url": "https://api.github.com/repos/balena-io/etcher",
+   "field": "stargazers_count",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "license": {
+   "value": "Apache-2.0",
+   "source_url": "https://api.github.com/repos/balena-io/etcher",
+   "field": "license.spdx_id",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "created_at": {
+   "value": "2015-10-27",
+   "source_url": "https://api.github.com/repos/balena-io/etcher",
+   "field": "created_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "pushed_at": {
+   "value": "2026-10-23",
+   "source_url": "https://api.github.com/repos/balena-io/etcher",
+   "field": "pushed_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "archived": {
+   "value": false,
+   "source_url": "https://api.github.com/repos/balena-io/etcher",
+   "field": "archived",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "releases": {
+   "value": 100,
+   "source_url": "https://api.github.com/repos/balena-io/etcher/releases?per_page=100",
+   "field": "count of the 100 releases read; more exist",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_downloads": {
+   "value": 51764069,
+   "source_url": "https://api.github.com/repos/balena-io/etcher/releases?per_page=100",
+   "field": "assets[].download_count, app files only, latest 100 releases",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "installers only; may include auto-updates; not unique users"
+  },
+  "latest_release": {
+   "value": "2026-10-22",
+   "source_url": "https://api.github.com/repos/balena-io/etcher/releases?per_page=100",
+   "field": "max published_at, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "oldest_release_seen": {
+   "value": "2022-12-08",
+   "source_url": "https://api.github.com/repos/balena-io/etcher/releases?per_page=100",
+   "field": "min published_at of the releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "first_release": {
+   "value": null,
+   "source_url": "https://api.github.com/repos/balena-io/etcher/releases?per_page=100",
+   "field": "min published_at, all releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_months_12": {
+   "value": 3,
+   "source_url": "https://api.github.com/repos/balena-io/etcher/releases?per_page=100",
+   "field": "calendar months with a release, of the 12 complete months, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "homepage_status": {
+   "value": 200,
+   "source_url": "https://balena.io/etcher",
+   "field": "HTTP status (HEAD, then GET)",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  }
+ }
+}

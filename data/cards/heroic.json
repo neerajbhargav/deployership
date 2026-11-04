@@ -1,0 +1,115 @@
+{
+ "slug": "heroic",
+ "cask": "heroic",
+ "name": "Heroic Games Launcher",
+ "desc": "Game launcher",
+ "homepage": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/",
+ "repo": "Heroic-Games-Launcher/HeroicGamesLauncher",
+ "maker": {
+  "login": "Heroic-Games-Launcher",
+  "name": "Heroic Games Launcher",
+  "x": "HeroicLauncher",
+  "type": "Organization"
+ },
+ "fetched_at": "2026-11-01T01:19:02Z",
+ "facts": {
+  "installs_365d": {
+   "value": 3762,
+   "source_url": "https://formulae.brew.sh/api/cask/heroic.json",
+   "field": "analytics.install.365d.heroic",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "install events, not people"
+  },
+  "installs_90d": {
+   "value": 1129,
+   "source_url": "https://formulae.brew.sh/api/cask/heroic.json",
+   "field": "analytics.install.90d.heroic",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "installs_30d": {
+   "value": 441,
+   "source_url": "https://formulae.brew.sh/api/cask/heroic.json",
+   "field": "analytics.install.30d.heroic",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "cask_deprecated": {
+   "value": false,
+   "source_url": "https://formulae.brew.sh/api/cask/heroic.json",
+   "field": "deprecated or disabled",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "stars": {
+   "value": 12559,
+   "source_url": "https://api.github.com/repos/Heroic-Games-Launcher/HeroicGamesLauncher",
+   "field": "stargazers_count",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "license": {
+   "value": "GPL-3.0",
+   "source_url": "https://api.github.com/repos/Heroic-Games-Launcher/HeroicGamesLauncher",
+   "field": "license.spdx_id",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "created_at": {
+   "value": "2020-12-30",
+   "source_url": "https://api.github.com/repos/Heroic-Games-Launcher/HeroicGamesLauncher",
+   "field": "created_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "pushed_at": {
+   "value": "2026-10-31",
+   "source_url": "https://api.github.com/repos/Heroic-Games-Launcher/HeroicGamesLauncher",
+   "field": "pushed_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "archived": {
+   "value": false,
+   "source_url": "https://api.github.com/repos/Heroic-Games-Launcher/HeroicGamesLauncher",
+   "field": "archived",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "releases": {
+   "value": 100,
+   "source_url": "https://api.github.com/repos/Heroic-Games-Launcher/HeroicGamesLauncher/releases?per_page=100",
+   "field": "count of the 100 releases read; more exist",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_downloads": {
+   "value": 3123622,
+   "source_url": "https://api.github.com/repos/Heroic-Games-Launcher/HeroicGamesLauncher/releases?per_page=100",
+   "field": "assets[].download_count, app files only, latest 100 releases",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "installers only; may include auto-updates; not unique users"
+  },
+  "latest_release": {
+   "value": "2026-10-15",
+   "source_url": "https://api.github.com/repos/Heroic-Games-Launcher/HeroicGamesLauncher/releases?per_page=100",
+   "field": "max published_at, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "oldest_release_seen": {
+   "value": "2021-02-19",
+   "source_url": "https://api.github.com/repos/Heroic-Games-Launcher/HeroicGamesLauncher/releases?per_page=100",
+   "field": "min published_at of the releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "first_release": {
+   "value": null,
+   "source_url": "https://api.github.com/repos/Heroic-Games-Launcher/HeroicGamesLauncher/releases?per_page=100",
+   "field": "min published_at, all releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_months_12": {
+   "value": 7,
+   "source_url": "https://api.github.com/repos/Heroic-Games-Launcher/HeroicGamesLauncher/releases?per_page=100",
+   "field": "calendar months with a release, of the 12 complete months, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "homepage_status": {
+   "value": 200,
+   "source_url": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/",
+   "field": "HTTP status (HEAD, then GET)",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  }
+ }
+}

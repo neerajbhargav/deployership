@@ -23,6 +23,8 @@ export type CardData = {
   stamp?: string;
   /** Who stands behind the numbers, e.g. "Self-reported". Replaces the serial; verified cards leave it out. */
   provenance?: string;
+  /** Text around the seal, for cards with no earned tier. Default: the tier name and "Verified" (or "Not yet shipped"). */
+  seal?: string;
   fetched: string;
   method?: string;
   receipts: Receipt[];
@@ -212,7 +214,7 @@ export default function Card({ data, tier, className }: { data: CardData; tier: 
               </div>
               {data.stamp && <div className="dc-corner dc-br">{data.stamp}</div>}
 
-              <div className="dc-seal" aria-label={`Tier: ${TIER_NAME[tier]}`}>
+              <div className="dc-seal" aria-label={data.seal ?? `Tier: ${TIER_NAME[tier]}`}>
                 <svg viewBox="-50 -50 100 100" aria-hidden>
                   <defs>
                     <path id={`s${uid}`} d="M0,-36 a36,36 0 1,1 0,72 a36,36 0 1,1 0,-72" />
@@ -221,7 +223,7 @@ export default function Card({ data, tier, className }: { data: CardData; tier: 
                   <circle r="27" className="dc-seal-rim" />
                   <text className="dc-seal-text">
                     <textPath href={`#s${uid}`} startOffset="0" textLength="222">
-                      {`${TIER_NAME[tier]} · ${matte ? "Not yet shipped" : "Verified"} · `.toUpperCase()}
+                      {`${data.seal ?? `${TIER_NAME[tier]} · ${matte ? "Not yet shipped" : "Verified"}`} · `.toUpperCase()}
                     </textPath>
                   </text>
                   <text className="dc-seal-mark" y="9">

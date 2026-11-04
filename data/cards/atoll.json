@@ -1,0 +1,124 @@
+{
+ "slug": "atoll",
+ "cask": "atoll",
+ "name": "Atoll",
+ "desc": "Dynamic Island for the MacBook notch",
+ "homepage": "https://getatoll.app/",
+ "repo": "Ebullioscopic/Atoll",
+ "maker": {
+  "login": "Ebullioscopic",
+  "name": "Hariharan Mudaliar",
+  "x": "kryoscopic",
+  "type": "User"
+ },
+ "fetched_at": "2026-11-01T01:19:02Z",
+ "facts": {
+  "installs_365d": {
+   "value": 1540,
+   "source_url": "https://formulae.brew.sh/api/cask/atoll.json",
+   "field": "analytics.install.365d.atoll",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "install events, not people"
+  },
+  "installs_90d": {
+   "value": 879,
+   "source_url": "https://formulae.brew.sh/api/cask/atoll.json",
+   "field": "analytics.install.90d.atoll",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "installs_30d": {
+   "value": 264,
+   "source_url": "https://formulae.brew.sh/api/cask/atoll.json",
+   "field": "analytics.install.30d.atoll",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "cask_deprecated": {
+   "value": false,
+   "source_url": "https://formulae.brew.sh/api/cask/atoll.json",
+   "field": "deprecated or disabled",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "stars": {
+   "value": 5139,
+   "source_url": "https://api.github.com/repos/Ebullioscopic/Atoll",
+   "field": "stargazers_count",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "license": {
+   "value": "GPL-3.0",
+   "source_url": "https://api.github.com/repos/Ebullioscopic/Atoll",
+   "field": "license.spdx_id",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "created_at": {
+   "value": "2024-11-01",
+   "source_url": "https://api.github.com/repos/Ebullioscopic/Atoll",
+   "field": "created_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "pushed_at": {
+   "value": "2026-11-01",
+   "source_url": "https://api.github.com/repos/Ebullioscopic/Atoll",
+   "field": "pushed_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "archived": {
+   "value": false,
+   "source_url": "https://api.github.com/repos/Ebullioscopic/Atoll",
+   "field": "archived",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "releases": {
+   "value": 29,
+   "source_url": "https://api.github.com/repos/Ebullioscopic/Atoll/releases?per_page=100",
+   "field": "count of releases",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_downloads": {
+   "value": 168920,
+   "source_url": "https://api.github.com/repos/Ebullioscopic/Atoll/releases?per_page=100",
+   "field": "assets[].download_count, app files only, latest 29 releases",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "installers only; may include auto-updates; not unique users"
+  },
+  "latest_release": {
+   "value": "2026-07-24",
+   "source_url": "https://api.github.com/repos/Ebullioscopic/Atoll/releases?per_page=100",
+   "field": "max published_at, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "oldest_release_seen": {
+   "value": "2025-09-06",
+   "source_url": "https://api.github.com/repos/Ebullioscopic/Atoll/releases?per_page=100",
+   "field": "min published_at of the releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "first_release": {
+   "value": "2025-09-06",
+   "source_url": "https://api.github.com/repos/Ebullioscopic/Atoll/releases?per_page=100",
+   "field": "min published_at, all releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_months_12": {
+   "value": 3,
+   "source_url": "https://api.github.com/repos/Ebullioscopic/Atoll/releases?per_page=100",
+   "field": "calendar months with a release, of the 12 complete months, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "homepage_status": {
+   "value": 200,
+   "source_url": "https://getatoll.app/",
+   "field": "HTTP status (HEAD, then GET)",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "sparkle": {
+   "value": {
+    "version": "2.3.3",
+    "date": "2026-09-07"
+   },
+   "source_url": "https://github.com/Ebullioscopic/Atoll/releases/download/v2.3.3-beta.3/appcast.xml",
+   "field": "newest item: version, pubDate",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  }
+ }
+}

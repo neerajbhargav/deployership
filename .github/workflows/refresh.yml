@@ -1,0 +1,62 @@
+name: Refresh card evidence
+# Daily: re-fetch the public evidence for every Series 1 card, commit the changed data/cards/*.json,
+# and keep the raw responses as an artifact. Tiers are recomputed from these files at build time.
+on:
+  schedule:
+    - cron: "17 9 * * *" # 09:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch evidence
+        id: fetch
+        continue-on-error: true # failed cards keep yesterday's file; the last step reports them
+        env:
+          # The default token allows about 1,000 API calls an hour; a full run needs about 1,500.
+          # EVIDENCE_TOKEN is a fine-grained token with public read access only (docs/STACK.md).
+          GH_TOKEN: ${{ secrets.EVIDENCE_TOKEN || github.token }}
+        run: python3 scripts/refresh.py --series1
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24 # runs scripts/*.ts as is (type stripping)
+
+      - name: Record milestones
+        # First-seen date per milestone, from the new cards against yesterday's data/milestones.json.
+        run: node scripts/milestones.ts
+
+      - name: Commit changed cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/cards data/milestones.json
+          if git diff --cached --quiet; then
+            echo "No card changed."
+          else
+            git commit -m "Refresh card evidence $(date -u +%F)"
+            git push
+          fi
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: raw-responses
+          path: data/raw
+          retention-days: 90
+
+      - name: Fail if any card failed
+        if: steps.fetch.outcome == 'failure'
+        run: |
+          echo "Some cards failed to refresh; see the Fetch evidence step."
+          exit 1

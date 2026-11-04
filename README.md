@@ -4,7 +4,7 @@
 
 **Status:** Slice 0 (the card component) is built; see `docs/STATUS.md`. Scope: everything discussed ships as v1.
 
-Run it: `npm install`, then `npm run dev` (webpack). Build: `npx next build --webpack`. Tests: `npm test` (add `BASE_URL=http://localhost:3107` to also hit the share routes) and `python3 reference/test_downloads.py`. Card evidence: `python3 scripts/refresh.py handy stats` (needs `gh` logged in).
+Run it: `npm install`, then `npm run dev` (webpack). Build: `npx next build --webpack`. Tests: `npm test` (add `BASE_URL=http://localhost:3107` to also hit the share routes) and `python3 reference/test_downloads.py`. Card evidence: `python3 scripts/refresh.py handy stats`, or `--series1` for all 197 candidates (needs `gh` logged in; about 25 minutes, because the App Store lookup allows about 20 calls a minute). Raw responses land in `data/raw/` (gitignored). Workflows in `.github/workflows/` run the daily refresh and the scc rebuild cost once the repo is on GitHub.
 
 Start with `CLAUDE.md`. It lists the read order and the hard rules.
 

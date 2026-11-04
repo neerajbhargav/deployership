@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import Card from "@/components/Card";
 import { TIER_NAME } from "@/lib/evidence";
@@ -8,7 +7,8 @@ import { proofCard } from "@/lib/proof";
 
 type Props = { params: Promise<{ slug: string }> };
 
-export const dynamicParams = false;
+// On-demand rendering stays on: tokens like "thaw@beta" arrive with a literal "@" that the prebuilt list stores encoded.
+// loadCard still rejects anything that is not a known card, so unknown slugs 404.
 export const generateStaticParams = () => cardSlugs().map((slug) => ({ slug }));
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -27,11 +27,6 @@ export default async function ProofPage({ params }: Props) {
 
   return (
     <main className="mx-auto max-w-[1180px] px-4 pb-24 sm:px-8">
-      <header className="flex items-baseline justify-between py-6 text-ink-2">
-        <Link href="/" className="font-display text-[19px] text-ink">
-          Deployership
-        </Link>
-      </header>
 
       <section className="grid items-center gap-12 pt-6 md:grid-cols-[minmax(0,1fr)_minmax(0,600px)] md:pt-14">
         <div className="md:order-2">
@@ -60,7 +55,7 @@ export default async function ProofPage({ params }: Props) {
               Nothing yet: the homepage did not answer, or there is no release on record.
             </p>
           )}
-          <a href={data.claimUrl} className="mt-6 inline-block text-[14px] underline decoration-line underline-offset-4">
+          <a href={`/auth/claim/${e.slug}`} className="mt-6 inline-block text-[14px] underline decoration-line underline-offset-4">
             Builder? Claim or remove this card
           </a>
         </div>

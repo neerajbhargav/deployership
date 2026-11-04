@@ -1,0 +1,511 @@
+[
+  {
+    "title": "Kyoto spring trip",
+    "create_time": 1777723200.0,
+    "update_time": 1777726800.0,
+    "mapping": {
+      "root": {
+        "id": "root",
+        "message": null,
+        "parent": null,
+        "children": [
+          "6801a1b2-0000-4000-8000-000000000003-n0"
+        ]
+      },
+      "6801a1b2-0000-4000-8000-000000000003-n0": {
+        "id": "6801a1b2-0000-4000-8000-000000000003-n0",
+        "message": {
+          "id": "6801a1b2-0000-4000-8000-000000000003-n0",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1777723200.0,
+          "update_time": null,
+          "content": {
+            "content_type": "multimodal_text",
+            "parts": [
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-Fixture1",
+                "size_bytes": 1024,
+                "width": 64,
+                "height": 64
+              },
+              "Plan a trip to Kyoto in spring for four people"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "root",
+        "children": [
+          "6801a1b2-0000-4000-8000-000000000003-n1"
+        ]
+      },
+      "6801a1b2-0000-4000-8000-000000000003-n1": {
+        "id": "6801a1b2-0000-4000-8000-000000000003-n1",
+        "message": {
+          "id": "6801a1b2-0000-4000-8000-000000000003-n1",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1777723260.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Here is a five day plan."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "6801a1b2-0000-4000-8000-000000000003-n0",
+        "children": []
+      }
+    },
+    "moderation_results": [],
+    "current_node": "6801a1b2-0000-4000-8000-000000000003-n1",
+    "plugin_ids": null,
+    "conversation_id": "6801a1b2-0000-4000-8000-000000000003",
+    "conversation_template_id": null,
+    "gizmo_id": null,
+    "gizmo_type": null,
+    "is_archived": false,
+    "is_starred": null,
+    "safe_urls": [],
+    "default_model_slug": "gpt-4o",
+    "conversation_origin": null,
+    "voice": null,
+    "async_status": null,
+    "disabled_tool_ids": [],
+    "id": "6801a1b2-0000-4000-8000-000000000003"
+  },
+  {
+    "title": "Scaling recipes by servings",
+    "create_time": 1773489600.0,
+    "update_time": 1773493200.0,
+    "mapping": {
+      "root": {
+        "id": "root",
+        "message": null,
+        "parent": null,
+        "children": [
+          "6801a1b2-0000-4000-8000-000000000001-n0"
+        ]
+      },
+      "6801a1b2-0000-4000-8000-000000000001-n0": {
+        "id": "6801a1b2-0000-4000-8000-000000000001-n0",
+        "message": {
+          "id": "6801a1b2-0000-4000-8000-000000000001-n0",
+          "author": {
+            "role": "system",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1773489600.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1.0,
+          "metadata": {
+            "is_visually_hidden_from_conversation": true
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "root",
+        "children": [
+          "6801a1b2-0000-4000-8000-000000000001-n1"
+        ]
+      },
+      "6801a1b2-0000-4000-8000-000000000001-n1": {
+        "id": "6801a1b2-0000-4000-8000-000000000001-n1",
+        "message": {
+          "id": "6801a1b2-0000-4000-8000-000000000001-n1",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1773489660.0,
+          "update_time": null,
+          "content": {
+            "content_type": "user_editable_context",
+            "user_profile": "I build apps.",
+            "user_instructions": "Be brief."
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1.0,
+          "metadata": {
+            "is_visually_hidden_from_conversation": true
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "6801a1b2-0000-4000-8000-000000000001-n0",
+        "children": [
+          "6801a1b2-0000-4000-8000-000000000001-n2"
+        ]
+      },
+      "6801a1b2-0000-4000-8000-000000000001-n2": {
+        "id": "6801a1b2-0000-4000-8000-000000000001-n2",
+        "message": {
+          "id": "6801a1b2-0000-4000-8000-000000000001-n2",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1773489720.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "How do I scale a recipe from 4 servings to 12 without ruining the baking powder ratio?"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "6801a1b2-0000-4000-8000-000000000001-n1",
+        "children": [
+          "6801a1b2-0000-4000-8000-000000000001-n3"
+        ]
+      },
+      "6801a1b2-0000-4000-8000-000000000001-n3": {
+        "id": "6801a1b2-0000-4000-8000-000000000001-n3",
+        "message": {
+          "id": "6801a1b2-0000-4000-8000-000000000001-n3",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1773489780.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Multiply by three, but adjust leavening."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "6801a1b2-0000-4000-8000-000000000001-n2",
+        "children": [
+          "6801a1b2-0000-4000-8000-000000000001-n4"
+        ]
+      },
+      "6801a1b2-0000-4000-8000-000000000001-n4": {
+        "id": "6801a1b2-0000-4000-8000-000000000001-n4",
+        "message": {
+          "id": "6801a1b2-0000-4000-8000-000000000001-n4",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1773489840.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Could this be an app? Paste a recipe, pick servings, get the new amounts."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "6801a1b2-0000-4000-8000-000000000001-n3",
+        "children": [
+          "6801a1b2-0000-4000-8000-000000000001-n5"
+        ]
+      },
+      "6801a1b2-0000-4000-8000-000000000001-n5": {
+        "id": "6801a1b2-0000-4000-8000-000000000001-n5",
+        "message": {
+          "id": "6801a1b2-0000-4000-8000-000000000001-n5",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1773489900.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Yes. A simple web app would work."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "6801a1b2-0000-4000-8000-000000000001-n4",
+        "children": [
+          "6801a1b2-0000-4000-8000-000000000001-n6"
+        ]
+      },
+      "6801a1b2-0000-4000-8000-000000000001-n6": {
+        "id": "6801a1b2-0000-4000-8000-000000000001-n6",
+        "message": {
+          "id": "6801a1b2-0000-4000-8000-000000000001-n6",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1773489960.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Ok I pushed the first version to a github repo, help me add unit conversion"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "6801a1b2-0000-4000-8000-000000000001-n5",
+        "children": []
+      }
+    },
+    "moderation_results": [],
+    "current_node": "6801a1b2-0000-4000-8000-000000000001-n6",
+    "plugin_ids": null,
+    "conversation_id": "6801a1b2-0000-4000-8000-000000000001",
+    "conversation_template_id": null,
+    "gizmo_id": null,
+    "gizmo_type": null,
+    "is_archived": false,
+    "is_starred": null,
+    "safe_urls": [],
+    "default_model_slug": "gpt-4o",
+    "conversation_origin": null,
+    "voice": null,
+    "async_status": null,
+    "disabled_tool_ids": [],
+    "id": "6801a1b2-0000-4000-8000-000000000001"
+  },
+  {
+    "title": "Recipe app pricing",
+    "create_time": 1774008000.0,
+    "update_time": 1774011600.0,
+    "mapping": {
+      "root": {
+        "id": "root",
+        "message": null,
+        "parent": null,
+        "children": [
+          "6801a1b2-0000-4000-8000-000000000002-n0"
+        ]
+      },
+      "6801a1b2-0000-4000-8000-000000000002-n0": {
+        "id": "6801a1b2-0000-4000-8000-000000000002-n0",
+        "message": {
+          "id": "6801a1b2-0000-4000-8000-000000000002-n0",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1774008000.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "What should a recipe scaling app charge per month?"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "root",
+        "children": [
+          "6801a1b2-0000-4000-8000-000000000002-n1"
+        ]
+      },
+      "6801a1b2-0000-4000-8000-000000000002-n1": {
+        "id": "6801a1b2-0000-4000-8000-000000000002-n1",
+        "message": {
+          "id": "6801a1b2-0000-4000-8000-000000000002-n1",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1774008060.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Most charge between two and five dollars."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "6801a1b2-0000-4000-8000-000000000002-n0",
+        "children": []
+      }
+    },
+    "moderation_results": [],
+    "current_node": "6801a1b2-0000-4000-8000-000000000002-n1",
+    "plugin_ids": null,
+    "conversation_id": "6801a1b2-0000-4000-8000-000000000002",
+    "conversation_template_id": null,
+    "gizmo_id": null,
+    "gizmo_type": null,
+    "is_archived": false,
+    "is_starred": null,
+    "safe_urls": [],
+    "default_model_slug": "gpt-4o",
+    "conversation_origin": null,
+    "voice": null,
+    "async_status": null,
+    "disabled_tool_ids": [],
+    "id": "6801a1b2-0000-4000-8000-000000000002"
+  },
+  {
+    "title": "Leaky faucet",
+    "create_time": 1781092800.0,
+    "update_time": 1781096400.0,
+    "mapping": {
+      "root": {
+        "id": "root",
+        "message": null,
+        "parent": null,
+        "children": [
+          "6801a1b2-0000-4000-8000-000000000004-n0"
+        ]
+      },
+      "6801a1b2-0000-4000-8000-000000000004-n0": {
+        "id": "6801a1b2-0000-4000-8000-000000000004-n0",
+        "message": {
+          "id": "6801a1b2-0000-4000-8000-000000000004-n0",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1781092800.0,
+          "update_time": null,
+          "content": {
+            "content_type": "multimodal_text",
+            "parts": [
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-Fixture2",
+                "size_bytes": 2048,
+                "width": 64,
+                "height": 64
+              }
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "root",
+        "children": [
+          "6801a1b2-0000-4000-8000-000000000004-n1"
+        ]
+      },
+      "6801a1b2-0000-4000-8000-000000000004-n1": {
+        "id": "6801a1b2-0000-4000-8000-000000000004-n1",
+        "message": {
+          "id": "6801a1b2-0000-4000-8000-000000000004-n1",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1781092860.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "That looks like a worn washer."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "6801a1b2-0000-4000-8000-000000000004-n0",
+        "children": []
+      }
+    },
+    "moderation_results": [],
+    "current_node": "6801a1b2-0000-4000-8000-000000000004-n1",
+    "plugin_ids": null,
+    "conversation_id": "6801a1b2-0000-4000-8000-000000000004",
+    "conversation_template_id": null,
+    "gizmo_id": null,
+    "gizmo_type": null,
+    "is_archived": false,
+    "is_starred": null,
+    "safe_urls": [],
+    "default_model_slug": "gpt-4o",
+    "conversation_origin": null,
+    "voice": null,
+    "async_status": null,
+    "disabled_tool_ids": [],
+    "id": "6801a1b2-0000-4000-8000-000000000004"
+  }
+]

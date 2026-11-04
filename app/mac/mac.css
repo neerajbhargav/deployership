@@ -1,0 +1,56 @@
+/* Your Mac: the tap-to-pick grid, and the card's frame microtext (the app list is self-reported, so it never says "verified"). */
+
+.mac-card .dc-frame::after {
+  content: "APP LIST SELF-REPORTED \00B7 MATCHED TO HOMEBREW AND GITHUB \00B7 APP LIST SELF-REPORTED \00B7 MATCHED TO HOMEBREW AND GITHUB";
+}
+
+/* "Open source of 31 checked" wraps as two even lines, not one word on the second. */
+.mac-card .dc-stats dt { text-wrap: balance; }
+
+.mac-grid { scrollbar-width: thin; overscroll-behavior: contain; }
+
+.mac-tile {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 2px 9px;
+  border-radius: 14px;
+  color: var(--ink-page-2);
+  -webkit-tap-highlight-color: transparent;
+}
+.mac-tile:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+
+/* An engraved coin, like the card's medallion; picked, it fills with ink. */
+.mac-disc {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: repeating-radial-gradient(circle at 50% 50%, transparent 0 2px, rgb(127 127 127 / 0.07) 2.4px 2.8px);
+  font: 500 21px/1 var(--font-serif);
+  color: var(--ink-page);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.mac-tname {
+  font-size: 12px;
+  line-height: 1.25;
+  text-align: center;
+  overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.mac-tile[aria-pressed="true"] { color: var(--ink-page); }
+.mac-tile[aria-pressed="true"] .mac-disc { background: var(--ink-page); border-color: var(--ink-page); color: var(--page); }
+
+@media (hover: hover) {
+  .mac-tile:hover .mac-disc { border-color: var(--ink-page-2); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mac-disc { transition: none; }
+}

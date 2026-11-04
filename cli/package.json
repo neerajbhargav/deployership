@@ -1,0 +1,11 @@
+{
+  "name": "deployership",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Find the app ideas in your Claude Code, Codex and Cursor history, checked against that history, for your Unshipped card on Deployership.",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "deployership": "deployership.mjs" },
+  "files": ["deployership.mjs", "core.mjs", "core.d.mts"],
+  "engines": { "node": ">=22.13" }
+}

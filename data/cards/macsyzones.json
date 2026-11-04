@@ -1,0 +1,115 @@
+{
+ "slug": "macsyzones",
+ "cask": "macsyzones",
+ "name": "MacsyZones",
+ "desc": "Window management utility",
+ "homepage": "https://macsyzones.com/",
+ "repo": "rohanrhu/MacsyZones",
+ "maker": {
+  "login": "rohanrhu",
+  "name": "O\u011fuzhan Ero\u011flu",
+  "x": null,
+  "type": "User"
+ },
+ "fetched_at": "2026-11-01T01:19:02Z",
+ "facts": {
+  "installs_365d": {
+   "value": 1473,
+   "source_url": "https://formulae.brew.sh/api/cask/macsyzones.json",
+   "field": "analytics.install.365d.macsyzones",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "install events, not people"
+  },
+  "installs_90d": {
+   "value": 344,
+   "source_url": "https://formulae.brew.sh/api/cask/macsyzones.json",
+   "field": "analytics.install.90d.macsyzones",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "installs_30d": {
+   "value": 147,
+   "source_url": "https://formulae.brew.sh/api/cask/macsyzones.json",
+   "field": "analytics.install.30d.macsyzones",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "cask_deprecated": {
+   "value": false,
+   "source_url": "https://formulae.brew.sh/api/cask/macsyzones.json",
+   "field": "deprecated or disabled",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "stars": {
+   "value": 920,
+   "source_url": "https://api.github.com/repos/rohanrhu/MacsyZones",
+   "field": "stargazers_count",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "license": {
+   "value": "GPL-3.0",
+   "source_url": "https://api.github.com/repos/rohanrhu/MacsyZones",
+   "field": "license.spdx_id",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "created_at": {
+   "value": "2024-10-11",
+   "source_url": "https://api.github.com/repos/rohanrhu/MacsyZones",
+   "field": "created_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "pushed_at": {
+   "value": "2026-09-15",
+   "source_url": "https://api.github.com/repos/rohanrhu/MacsyZones",
+   "field": "pushed_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "archived": {
+   "value": false,
+   "source_url": "https://api.github.com/repos/rohanrhu/MacsyZones",
+   "field": "archived",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "releases": {
+   "value": 41,
+   "source_url": "https://api.github.com/repos/rohanrhu/MacsyZones/releases?per_page=100",
+   "field": "count of releases",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_downloads": {
+   "value": 83792,
+   "source_url": "https://api.github.com/repos/rohanrhu/MacsyZones/releases?per_page=100",
+   "field": "assets[].download_count, app files only, latest 41 releases",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "installers only; may include auto-updates; not unique users"
+  },
+  "latest_release": {
+   "value": "2026-09-15",
+   "source_url": "https://api.github.com/repos/rohanrhu/MacsyZones/releases?per_page=100",
+   "field": "max published_at, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "oldest_release_seen": {
+   "value": "2024-10-11",
+   "source_url": "https://api.github.com/repos/rohanrhu/MacsyZones/releases?per_page=100",
+   "field": "min published_at of the releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "first_release": {
+   "value": "2024-10-11",
+   "source_url": "https://api.github.com/repos/rohanrhu/MacsyZones/releases?per_page=100",
+   "field": "min published_at, all releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_months_12": {
+   "value": 7,
+   "source_url": "https://api.github.com/repos/rohanrhu/MacsyZones/releases?per_page=100",
+   "field": "calendar months with a release, of the 12 complete months, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "homepage_status": {
+   "value": 200,
+   "source_url": "https://macsyzones.com/",
+   "field": "HTTP status (HEAD, then GET)",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  }
+ }
+}

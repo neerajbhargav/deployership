@@ -25,27 +25,38 @@ export const TIER_NAME: Record<EarnedTier | "unminted", string> = {
   unminted: "Unminted",
 };
 
+// The thresholds, in one place, so /methods prints exactly what tierOf checks.
+export const RULES = {
+  checkedWithinDays: 7, // the homepage check counts for a week
+  foilFirstReleaseDays: 180,
+  foilLatestReleaseDays: 90,
+  holoInstalls: 10_000, // Homebrew installs, last 365 days
+  holoDownloads: 1_000_000, // release downloads, app files only
+  goldReleaseMonths: 10, // of the last 12 complete calendar months
+  secretInstalls: 50_000,
+} as const;
+
 const daysBetween = (from: string, to: string) => Math.round((Date.parse(to) - Date.parse(from)) / 86_400_000);
 const n = (x: number) => x.toLocaleString("en-US");
 
 export function tierOf(e: Evidence, today: string): { tier: EarnedTier | null; reasons: string[] } {
   const reasons: string[] = [];
-  if (!e.latestRelease || e.homepageLive !== true || daysBetween(e.checkedOn, today) > 7) return { tier: null, reasons };
+  if (!e.latestRelease || e.homepageLive !== true || daysBetween(e.checkedOn, today) > RULES.checkedWithinDays) return { tier: null, reasons };
   reasons.push(`Verified live: a release exists and the homepage answered on ${e.checkedOn}`);
 
-  if (!e.oldestReleaseSeen || daysBetween(e.oldestReleaseSeen, today) < 180 || daysBetween(e.latestRelease, today) > 90)
+  if (!e.oldestReleaseSeen || daysBetween(e.oldestReleaseSeen, today) < RULES.foilFirstReleaseDays || daysBetween(e.latestRelease, today) > RULES.foilLatestReleaseDays)
     return { tier: "common", reasons };
   reasons.push(`Out since ${e.oldestReleaseSeen} or earlier, with a release on ${e.latestRelease}`);
 
   const installs = e.installs365 ?? 0;
   const downloads = e.releaseDownloads ?? 0;
-  if (installs < 10_000 && downloads < 1_000_000) return { tier: "foil", reasons };
-  reasons.push(installs >= 10_000 ? `${n(installs)} Homebrew installs in the last 12 months` : `${n(downloads)} release downloads`);
+  if (installs < RULES.holoInstalls && downloads < RULES.holoDownloads) return { tier: "foil", reasons };
+  reasons.push(installs >= RULES.holoInstalls ? `${n(installs)} Homebrew installs in the last 12 months` : `${n(downloads)} release downloads`);
 
-  if (e.releaseMonths12 < 10) return { tier: "holo", reasons };
+  if (e.releaseMonths12 < RULES.goldReleaseMonths) return { tier: "holo", reasons };
   reasons.push(`Releases in ${e.releaseMonths12} of the last 12 complete months`);
 
-  if (!e.osiLicense || (installs < 50_000 && !e.staffPick)) return { tier: "gold", reasons };
+  if (!e.osiLicense || (installs < RULES.secretInstalls && !e.staffPick)) return { tier: "gold", reasons };
   reasons.push(e.staffPick ? "Open-source license, and a staff pick" : `Open-source license, and ${n(installs)} installs in 12 months`);
   return { tier: "secret", reasons };
 }

@@ -46,6 +46,10 @@ Computed only from evidence, never chosen by the user (GitFC lets users pick rar
 | Gold | Holo AND releases in 10+ of the last 12 complete calendar months (the current month is left out, so a card can't drop a tier on the 1st) |
 | Secret rare | Gold AND OSI license (public code) AND (installs 365d ≥ 50,000 OR staff pick). Keep to about 2–3% of cards |
 
+How the rules read the evidence (from the 2026-11-01 spot check, docs/SPOT-CHECK.md; for Neeraj to confirm):
+- **"The homepage responds":** any answer below 400, or 401, 403 or 429 (bot protection answering, so the site is up). 404, 410, 5xx or no answer is not live.
+- **"A release":** a stable release on GitHub, the Mac App Store or a Sparkle feed. Prereleases (weekly builds, release candidates) are left out of "latest release" and the Gold month count, except for channel casks such as `thaw@beta`, which install prereleases by design.
+
 ### Proposed tier rules (review 2, 2026-10-31; not adopted)
 Neeraj kept the table above with Holo rule (a) (DECISIONS.md #40). This proposal stays here for reference only. The problem it fixes: Gold's "releases in 10+ of the last 12 months" rewards churn, and a stable app that rarely needs a release can never reach it. The proposal keeps the five finishes as they look, but each one checks separate signals and says exactly what it verifies.
 

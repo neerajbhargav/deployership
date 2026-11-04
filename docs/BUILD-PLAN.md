@@ -7,7 +7,7 @@ Goal: everything in PRODUCT.md, live by launch day, **Tue Dec 1, 2026** (DECISIO
 |---|---|
 | **Launch-critical** | Slices 0, 1 and 2; the share pieces (SHARE-PIPELINE.md); the Your Mac card from Slice 5 |
 | **After launch** | Slices 3, 4 and 6; Stripe market value |
-| **Not decided (Neeraj to confirm)** | The rest of Slice 5 (collection pages, shelves, builder and milestone cards, Wanted board): before launch if time allows, else after |
+| **Before launch, after the launch-critical set (DECISIONS.md #41)** | The rest of Slice 5: collection pages, shelves, builder and milestone cards, Wanted board |
 
 Dependencies to watch:
 - The January second wave in LAUNCH.md needs pledges (Slice 4), and pledges need accounts (Slice 3). Both must be live by mid-December for that wave to work.
@@ -41,7 +41,7 @@ Dependencies to watch:
 - Pledges with deadlines; the shipped-or-not card on the deadline; "resurrect" (copyable build brief + starter prompt).
 - Done: a pledge due in 1 minute produces the right card; votes are one per account.
 
-## Slice 5: collection and regular users · Your Mac card launch-critical; the rest not decided
+## Slice 5: collection and regular users · Your Mac card launch-critical; the rest before launch (#41)
 - Collection pages, shelves, Series 1 reveal schedule, builder cards, milestone cards (daily refresh job; cards gain or lose shine), plain-English app pages.
 - Your Mac card: tap-to-pick grid of the top ~300 casks (phone) and `system_profiler` paste (desktop), matched in the browser; no raw dump uploaded.
 - Wanted board from opt-in, anonymous scan aggregates. Before aggregating anything, write the dedupe rule (one count per Mac) and the anti-abuse rules; keep observed installs apart from apps people pick by hand (DECISIONS.md #36).

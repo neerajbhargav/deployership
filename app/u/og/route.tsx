@@ -1,4 +1,4 @@
-// Flat 1200x630 render of a shared Unshipped card: the link preview on X and the PNG download.
+// Flat 1200x630 render of a shared Unshipped card (one project in progress): the link preview on X and the PNG download.
 // Satori draws flexbox only and no blend modes, so this is the card face-on, without tilt or light.
 import { ImageResponse } from "next/og";
 import { readFile } from "node:fs/promises";
@@ -10,13 +10,16 @@ const font = (file: string) => readFile(join(process.cwd(), "assets/fonts", file
 const INK = "#6f6c65";
 const STOCK = "#d8d6d0";
 const DEBOSS = "0 1px 0 rgba(255,255,255,0.75), 0 -1px 0 rgba(0,0,0,0.1)";
-const BAR = [0.18, 0.32, 0.5, 0.7, 0.95];
 
 export async function GET(req: Request) {
-  const code = new URL(req.url).searchParams.get("c") ?? "";
+  const url = new URL(req.url);
+  const code = url.searchParams.get("c") ?? "";
+  const d = url.searchParams.get("d") ?? "";
   const s = decodeShare(code);
   if (!s) return new Response("This card link is not valid.", { status: 400 });
-  const card = unshippedCard(s, { hideTitles: s.comeback?.title === null, source: "", date: "" });
+  // The card's own date, if it is a real day not before the project started; otherwise the image shows no day count.
+  const date = /^\d{4}-\d{2}-\d{2}$/.test(d) && d >= s.firstMentioned && d <= new Date().toISOString().slice(0, 10) ? d : "";
+  const card = unshippedCard(s, { source: "", date });
   const [serif, serifBold, sans, sansMedium, mono] = await Promise.all([
     font("bodoni-moda-latin-500-normal.woff"),
     font("bodoni-moda-latin-600-normal.woff"),
@@ -69,7 +72,7 @@ export async function GET(req: Request) {
                   textShadow: DEBOSS,
                 }}
               >
-                U
+                {card.name[0]}
               </div>
               <div style={{ display: "flex", flexDirection: "column" }}>
                 <span style={{ fontFamily: "Serif", fontSize: 60, lineHeight: 1, textShadow: DEBOSS }}>{card.name}</span>
@@ -79,44 +82,21 @@ export async function GET(req: Request) {
             <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-end" }}>
               <span style={{ fontFamily: "Serif", fontWeight: 600, fontSize: 84, lineHeight: 0.9, textShadow: DEBOSS }}>{card.figure.amount}</span>
               <span style={{ fontFamily: "SansMedium", fontSize: 18, marginTop: 14, textShadow: DEBOSS }}>{card.figure.label}</span>
+              {card.figure.note && <span style={{ fontSize: 15, marginTop: 6, textShadow: DEBOSS }}>{card.figure.note}</span>}
             </div>
           </div>
 
-          <div style={{ display: "flex", gap: 28 }}>
-            {card.facts!.map((f) => (
-              <div key={f.label} style={{ display: "flex", flexDirection: "column", flex: 1 }}>
-                <span style={{ fontSize: 15, textShadow: DEBOSS }}>{f.label}</span>
-                {f.value === null ? (
-                  <div style={{ width: 150, height: 18, marginTop: 10, borderRadius: 4, background: INK, opacity: 0.22, display: "flex" }} />
-                ) : (
-                  <span style={{ fontFamily: "Serif", fontSize: 24, lineHeight: 1.15, marginTop: 6, textShadow: DEBOSS }}>{f.value}</span>
-                )}
-                {f.note && <span style={{ fontSize: 15, marginTop: 6, textShadow: DEBOSS }}>{f.note}</span>}
+          <div style={{ display: "flex", gap: 36 }}>
+            {card.stats.map((st) => (
+              <div key={st.label} style={{ display: "flex", flexDirection: "column" }}>
+                <span style={{ fontFamily: "Serif", fontWeight: 600, fontSize: 30, lineHeight: 1.1, textShadow: DEBOSS }}>{st.value}</span>
+                <span style={{ fontSize: 15, marginTop: 6, textShadow: DEBOSS }}>{st.label}</span>
               </div>
             ))}
           </div>
 
-          <div style={{ display: "flex", flexDirection: "column" }}>
-            <div style={{ display: "flex", gap: 5, height: 13 }}>
-              {card.pipeline!.map((p, k) => (
-                <div
-                  key={p.label}
-                  style={{ flexGrow: p.count, borderRadius: 4, background: INK, opacity: BAR[k], boxShadow: "inset 0 2px 3px rgba(0,0,0,0.25)", display: "flex" }}
-                />
-              ))}
-            </div>
-            <div style={{ display: "flex", justifyContent: "space-between", marginTop: 11, fontSize: 15, textShadow: DEBOSS }}>
-              {card.pipeline!.map((p) => (
-                <span key={p.label} style={{ display: "flex", alignItems: "baseline", gap: 6 }}>
-                  <span style={{ fontFamily: "Serif", fontWeight: 600, fontSize: 21 }}>{p.count}</span>
-                  {p.label}
-                </span>
-              ))}
-            </div>
-          </div>
-
           <div style={{ display: "flex", justifyContent: "space-between", ...corner }}>
-            <span>WHAT&apos;S IN YOURS?</span>
+            <span>NOT YET SHIPPED</span>
             <span>UNMINTED</span>
           </div>
         </div>

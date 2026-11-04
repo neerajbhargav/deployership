@@ -1,0 +1,54 @@
+name: Rebuild cost
+# Counts a project's code with scc (COCOMO, organic defaults) and keeps the result as an artifact.
+# The receipt for a card's rebuild cost is this run's URL plus the commit SHA (docs/CARD-SYSTEM.md).
+# scc runs here, never on Neeraj's Mac: its macOS binary is deleted on launch there.
+on:
+  workflow_dispatch:
+    inputs:
+      repo:
+        description: "GitHub repository to count, owner/name"
+        required: true
+      slug:
+        description: "Card slug (Homebrew cask token), used to name the artifact"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  scc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      REPO: ${{ inputs.repo }}
+      SLUG: ${{ inputs.slug }}
+      SCC_VERSION: v4.1.0
+    steps:
+      - name: Check the inputs
+        run: |
+          [[ "$REPO" =~ ^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$ ]] || { echo "repo must be owner/name"; exit 1; }
+          [[ "$SLUG" =~ ^[a-z0-9][a-z0-9-]*$ ]] || { echo "slug must be a cask token"; exit 1; }
+
+      - name: Install scc
+        run: |
+          curl -fsSL "https://github.com/boyter/scc/releases/download/${SCC_VERSION}/scc_Linux_x86_64.tar.gz" | tar -xz scc
+          ./scc --version
+
+      - name: Count the code
+        run: |
+          git clone --depth 1 "https://github.com/${REPO}.git" target
+          sha=$(git -C target rev-parse HEAD)
+          ./scc --format json2 --no-min-gen --exclude-dir .git,vendor,node_modules,dist,build,target target > scc.json
+          jq -n \
+            --arg slug "$SLUG" --arg repo "$REPO" --arg commit "$sha" \
+            --arg run_url "${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" \
+            --arg fetched_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)" --arg scc "$SCC_VERSION" \
+            --slurpfile result scc.json \
+            '{slug: $slug, repo: $repo, commit: $commit, run_url: $run_url, fetched_at: $fetched_at, scc_version: $scc, result: $result[0]}' \
+            > "rebuild-cost-${SLUG}.json"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rebuild-cost-${{ inputs.slug }}
+          path: rebuild-cost-${{ inputs.slug }}.json
+          retention-days: 90

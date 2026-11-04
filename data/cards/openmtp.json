@@ -1,0 +1,115 @@
+{
+ "slug": "openmtp",
+ "cask": "openmtp",
+ "name": "OpenMTP",
+ "desc": "Android file transfer",
+ "homepage": "https://openmtp.ganeshrvel.com/",
+ "repo": "ganeshrvel/openmtp",
+ "maker": {
+  "login": "ganeshrvel",
+  "name": "Ganesh Rathinavel Medayil",
+  "x": "ganeshrvel",
+  "type": "User"
+ },
+ "fetched_at": "2026-11-01T01:19:02Z",
+ "facts": {
+  "installs_365d": {
+   "value": 28089,
+   "source_url": "https://formulae.brew.sh/api/cask/openmtp.json",
+   "field": "analytics.install.365d.openmtp",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "install events, not people"
+  },
+  "installs_90d": {
+   "value": 11665,
+   "source_url": "https://formulae.brew.sh/api/cask/openmtp.json",
+   "field": "analytics.install.90d.openmtp",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "installs_30d": {
+   "value": 5746,
+   "source_url": "https://formulae.brew.sh/api/cask/openmtp.json",
+   "field": "analytics.install.30d.openmtp",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "cask_deprecated": {
+   "value": false,
+   "source_url": "https://formulae.brew.sh/api/cask/openmtp.json",
+   "field": "deprecated or disabled",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "stars": {
+   "value": 7652,
+   "source_url": "https://api.github.com/repos/ganeshrvel/openmtp",
+   "field": "stargazers_count",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "license": {
+   "value": "MIT",
+   "source_url": "https://api.github.com/repos/ganeshrvel/openmtp",
+   "field": "license.spdx_id",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "created_at": {
+   "value": "2018-12-13",
+   "source_url": "https://api.github.com/repos/ganeshrvel/openmtp",
+   "field": "created_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "pushed_at": {
+   "value": "2026-09-23",
+   "source_url": "https://api.github.com/repos/ganeshrvel/openmtp",
+   "field": "pushed_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "archived": {
+   "value": false,
+   "source_url": "https://api.github.com/repos/ganeshrvel/openmtp",
+   "field": "archived",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "releases": {
+   "value": 54,
+   "source_url": "https://api.github.com/repos/ganeshrvel/openmtp/releases?per_page=100",
+   "field": "count of releases",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_downloads": {
+   "value": 2207690,
+   "source_url": "https://api.github.com/repos/ganeshrvel/openmtp/releases?per_page=100",
+   "field": "assets[].download_count, app files only, latest 54 releases",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "installers only; may include auto-updates; not unique users"
+  },
+  "latest_release": {
+   "value": "2026-08-22",
+   "source_url": "https://api.github.com/repos/ganeshrvel/openmtp/releases?per_page=100",
+   "field": "max published_at, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "oldest_release_seen": {
+   "value": "2018-12-15",
+   "source_url": "https://api.github.com/repos/ganeshrvel/openmtp/releases?per_page=100",
+   "field": "min published_at of the releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "first_release": {
+   "value": "2018-12-15",
+   "source_url": "https://api.github.com/repos/ganeshrvel/openmtp/releases?per_page=100",
+   "field": "min published_at, all releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_months_12": {
+   "value": 1,
+   "source_url": "https://api.github.com/repos/ganeshrvel/openmtp/releases?per_page=100",
+   "field": "calendar months with a release, of the 12 complete months, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "homepage_status": {
+   "value": 200,
+   "source_url": "https://openmtp.ganeshrvel.com/",
+   "field": "HTTP status (HEAD, then GET)",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  }
+ }
+}

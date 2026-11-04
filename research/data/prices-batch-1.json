@@ -1,0 +1,330 @@
+{
+  "read_by": "Aside subagent",
+  "apps": [
+    {
+      "token": "maccy",
+      "app": "Maccy",
+      "alternatives": [
+        {
+          "name": "Paste",
+          "year_one_usd": 29.99,
+          "free_plan": false,
+          "plan": "Personal - Annual",
+          "period": "$2.49/month, $29.99 billed annually",
+          "price_url": "https://pasteapp.io/pricing",
+          "fetched_at": "2026-11-04T18:58:30Z",
+          "note": "Monthly $3.99/month ($47.88/yr); Lifetime $99.99 paid once. 7-day free trial only. Prices USD excl. taxes.",
+          "same_job": "Yes: clipboard history manager."
+        },
+        {
+          "name": "AirClipboard",
+          "year_one_usd": null,
+          "free_plan": true,
+          "plan": "Pro",
+          "period": "One-time payment · Use on up to 3 Macs",
+          "price_url": "https://airclipboard.app/",
+          "fetched_at": "2026-11-04T18:58:34Z",
+          "same_job": "Yes: clipboard history manager.",
+          "note": "Price null: page shows only a Brazil price (R$ 14,99); USD price appears only inside the Paddle checkout overlay, which I did not open. Free version kept after 7-day trial with a 3-item limit."
+        },
+        {
+          "name": "Supaste",
+          "year_one_usd": 29,
+          "free_plan": false,
+          "plan": "Lifetime access",
+          "period": "One-time payment",
+          "price_url": "https://www.supaste.com/",
+          "fetched_at": "2026-11-04T18:58:41Z",
+          "same_job": "Yes: clipboard (and screenshot) history manager.",
+          "note": "Sale seen: $15 shown against list $29. USD excl. VAT. iOS app free; no free Mac tier stated (14-day refund instead)."
+        }
+      ],
+      "chosen": "Supaste",
+      "chosen_reason": "Same job, no free plan; $29 list one-time beats Paste $29.99/yr. AirClipboard excluded (free tier)."
+    },
+    {
+      "token": "vorssaint",
+      "app": "Vorssaint",
+      "alternatives": [
+        {
+          "name": "Droppy for macOS",
+          "year_one_usd": 9.99,
+          "free_plan": false,
+          "plan": "License (2 Macs)",
+          "period": "$9.99, once (one-time payment, lifetime updates)",
+          "price_url": "https://getdroppy.app/",
+          "fetched_at": "2026-11-04T18:59:26Z",
+          "same_job": "Mostly: all-in-one notch/menu bar toolkit incl. clipboard manager, shelf, HUDs; window snapping/snippets not confirmed.",
+          "note": "3-day trial only. A search snippet earlier showed $9.99 struck to $6.99; the live page shows $9.99. Lower regional prices at checkout."
+        },
+        {
+          "name": "CleanShot X",
+          "year_one_usd": 35,
+          "free_plan": false,
+          "plan": "CleanShot Basic",
+          "period": "$35 pay once, use forever (1 year of updates; optional renewal $19/yr)",
+          "price_url": "https://cleanshot.com/pricing",
+          "fetched_at": "2026-11-04T18:58:30Z",
+          "same_job": "No: screenshot/screen recording tool, not a menu bar clipboard/system toolkit.",
+          "note": "Pro is $10/user/mo billed annually. No trial; 30-day money-back."
+        },
+        {
+          "name": "Paste",
+          "year_one_usd": 29.99,
+          "free_plan": false,
+          "plan": "Personal - Annual",
+          "period": "$2.49/month, $29.99 billed annually",
+          "price_url": "https://pasteapp.io/pricing",
+          "fetched_at": "2026-11-04T18:58:30Z",
+          "note": "Monthly $3.99/month ($47.88/yr); Lifetime $99.99 paid once. 7-day free trial only. Prices USD excl. taxes.",
+          "same_job": "Partial: clipboard history only, none of the snippets/system monitor/window snapping."
+        }
+      ],
+      "chosen": "Droppy for macOS",
+      "chosen_reason": "Only alternative doing a comparable multi-tool menu bar job with no free plan; $9.99 one-time. Paste is clipboard-only, CleanShot X is a screenshot tool."
+    },
+    {
+      "token": "openmtp",
+      "app": "OpenMTP",
+      "alternatives": [
+        {
+          "name": "MobiKin Assistant for Android (Mac Version)",
+          "year_one_usd": 49.95,
+          "free_plan": false,
+          "plan": "1 Year license, 1 PC",
+          "period": "1 Year (renews automatically)",
+          "price_url": "https://www.mobikin.com/purchase/buy-assistant-for-android-mac.html",
+          "fetched_at": "2026-11-04T19:02:44Z",
+          "same_job": "Yes, broader: Android phone manager that transfers files Android<->Mac.",
+          "note": "Sale seen: list $49.95 shown as $29.95 for 1 Year/1 PC; Lifetime 1 PC list $59.95 shown as $39.95. Free trial only."
+        },
+        {
+          "name": "iReaShare Android Manager",
+          "year_one_usd": 49.95,
+          "free_plan": true,
+          "plan": "Lifetime License",
+          "period": "Lifetime",
+          "price_url": "https://www.ireashare.com/store/android-manager.html",
+          "fetched_at": "2026-11-04T19:07:13Z",
+          "same_job": "Yes, broader: Android data manager with Mac version.",
+          "note": "Extra: listed on the AlternativeTo commercial Mac page. Sale seen $39.95 against $49.95. Vendor says free version has limited features. Default store view showed Lifetime; I did not check for a cheaper 1-year option."
+        },
+        {
+          "name": "SmoothDroid",
+          "year_one_usd": 10,
+          "free_plan": true,
+          "plan": "License",
+          "period": "€9 / $10 once, 1 year of updates",
+          "price_url": "https://smoothdroid.app/",
+          "fetched_at": "2026-11-04T19:07:16Z",
+          "same_job": "Yes: Android USB/MTP file transfer, both directions.",
+          "note": "Extra: listed on the AlternativeTo commercial Mac page. free_plan=true is a judgment call: vendor calls it a free trial but a guide page says 'Try every feature free with files up to 5 MB' (size limit, not a time limit). If counted as trial only, SmoothDroid ($10) would be chosen instead."
+        }
+      ],
+      "chosen": "MobiKin Assistant for Android (Mac Version)",
+      "chosen_reason": "Only same-job alternative with no free plan. MacDroid is NOT listed on the AlternativeTo commercial+Mac OpenMTP page (read 2026-11-04T19:04:35Z; it lists Avid Pro Tools, MobiKin, iReaShare, SmoothDroid), so it is excluded. For reference MacDroid PRO is $19/year (Lifetime $34 shown vs $49) at https://www.macdroid.app/purchase/ and has a free version."
+    },
+    {
+      "token": "lulu",
+      "app": "LuLu",
+      "alternatives": [
+        {
+          "name": "Little Snitch",
+          "year_one_usd": 59,
+          "free_plan": true,
+          "plan": "Single License",
+          "period": "One-time license (valid for Little Snitch 7 and 6)",
+          "price_url": "https://www.obdev.at/shop/index.html",
+          "fetched_at": "2026-11-04T19:00:15Z",
+          "same_job": "Yes: outgoing firewall and network monitor.",
+          "note": "free_plan=true is a judgment call: without a key it runs in a demo mode with full protection for 3 hours, restartable as often as you like (Network Monitor expires after 30 days); Little Snitch Mini is also free on the Mac App Store."
+        },
+        {
+          "name": "Tiny Shield",
+          "year_one_usd": 39,
+          "free_plan": true,
+          "plan": "Standard (1 Mac)",
+          "period": "Perpetual license, 2 years of updates",
+          "price_url": "https://tinyshield.proxyman.com/pricing",
+          "fetched_at": "2026-11-04T19:04:23Z",
+          "same_job": "Yes: app firewall and network monitor.",
+          "note": "Sale seen: $39 struck to $29. Free tier: monitoring plus 1 block rule and 1 allow rule."
+        },
+        {
+          "name": "Radio Silence",
+          "year_one_usd": 9,
+          "free_plan": false,
+          "plan": "Personal (single user)",
+          "period": "One-time purchase",
+          "price_url": "https://radiosilenceapp.com/buy",
+          "fetched_at": "2026-11-04T18:59:38Z",
+          "same_job": "Yes: outgoing firewall/network monitor.",
+          "note": "Trial is 24 hours only (FAQ). Team $49."
+        }
+      ],
+      "chosen": "Radio Silence",
+      "chosen_reason": "Same job, no free plan, lowest at $9 one-time."
+    },
+    {
+      "token": "handy",
+      "app": "Handy",
+      "alternatives": [
+        {
+          "name": "Paraspeech",
+          "year_one_usd": 99,
+          "free_plan": false,
+          "plan": "Yearly",
+          "period": "$99/year ($8.25/month, billed annually)",
+          "price_url": "https://paraspeech.com/pricing",
+          "fetched_at": "2026-11-04T19:00:07Z",
+          "same_job": "Yes: on-device speech-to-text dictation on Mac.",
+          "note": "Monthly $14.99/month; Lifetime $199 one-time (local models, 12 months updates). 7-day trial only."
+        },
+        {
+          "name": "HoldSpeak",
+          "year_one_usd": 19,
+          "free_plan": false,
+          "plan": "1 License",
+          "period": "One-time purchase, lifetime access",
+          "price_url": "https://holdspeak.com/",
+          "fetched_at": "2026-11-04T18:59:48Z",
+          "same_job": "Yes: offline on-device dictation for Mac.",
+          "note": "2 licenses $29, 3 licenses $39. 7-day trial only. USD, VAT may apply."
+        },
+        {
+          "name": "MacScribe",
+          "year_one_usd": null,
+          "free_plan": null,
+          "plan": null,
+          "period": null,
+          "price_url": "https://apps.apple.com/us/app/macscribe/id6470149452",
+          "fetched_at": "2026-11-04T19:06:44Z",
+          "same_job": "Partial: file/YouTube/mic transcription, not system-wide dictation.",
+          "note": "Price null: AlternativeTo's official site (https://www.appblit.com/macscribe) returns 'Page not found'; US Mac App Store page 'can't be found' and iTunes lookup for id 6470149452 returns no results."
+        }
+      ],
+      "chosen": "HoldSpeak",
+      "chosen_reason": "Same job, no free plan, lowest at $19 one-time."
+    },
+    {
+      "token": "puremac",
+      "app": "PureMac",
+      "alternatives": [
+        {
+          "name": "CleanMyMac",
+          "year_one_usd": 39.95,
+          "free_plan": false,
+          "plan": "Annual - Plan for 1 Mac",
+          "period": "$3.33/month, billed $39.95 per year",
+          "price_url": "https://macpaw.com/store/cleanmymac",
+          "fetched_at": "2026-11-04T19:01:06Z",
+          "same_job": "Yes: Mac cleaner (junk, maintenance, uninstaller).",
+          "note": "Monthly $9.95/month; One Time $119.95 (1 Mac). Free trial only."
+        },
+        {
+          "name": "AppZapper",
+          "year_one_usd": 18,
+          "free_plan": false,
+          "plan": "Single User (1 Mac)",
+          "period": "One-time",
+          "price_url": "https://appzapper.com/3000/purchase",
+          "fetched_at": "2026-11-04T19:02:02Z",
+          "same_job": "Partial: app uninstaller only, no system junk cleaning.",
+          "note": "AppZapper 3000. Family Pack $29, Enterprise $99. Trial download offered; no free plan stated."
+        },
+        {
+          "name": "App Cleaner & Uninstaller",
+          "year_one_usd": 29.9,
+          "free_plan": true,
+          "plan": "App Cleaner & Uninstaller, For 1 Mac, yearly",
+          "period": "/year",
+          "price_url": "https://nektony.com/mac-app-cleaner/buy",
+          "fetched_at": "2026-11-04T19:03:18Z",
+          "same_job": "Partial: app uninstaller/leftover cleaner, not a full junk cleaner.",
+          "note": "Sale seen: $24.95/year shown against struck-out $29.90. Monthly $11.95 (struck $15.90); one-time $49.95 (struck $69.90). Free version continues after 2-day trial (scan and find leftovers manually)."
+        }
+      ],
+      "chosen": "CleanMyMac",
+      "chosen_reason": "Only full Mac-cleaner alternative with no free plan ($39.95/yr). AppZapper ($18) is uninstaller-only; Nektony has a free version."
+    },
+    {
+      "token": "fluidvoice",
+      "app": "FluidVoice",
+      "alternatives": [
+        {
+          "name": "Paraspeech",
+          "year_one_usd": 99,
+          "free_plan": false,
+          "plan": "Yearly",
+          "period": "$99/year ($8.25/month, billed annually)",
+          "price_url": "https://paraspeech.com/pricing",
+          "fetched_at": "2026-11-04T19:00:07Z",
+          "same_job": "Yes: offline-capable Mac voice dictation with AI cleanup.",
+          "note": "Monthly $14.99/month; Lifetime $199 one-time. 7-day trial only."
+        },
+        {
+          "name": "Katari",
+          "year_one_usd": null,
+          "free_plan": null,
+          "plan": null,
+          "period": null,
+          "price_url": "https://katari.lovedoingthings.com/",
+          "fetched_at": "2026-11-04T19:06:35Z",
+          "same_job": "Yes: offline Mac voice-to-text via hotkey.",
+          "note": "Price null: official site shows no price and points to the Mac App Store; the MAS link (id6743736987) shows 'page can't be found' in the US store and iTunes lookup returns no results."
+        },
+        {
+          "name": "HoldSpeak",
+          "year_one_usd": 19,
+          "free_plan": false,
+          "plan": "1 License",
+          "period": "One-time purchase, lifetime access",
+          "price_url": "https://holdspeak.com/",
+          "fetched_at": "2026-11-04T18:59:48Z",
+          "same_job": "Yes: offline on-device dictation for Mac.",
+          "note": "7-day trial only."
+        }
+      ],
+      "chosen": "HoldSpeak",
+      "chosen_reason": "Same job, no free plan, lowest at $19 one-time."
+    },
+    {
+      "token": "caskhub",
+      "app": "CaskHub",
+      "alternatives": [
+        {
+          "name": "Brewer X",
+          "year_one_usd": 48.33,
+          "free_plan": false,
+          "plan": "Brewer X license (3 devices)",
+          "period": "/once",
+          "price_url": "https://panini.house/brewer/",
+          "fetched_at": "2026-11-04T19:00:44Z",
+          "same_job": "Yes: native GUI for browsing/installing/updating Homebrew apps.",
+          "note": "Sale seen: '40% OFF' $29 /once 'Instead of $48.33'. Page says 'Taxes already included', so the pre-tax amount is not shown; recorded the list figure as printed."
+        }
+      ],
+      "chosen": "Brewer X",
+      "chosen_reason": "Only alternative; same job, no free plan; list $48.33 one-time (currently $29 on sale)."
+    },
+    {
+      "token": "dbx",
+      "app": "DBX",
+      "alternatives": [
+        {
+          "name": "Navicat Premium",
+          "year_one_usd": 999,
+          "free_plan": true,
+          "plan": "Non-Commercial Edition, perpetual, 1 year maintenance included",
+          "period": "Perpetual license",
+          "price_url": "https://www.navicat.com/en/store/navicat-premium",
+          "fetched_at": "2026-11-04T19:01:28Z",
+          "same_job": "Yes: multi-database client.",
+          "note": "Non-commercial use only. Commercial Standard $1,499, Enterprise $1,999 perpetual. Subscriptions at https://www.navicat.com/en/store/navicat-premium-plan: $99.99/month or $999.99/year. Free plan: Navicat Premium Lite (Free)."
+        }
+      ],
+      "chosen": null,
+      "chosen_reason": "Navicat offers a free plan (Navicat Premium Lite), so no alternative qualifies."
+    }
+  ]
+}

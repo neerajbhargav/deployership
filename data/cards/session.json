@@ -1,0 +1,115 @@
+{
+ "slug": "session",
+ "cask": "session",
+ "name": "Session",
+ "desc": "Onion routing based messenger",
+ "homepage": "https://getsession.org/",
+ "repo": "session-foundation/session-desktop",
+ "maker": {
+  "login": "session-foundation",
+  "name": "Session Technology Foundation (STF)",
+  "x": "SessionTechFND",
+  "type": "Organization"
+ },
+ "fetched_at": "2026-11-01T01:19:02Z",
+ "facts": {
+  "installs_365d": {
+   "value": 1193,
+   "source_url": "https://formulae.brew.sh/api/cask/session.json",
+   "field": "analytics.install.365d.session",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "install events, not people"
+  },
+  "installs_90d": {
+   "value": 220,
+   "source_url": "https://formulae.brew.sh/api/cask/session.json",
+   "field": "analytics.install.90d.session",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "installs_30d": {
+   "value": 77,
+   "source_url": "https://formulae.brew.sh/api/cask/session.json",
+   "field": "analytics.install.30d.session",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "cask_deprecated": {
+   "value": false,
+   "source_url": "https://formulae.brew.sh/api/cask/session.json",
+   "field": "deprecated or disabled",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "stars": {
+   "value": 605,
+   "source_url": "https://api.github.com/repos/session-foundation/session-desktop",
+   "field": "stargazers_count",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "license": {
+   "value": "GPL-3.0",
+   "source_url": "https://api.github.com/repos/session-foundation/session-desktop",
+   "field": "license.spdx_id",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "created_at": {
+   "value": "2024-10-24",
+   "source_url": "https://api.github.com/repos/session-foundation/session-desktop",
+   "field": "created_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "pushed_at": {
+   "value": "2026-10-29",
+   "source_url": "https://api.github.com/repos/session-foundation/session-desktop",
+   "field": "pushed_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "archived": {
+   "value": false,
+   "source_url": "https://api.github.com/repos/session-foundation/session-desktop",
+   "field": "archived",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "releases": {
+   "value": 37,
+   "source_url": "https://api.github.com/repos/session-foundation/session-desktop/releases?per_page=100",
+   "field": "count of releases",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_downloads": {
+   "value": 2660761,
+   "source_url": "https://api.github.com/repos/session-foundation/session-desktop/releases?per_page=100",
+   "field": "assets[].download_count, app files only, latest 37 releases",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "installers only; may include auto-updates; not unique users"
+  },
+  "latest_release": {
+   "value": "2026-10-26",
+   "source_url": "https://api.github.com/repos/session-foundation/session-desktop/releases?per_page=100",
+   "field": "max published_at, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "oldest_release_seen": {
+   "value": "2024-12-20",
+   "source_url": "https://api.github.com/repos/session-foundation/session-desktop/releases?per_page=100",
+   "field": "min published_at of the releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "first_release": {
+   "value": "2024-12-20",
+   "source_url": "https://api.github.com/repos/session-foundation/session-desktop/releases?per_page=100",
+   "field": "min published_at, all releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_months_12": {
+   "value": 8,
+   "source_url": "https://api.github.com/repos/session-foundation/session-desktop/releases?per_page=100",
+   "field": "calendar months with a release, of the 12 complete months, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "homepage_status": {
+   "value": 200,
+   "source_url": "https://getsession.org/",
+   "field": "HTTP status (HEAD, then GET)",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  }
+ }
+}

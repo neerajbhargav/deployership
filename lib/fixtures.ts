@@ -2,7 +2,7 @@
 // research/data/series1-candidates.json (Homebrew analytics + GitHub API, generated 2026-10-31 UTC),
 // docs/DATA-SOURCES.md (illustrative rebuild cost, checked 2026-10-30), docs/BUILD-PLAN.md and CLAUDE.md (Unshipped counts).
 import type { CardData } from "@/components/Card";
-import { summaryFromCounts, unshippedCard } from "@/lib/unshipped";
+import { unshippedCard } from "@/lib/unshipped";
 
 const n = (x: number) => x.toLocaleString("en-US");
 const BREW_365 = "formulae.brew.sh/api/analytics/cask-install/365d.json";
@@ -68,10 +68,8 @@ export const stats: CardData = {
   claimUrl: claim("stats"),
 };
 
-// Ideas get no dollar figure. 34 ideas, 24 got code (repo 9 + built 8 + building 2 + live 5), 5 live.
-// No cause-of-death or chat counts are on file, so only the builder type (computed from the counts) shows.
-export const unshipped: CardData = unshippedCard(summaryFromCounts({ chat: 10, repo: 9, built: 8, building: 2, live: 5 }, 24), {
-  hideTitles: false,
-  source: "docs/BUILD-PLAN.md, CLAUDE.md",
-  date: FETCHED,
-});
+// An example Unshipped card: one project in progress, self-reported. Illustrative fields, not a real import.
+export const unshipped: CardData = unshippedCard(
+  { title: "Deployership", firstMentioned: "2026-10-30", chats: 4, stage: "building", hasCode: true },
+  { source: "example on the style guide", date: FETCHED },
+);

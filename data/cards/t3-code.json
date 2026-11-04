@@ -1,0 +1,115 @@
+{
+ "slug": "t3-code",
+ "cask": "t3-code",
+ "name": "T3 Code",
+ "desc": "Minimal GUI for AI code agents",
+ "homepage": "https://t3.codes/",
+ "repo": "pingdotgg/t3code",
+ "maker": {
+  "login": "pingdotgg",
+  "name": "Ping.gg",
+  "x": "pingdotgg",
+  "type": "Organization"
+ },
+ "fetched_at": "2026-11-01T01:19:02Z",
+ "facts": {
+  "installs_365d": {
+   "value": 15938,
+   "source_url": "https://formulae.brew.sh/api/cask/t3-code.json",
+   "field": "analytics.install.365d.t3-code",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "install events, not people"
+  },
+  "installs_90d": {
+   "value": 9023,
+   "source_url": "https://formulae.brew.sh/api/cask/t3-code.json",
+   "field": "analytics.install.90d.t3-code",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "installs_30d": {
+   "value": 5005,
+   "source_url": "https://formulae.brew.sh/api/cask/t3-code.json",
+   "field": "analytics.install.30d.t3-code",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "cask_deprecated": {
+   "value": false,
+   "source_url": "https://formulae.brew.sh/api/cask/t3-code.json",
+   "field": "deprecated or disabled",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "stars": {
+   "value": 35628,
+   "source_url": "https://api.github.com/repos/pingdotgg/t3code",
+   "field": "stargazers_count",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "license": {
+   "value": "MIT",
+   "source_url": "https://api.github.com/repos/pingdotgg/t3code",
+   "field": "license.spdx_id",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "created_at": {
+   "value": "2026-02-08",
+   "source_url": "https://api.github.com/repos/pingdotgg/t3code",
+   "field": "created_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "pushed_at": {
+   "value": "2026-11-01",
+   "source_url": "https://api.github.com/repos/pingdotgg/t3code",
+   "field": "pushed_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "archived": {
+   "value": false,
+   "source_url": "https://api.github.com/repos/pingdotgg/t3code",
+   "field": "archived",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "releases": {
+   "value": 500,
+   "source_url": "https://api.github.com/repos/pingdotgg/t3code/releases?per_page=100",
+   "field": "count of the 500 releases read; more exist",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_downloads": {
+   "value": 334091,
+   "source_url": "https://api.github.com/repos/pingdotgg/t3code/releases?per_page=100",
+   "field": "assets[].download_count, app files only, latest 100 releases",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "installers only; may include auto-updates; not unique users"
+  },
+  "latest_release": {
+   "value": "2026-10-31",
+   "source_url": "https://api.github.com/repos/pingdotgg/t3code/releases?per_page=100",
+   "field": "max published_at, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "oldest_release_seen": {
+   "value": "2026-07-31",
+   "source_url": "https://api.github.com/repos/pingdotgg/t3code/releases?per_page=100",
+   "field": "min published_at of the releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "first_release": {
+   "value": null,
+   "source_url": "https://api.github.com/repos/pingdotgg/t3code/releases?per_page=100",
+   "field": "min published_at, all releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_months_12": {
+   "value": 3,
+   "source_url": "https://api.github.com/repos/pingdotgg/t3code/releases?per_page=100",
+   "field": "calendar months with a release, of the 12 complete months, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "homepage_status": {
+   "value": 200,
+   "source_url": "https://t3.codes/",
+   "field": "HTTP status (HEAD, then GET)",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  }
+ }
+}

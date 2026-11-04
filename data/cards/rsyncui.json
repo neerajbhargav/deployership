@@ -1,0 +1,115 @@
+{
+ "slug": "rsyncui",
+ "cask": "rsyncui",
+ "name": "RsyncUI",
+ "desc": "GUI for rsync",
+ "homepage": "https://github.com/rsyncOSX/RsyncUI",
+ "repo": "rsyncOSX/RsyncUI",
+ "maker": {
+  "login": "rsyncOSX",
+  "name": "Thomas Evensen",
+  "x": null,
+  "type": "User"
+ },
+ "fetched_at": "2026-11-01T01:19:02Z",
+ "facts": {
+  "installs_365d": {
+   "value": 2994,
+   "source_url": "https://formulae.brew.sh/api/cask/rsyncui.json",
+   "field": "analytics.install.365d.rsyncui",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "install events, not people"
+  },
+  "installs_90d": {
+   "value": 497,
+   "source_url": "https://formulae.brew.sh/api/cask/rsyncui.json",
+   "field": "analytics.install.90d.rsyncui",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "installs_30d": {
+   "value": 175,
+   "source_url": "https://formulae.brew.sh/api/cask/rsyncui.json",
+   "field": "analytics.install.30d.rsyncui",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "cask_deprecated": {
+   "value": false,
+   "source_url": "https://formulae.brew.sh/api/cask/rsyncui.json",
+   "field": "deprecated or disabled",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "stars": {
+   "value": 1494,
+   "source_url": "https://api.github.com/repos/rsyncOSX/RsyncUI",
+   "field": "stargazers_count",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "license": {
+   "value": "MIT",
+   "source_url": "https://api.github.com/repos/rsyncOSX/RsyncUI",
+   "field": "license.spdx_id",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "created_at": {
+   "value": "2021-03-06",
+   "source_url": "https://api.github.com/repos/rsyncOSX/RsyncUI",
+   "field": "created_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "pushed_at": {
+   "value": "2026-10-30",
+   "source_url": "https://api.github.com/repos/rsyncOSX/RsyncUI",
+   "field": "pushed_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "archived": {
+   "value": false,
+   "source_url": "https://api.github.com/repos/rsyncOSX/RsyncUI",
+   "field": "archived",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "releases": {
+   "value": 3,
+   "source_url": "https://api.github.com/repos/rsyncOSX/RsyncUI/releases?per_page=100",
+   "field": "count of releases",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_downloads": {
+   "value": 36509,
+   "source_url": "https://api.github.com/repos/rsyncOSX/RsyncUI/releases?per_page=100",
+   "field": "assets[].download_count, app files only, latest 3 releases",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "installers only; may include auto-updates; not unique users"
+  },
+  "latest_release": {
+   "value": "2026-10-21",
+   "source_url": "https://api.github.com/repos/rsyncOSX/RsyncUI/releases?per_page=100",
+   "field": "max published_at, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "oldest_release_seen": {
+   "value": "2026-09-10",
+   "source_url": "https://api.github.com/repos/rsyncOSX/RsyncUI/releases?per_page=100",
+   "field": "min published_at of the releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "first_release": {
+   "value": "2026-09-10",
+   "source_url": "https://api.github.com/repos/rsyncOSX/RsyncUI/releases?per_page=100",
+   "field": "min published_at, all releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_months_12": {
+   "value": 2,
+   "source_url": "https://api.github.com/repos/rsyncOSX/RsyncUI/releases?per_page=100",
+   "field": "calendar months with a release, of the 12 complete months, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "homepage_status": {
+   "value": 200,
+   "source_url": "https://github.com/rsyncOSX/RsyncUI",
+   "field": "HTTP status (HEAD, then GET)",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "slug": "utm",
+ "cask": "utm",
+ "name": "UTM",
+ "desc": "Virtual machines UI using QEMU",
+ "homepage": "https://mac.getutm.app/",
+ "repo": "utmapp/UTM",
+ "maker": {
+  "login": "utmapp",
+  "name": "UTM",
+  "x": "UTMapp",
+  "type": "Organization"
+ },
+ "fetched_at": "2026-11-01T01:19:02Z",
+ "facts": {
+  "installs_365d": {
+   "value": 69112,
+   "source_url": "https://formulae.brew.sh/api/cask/utm.json",
+   "field": "analytics.install.365d.utm",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "install events, not people"
+  },
+  "installs_90d": {
+   "value": 20467,
+   "source_url": "https://formulae.brew.sh/api/cask/utm.json",
+   "field": "analytics.install.90d.utm",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "installs_30d": {
+   "value": 9313,
+   "source_url": "https://formulae.brew.sh/api/cask/utm.json",
+   "field": "analytics.install.30d.utm",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "cask_deprecated": {
+   "value": false,
+   "source_url": "https://formulae.brew.sh/api/cask/utm.json",
+   "field": "deprecated or disabled",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "stars": {
+   "value": 36624,
+   "source_url": "https://api.github.com/repos/utmapp/UTM",
+   "field": "stargazers_count",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "license": {
+   "value": "Apache-2.0",
+   "source_url": "https://api.github.com/repos/utmapp/UTM",
+   "field": "license.spdx_id",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "created_at": {
+   "value": "2019-04-12",
+   "source_url": "https://api.github.com/repos/utmapp/UTM",
+   "field": "created_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "pushed_at": {
+   "value": "2026-10-30",
+   "source_url": "https://api.github.com/repos/utmapp/UTM",
+   "field": "pushed_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "archived": {
+   "value": false,
+   "source_url": "https://api.github.com/repos/utmapp/UTM",
+   "field": "archived",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "releases": {
+   "value": 100,
+   "source_url": "https://api.github.com/repos/utmapp/UTM/releases?per_page=100",
+   "field": "count of the 100 releases read; more exist",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_downloads": {
+   "value": 13247063,
+   "source_url": "https://api.github.com/repos/utmapp/UTM/releases?per_page=100",
+   "field": "assets[].download_count, app files only, latest 100 releases",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "installers only; may include auto-updates; not unique users"
+  },
+  "latest_release": {
+   "value": "2026-10-17",
+   "source_url": "https://api.github.com/repos/utmapp/UTM/releases?per_page=100",
+   "field": "max published_at, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "oldest_release_seen": {
+   "value": "2021-01-17",
+   "source_url": "https://api.github.com/repos/utmapp/UTM/releases?per_page=100",
+   "field": "min published_at of the releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "first_release": {
+   "value": null,
+   "source_url": "https://api.github.com/repos/utmapp/UTM/releases?per_page=100",
+   "field": "min published_at, all releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_months_12": {
+   "value": 2,
+   "source_url": "https://api.github.com/repos/utmapp/UTM/releases?per_page=100",
+   "field": "calendar months with a release, of the 12 complete months, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "homepage_status": {
+   "value": 200,
+   "source_url": "https://mac.getutm.app/",
+   "field": "HTTP status (HEAD, then GET)",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "app_store": {
+   "value": {
+    "version": "5.0.8",
+    "date": "2026-10-22",
+    "price": 9.99,
+    "store_url": "https://apps.apple.com/us/app/utm-virtual-machines/id1538878817?mt=12&uo=4"
+   },
+   "source_url": "https://itunes.apple.com/lookup?bundleId=com.utmapp.UTM&entity=macSoftware&country=us",
+   "field": "results[kind=mac-software]: version, currentVersionReleaseDate, price",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  }
+ }
+}

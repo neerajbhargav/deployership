@@ -1,0 +1,172 @@
+Applications:
+
+    Safari:
+
+      Version: 26.0
+      Obtained from: Apple
+      Last Modified: 10/1/26, 12:00 PM
+      Kind: Apple Silicon
+      Signed by: Software Signing, Apple Code Signing Certification Authority, Apple Root CA
+      Location: /Applications/Safari.app
+
+    Xcode:
+
+      Version: 26.1
+      Obtained from: App Store
+      Last Modified: 10/1/26, 12:00 PM
+      Kind: Apple Silicon
+      Signed by: Apple Mac OS Application Signing, Apple Worldwide Developer Relations Certification Authority, Apple Root CA
+      Location: /Applications/Xcode.app
+
+    Firefox:
+
+      Version: 144.0
+      Obtained from: Identified Developer
+      Last Modified: 10/1/26, 12:00 PM
+      Kind: Apple Silicon
+      Signed by: Developer ID Application: Example Developer (ABCDE12345), Developer ID Certification Authority, Apple Root CA
+      Location: /Applications/Firefox.app
+
+    plugin-container:
+
+      Version: 1.0
+      Obtained from: Identified Developer
+      Last Modified: 10/1/26, 12:00 PM
+      Kind: Apple Silicon
+      Signed by: Developer ID Application: Example Developer (ABCDE12345), Developer ID Certification Authority, Apple Root CA
+      Location: /Applications/Firefox.app/Contents/MacOS/plugin-container.app
+
+    Thorium:
+
+      Version: 130.0
+      Obtained from: Identified Developer
+      Last Modified: 10/1/26, 12:00 PM
+      Kind: Apple Silicon
+      Signed by: Developer ID Application: Example Developer (ABCDE12345), Developer ID Certification Authority, Apple Root CA
+      Location: /Applications/Thorium Browser.app
+
+    Telegram:
+
+      Version: 12.1
+      Obtained from: Identified Developer
+      Last Modified: 10/1/26, 12:00 PM
+      Kind: Apple Silicon
+      Signed by: Developer ID Application: Example Developer (ABCDE12345), Developer ID Certification Authority, Apple Root CA
+      Location: /Applications/Telegram.app
+
+    Maccy:
+
+      Version: 2.6.1
+      Obtained from: Identified Developer
+      Last Modified: 10/1/26, 12:00 PM
+      Kind: Apple Silicon
+      Signed by: Developer ID Application: Example Developer (ABCDE12345), Developer ID Certification Authority, Apple Root CA
+      Location: /Applications/Maccy.app
+
+    Stats:
+
+      Version: 3.0.1
+      Obtained from: Identified Developer
+      Last Modified: 10/1/26, 12:00 PM
+      Kind: Apple Silicon
+      Signed by: Developer ID Application: Example Developer (ABCDE12345), Developer ID Certification Authority, Apple Root CA
+      Location: /Users/test/Applications/Stats.app
+
+    Stats:
+
+      Version: 3.0.1
+      Obtained from: Identified Developer
+      Last Modified: 10/1/26, 12:00 PM
+      Kind: Apple Silicon
+      Signed by: Developer ID Application: Example Developer (ABCDE12345), Developer ID Certification Authority, Apple Root CA
+      Location: /Applications/Stats.app
+
+    Handy:
+
+      Version: 0.6.0
+      Obtained from: Identified Developer
+      Last Modified: 10/1/26, 12:00 PM
+      Kind: Apple Silicon
+      Signed by: Developer ID Application: Example Developer (ABCDE12345), Developer ID Certification Authority, Apple Root CA
+      Location: /Applications/Handy Dictation.app
+
+    LuLu:
+
+      Version: 4.1.0
+      Obtained from: Identified Developer
+      Last Modified: 10/1/26, 12:00 PM
+      Kind: Apple Silicon
+      Signed by: Developer ID Application: Example Developer (ABCDE12345), Developer ID Certification Authority, Apple Root CA
+      Location: /Applications/LuLu.app
+
+    KnockKnock:
+
+      Version: 3.1.0
+      Obtained from: Identified Developer
+      Last Modified: 10/1/26, 12:00 PM
+      Kind: Apple Silicon
+      Signed by: Developer ID Application: Example Developer (ABCDE12345), Developer ID Certification Authority, Apple Root CA
+      Location: /Applications/KnockKnock.app
+
+    Hidden Bar:
+
+      Version: 1.9
+      Obtained from: Identified Developer
+      Last Modified: 10/1/26, 12:00 PM
+      Kind: Apple Silicon
+      Signed by: Developer ID Application: Example Developer (ABCDE12345), Developer ID Certification Authority, Apple Root CA
+      Location: /Applications/Hidden Bar.app
+
+    CleanShot X:
+
+      Version: 4.8
+      Obtained from: Identified Developer
+      Last Modified: 10/1/26, 12:00 PM
+      Kind: Apple Silicon
+      Signed by: Developer ID Application: Example Developer (ABCDE12345), Developer ID Certification Authority, Apple Root CA
+      Location: /Applications/Setapp/CleanShot X.app
+
+    Amphetamine:
+
+      Version: 5.3.2
+      Obtained from: App Store
+      Last Modified: 10/1/26, 12:00 PM
+      Kind: Apple Silicon
+      Signed by: Apple Mac OS Application Signing, Apple Worldwide Developer Relations Certification Authority, Apple Root CA
+      Location: /Applications/Amphetamine.app
+
+    Acme Notes:
+
+      Version: 0.1
+      Obtained from: Unknown
+      Last Modified: 10/1/26, 12:00 PM
+      Kind: Apple Silicon
+      Signed by: Developer ID Application: Example Developer (ABCDE12345), Developer ID Certification Authority, Apple Root CA
+      Location: /Applications/Acme Notes.app
+
+    Updater:
+
+      Version: 1.0
+      Obtained from: Identified Developer
+      Last Modified: 10/1/26, 12:00 PM
+      Kind: Apple Silicon
+      Signed by: Developer ID Application: Example Developer (ABCDE12345), Developer ID Certification Authority, Apple Root CA
+      Location: /Users/test/Library/Application Support/Acme/Updater.app
+
+    Old Thing:
+
+      Version: 1.0
+      Obtained from: Unknown
+      Last Modified: 10/1/26, 12:00 PM
+      Kind: Apple Silicon
+      Signed by: Developer ID Application: Example Developer (ABCDE12345), Developer ID Certification Authority, Apple Root CA
+      Location: /Users/test/.Trash/Old Thing.app
+
+    Spotlight:
+
+      Version: 1.0
+      Obtained from: Apple
+      Last Modified: 10/1/26, 12:00 PM
+      Kind: Apple Silicon
+      Signed by: Software Signing, Apple Code Signing Certification Authority, Apple Root CA
+      Location: /System/Library/Services/Spotlight.service

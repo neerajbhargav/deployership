@@ -1,0 +1,126 @@
+{
+ "slug": "pika",
+ "cask": "pika",
+ "name": "Pika",
+ "desc": "Colour picker for colours onscreen",
+ "homepage": "https://superhighfives.com/pika",
+ "repo": "superhighfives/pika",
+ "maker": {
+  "login": "superhighfives",
+  "name": "Charlie Gleason",
+  "x": null,
+  "type": "User"
+ },
+ "fetched_at": "2026-11-01T01:19:02Z",
+ "facts": {
+  "installs_365d": {
+   "value": 3916,
+   "source_url": "https://formulae.brew.sh/api/cask/pika.json",
+   "field": "analytics.install.365d.pika",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "install events, not people"
+  },
+  "installs_90d": {
+   "value": 703,
+   "source_url": "https://formulae.brew.sh/api/cask/pika.json",
+   "field": "analytics.install.90d.pika",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "installs_30d": {
+   "value": 231,
+   "source_url": "https://formulae.brew.sh/api/cask/pika.json",
+   "field": "analytics.install.30d.pika",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "cask_deprecated": {
+   "value": false,
+   "source_url": "https://formulae.brew.sh/api/cask/pika.json",
+   "field": "deprecated or disabled",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "stars": {
+   "value": 2608,
+   "source_url": "https://api.github.com/repos/superhighfives/pika",
+   "field": "stargazers_count",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "license": {
+   "value": "MIT",
+   "source_url": "https://api.github.com/repos/superhighfives/pika",
+   "field": "license.spdx_id",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "created_at": {
+   "value": "2020-12-29",
+   "source_url": "https://api.github.com/repos/superhighfives/pika",
+   "field": "created_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "pushed_at": {
+   "value": "2026-10-26",
+   "source_url": "https://api.github.com/repos/superhighfives/pika",
+   "field": "pushed_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "archived": {
+   "value": false,
+   "source_url": "https://api.github.com/repos/superhighfives/pika",
+   "field": "archived",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "releases": {
+   "value": 88,
+   "source_url": "https://api.github.com/repos/superhighfives/pika/releases?per_page=100",
+   "field": "count of releases",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_downloads": {
+   "value": 245379,
+   "source_url": "https://api.github.com/repos/superhighfives/pika/releases?per_page=100",
+   "field": "assets[].download_count, app files only, latest 88 releases",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "installers only; may include auto-updates; not unique users"
+  },
+  "latest_release": {
+   "value": "2026-10-26",
+   "source_url": "https://api.github.com/repos/superhighfives/pika/releases?per_page=100",
+   "field": "max published_at, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "oldest_release_seen": {
+   "value": "2021-01-02",
+   "source_url": "https://api.github.com/repos/superhighfives/pika/releases?per_page=100",
+   "field": "min published_at of the releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "first_release": {
+   "value": "2021-01-02",
+   "source_url": "https://api.github.com/repos/superhighfives/pika/releases?per_page=100",
+   "field": "min published_at, all releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_months_12": {
+   "value": 8,
+   "source_url": "https://api.github.com/repos/superhighfives/pika/releases?per_page=100",
+   "field": "calendar months with a release, of the 12 complete months, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "homepage_status": {
+   "value": 200,
+   "source_url": "https://superhighfives.com/pika",
+   "field": "HTTP status (HEAD, then GET)",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "app_store": {
+   "value": {
+    "version": "2.0.2",
+    "date": "2026-10-27",
+    "price": 2.99,
+    "store_url": "https://apps.apple.com/us/app/pika/id6739170421?mt=12&uo=4"
+   },
+   "source_url": "https://itunes.apple.com/lookup?bundleId=com.superhighfives.Pika&entity=macSoftware&country=us",
+   "field": "results[kind=mac-software]: version, currentVersionReleaseDate, price",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  }
+ }
+}

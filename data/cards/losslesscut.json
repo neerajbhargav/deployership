@@ -1,0 +1,126 @@
+{
+ "slug": "losslesscut",
+ "cask": "losslesscut",
+ "name": "LosslessCut",
+ "desc": "Trims video and audio files losslessly",
+ "homepage": "https://losslesscut.app/",
+ "repo": "mifi/lossless-cut",
+ "maker": {
+  "login": "mifi",
+  "name": "Mikael Finstad",
+  "x": "mifi_no",
+  "type": "User"
+ },
+ "fetched_at": "2026-11-01T01:19:02Z",
+ "facts": {
+  "installs_365d": {
+   "value": 5457,
+   "source_url": "https://formulae.brew.sh/api/cask/losslesscut.json",
+   "field": "analytics.install.365d.losslesscut",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "install events, not people"
+  },
+  "installs_90d": {
+   "value": 1645,
+   "source_url": "https://formulae.brew.sh/api/cask/losslesscut.json",
+   "field": "analytics.install.90d.losslesscut",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "installs_30d": {
+   "value": 759,
+   "source_url": "https://formulae.brew.sh/api/cask/losslesscut.json",
+   "field": "analytics.install.30d.losslesscut",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "cask_deprecated": {
+   "value": false,
+   "source_url": "https://formulae.brew.sh/api/cask/losslesscut.json",
+   "field": "deprecated or disabled",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "stars": {
+   "value": 45537,
+   "source_url": "https://api.github.com/repos/mifi/lossless-cut",
+   "field": "stargazers_count",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "license": {
+   "value": "GPL-2.0",
+   "source_url": "https://api.github.com/repos/mifi/lossless-cut",
+   "field": "license.spdx_id",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "created_at": {
+   "value": "2016-10-30",
+   "source_url": "https://api.github.com/repos/mifi/lossless-cut",
+   "field": "created_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "pushed_at": {
+   "value": "2026-10-30",
+   "source_url": "https://api.github.com/repos/mifi/lossless-cut",
+   "field": "pushed_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "archived": {
+   "value": false,
+   "source_url": "https://api.github.com/repos/mifi/lossless-cut",
+   "field": "archived",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "releases": {
+   "value": 100,
+   "source_url": "https://api.github.com/repos/mifi/lossless-cut/releases?per_page=100",
+   "field": "count of the 100 releases read; more exist",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_downloads": {
+   "value": 1465871,
+   "source_url": "https://api.github.com/repos/mifi/lossless-cut/releases?per_page=100",
+   "field": "assets[].download_count, app files only, latest 100 releases",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "installers only; may include auto-updates; not unique users"
+  },
+  "latest_release": {
+   "value": "2026-10-28",
+   "source_url": "https://api.github.com/repos/mifi/lossless-cut/releases?per_page=100",
+   "field": "max published_at, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "oldest_release_seen": {
+   "value": "2017-09-14",
+   "source_url": "https://api.github.com/repos/mifi/lossless-cut/releases?per_page=100",
+   "field": "min published_at of the releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "first_release": {
+   "value": null,
+   "source_url": "https://api.github.com/repos/mifi/lossless-cut/releases?per_page=100",
+   "field": "min published_at, all releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_months_12": {
+   "value": 5,
+   "source_url": "https://api.github.com/repos/mifi/lossless-cut/releases?per_page=100",
+   "field": "calendar months with a release, of the 12 complete months, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "homepage_status": {
+   "value": 200,
+   "source_url": "https://losslesscut.app/",
+   "field": "HTTP status (HEAD, then GET)",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "app_store": {
+   "value": {
+    "version": "1.14",
+    "date": "2026-10-28",
+    "price": 18.99,
+    "store_url": "https://apps.apple.com/us/app/losslesscut/id1505323402?mt=12&uo=4"
+   },
+   "source_url": "https://itunes.apple.com/lookup?bundleId=no.mifi.losslesscut-mac&entity=macSoftware&country=us",
+   "field": "results[kind=mac-software]: version, currentVersionReleaseDate, price",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  }
+ }
+}

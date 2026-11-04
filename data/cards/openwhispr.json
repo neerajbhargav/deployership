@@ -1,0 +1,115 @@
+{
+ "slug": "openwhispr",
+ "cask": "openwhispr",
+ "name": "OpenWhispr",
+ "desc": "Privacy-first voice-to-text dictation with AI agents",
+ "homepage": "https://github.com/OpenWhispr/openwhispr",
+ "repo": "OpenWhispr/openwhispr",
+ "maker": {
+  "login": "OpenWhispr",
+  "name": "OpenWhispr",
+  "x": "openwhispr",
+  "type": "Organization"
+ },
+ "fetched_at": "2026-11-01T01:19:02Z",
+ "facts": {
+  "installs_365d": {
+   "value": 1599,
+   "source_url": "https://formulae.brew.sh/api/cask/openwhispr.json",
+   "field": "analytics.install.365d.openwhispr",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "install events, not people"
+  },
+  "installs_90d": {
+   "value": 1430,
+   "source_url": "https://formulae.brew.sh/api/cask/openwhispr.json",
+   "field": "analytics.install.90d.openwhispr",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "installs_30d": {
+   "value": 906,
+   "source_url": "https://formulae.brew.sh/api/cask/openwhispr.json",
+   "field": "analytics.install.30d.openwhispr",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "cask_deprecated": {
+   "value": false,
+   "source_url": "https://formulae.brew.sh/api/cask/openwhispr.json",
+   "field": "deprecated or disabled",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "stars": {
+   "value": 10459,
+   "source_url": "https://api.github.com/repos/OpenWhispr/openwhispr",
+   "field": "stargazers_count",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "license": {
+   "value": "MIT",
+   "source_url": "https://api.github.com/repos/OpenWhispr/openwhispr",
+   "field": "license.spdx_id",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "created_at": {
+   "value": "2025-06-19",
+   "source_url": "https://api.github.com/repos/OpenWhispr/openwhispr",
+   "field": "created_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "pushed_at": {
+   "value": "2026-10-31",
+   "source_url": "https://api.github.com/repos/OpenWhispr/openwhispr",
+   "field": "pushed_at",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "archived": {
+   "value": false,
+   "source_url": "https://api.github.com/repos/OpenWhispr/openwhispr",
+   "field": "archived",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "releases": {
+   "value": 96,
+   "source_url": "https://api.github.com/repos/OpenWhispr/openwhispr/releases?per_page=100",
+   "field": "count of releases",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_downloads": {
+   "value": 368271,
+   "source_url": "https://api.github.com/repos/OpenWhispr/openwhispr/releases?per_page=100",
+   "field": "assets[].download_count, app files only, latest 96 releases",
+   "fetched_at": "2026-11-01T01:19:02Z",
+   "note": "installers only; may include auto-updates; not unique users"
+  },
+  "latest_release": {
+   "value": "2026-10-29",
+   "source_url": "https://api.github.com/repos/OpenWhispr/openwhispr/releases?per_page=100",
+   "field": "max published_at, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "oldest_release_seen": {
+   "value": "2025-07-24",
+   "source_url": "https://api.github.com/repos/OpenWhispr/openwhispr/releases?per_page=100",
+   "field": "min published_at of the releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "first_release": {
+   "value": "2025-07-24",
+   "source_url": "https://api.github.com/repos/OpenWhispr/openwhispr/releases?per_page=100",
+   "field": "min published_at, all releases read",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "release_months_12": {
+   "value": 12,
+   "source_url": "https://api.github.com/repos/OpenWhispr/openwhispr/releases?per_page=100",
+   "field": "calendar months with a release, of the 12 complete months, prereleases left out",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  },
+  "homepage_status": {
+   "value": 200,
+   "source_url": "https://github.com/OpenWhispr/openwhispr",
+   "field": "HTTP status (HEAD, then GET)",
+   "fetched_at": "2026-11-01T01:19:02Z"
+  }
+ }
+}

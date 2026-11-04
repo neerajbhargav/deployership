@@ -12,7 +12,7 @@ Deployership turns what you build into status cards people share, from the ideas
 - **Shiny alone is a gimmick.** GitFC (GitHub stats as holo cards) shows 413 developers. Cards need evidence a stranger cares about.
 
 ## Who it is for
-1. **Anyone who builds with AI, including non-coders** ("GitHub for normies"): import the ideas you talked through with your AI, track them, share your Unshipped card.
+1. **Anyone who builds with AI, including non-coders** ("GitHub for normies"): find the projects you are working on in your AI chats, track them, and share an Unshipped card for one.
 2. **Builders who ship:** a Deployership card is a credential for X, a README, LinkedIn, a resume or a pitch.
 3. **Developers looking for what to build:** idea interest and Wanted cards show what people say and what they already pay for; the developer decides. Open source is rewarded.
 4. **Regular users:** the collection, weekly drops, and the Your Mac card.
@@ -20,7 +20,7 @@ Deployership turns what you build into status cards people share, from the ideas
 ## The lifecycle
 | Stage | What happens | Card | Evidence |
 |---|---|---|---|
-| **Unshipped** | Ideas imported from your AI chats | Unshipped card: N ideas, how many got code, how many are live, the one you keep coming back to, cause of death, builder type | Each idea needs a date and a source chat title. The export file or local history is the "accurate mode". |
+| **Unshipped** | A project you are working on that has not shipped yet, found in your AI chats or added by hand | Unshipped card (one per project, matte stock): days in progress, stage, chats, code yes/no; on the board also interest and a pledge. No cause of death, no builder type (DECISIONS.md #42, #43) | Self-reported. Each project needs a date and a source chat title. The export file or local history is the "accurate mode". |
 | **Validated** | Others say they'd use it (interest, not demand) | The idea card shows "N people are interested"; Wanted cards | Votes by signed-in users, with their problem, workaround, willingness to test and beta sign-up; anonymous, opt-in, deduplicated scan aggregates |
 | **Building** | Pledge a ship date; "resurrect" gives a build brief | Pledge card, then a shipped-or-not card on the deadline | A linked repo's activity |
 | **Shipped** | Verified live and used | **Deployership card:** tier, dollar figure, proof stats, receipts, QR to the proof page | GitHub repo and releases, live URL, Homebrew, App Store, Sparkle, `shipped.json` |

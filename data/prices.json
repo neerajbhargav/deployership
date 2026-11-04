@@ -1,0 +1,222 @@
+{
+ "wanted:1password": {
+  "year_one_usd": 47.88,
+  "alternative": "1Password Individual",
+  "alternative_url": "https://1password.com",
+  "price_url": "https://1password.com/pricing/personal",
+  "basis": "Individual, $3.99 a month billed yearly (regular price; a first-year promotion showed $2.99); no free plan, a 14-day trial",
+  "fetched_at": "2026-11-01T02:06:46Z"
+ },
+ "wanted:parallels": {
+  "year_one_usd": 99.99,
+  "alternative": "Parallels Desktop Standard Edition",
+  "alternative_url": "https://www.parallels.com/products/desktop/",
+  "price_url": "https://www.parallels.com/products/desktop/buy/",
+  "basis": "Standard Edition, $99.99 a year (list price; the page showed a 45% sale at $54.99); no free plan",
+  "fetched_at": "2026-11-01T02:06:55Z"
+ },
+ "wanted:setapp": {
+  "year_one_usd": 107.88,
+  "alternative": "Setapp Mac plan",
+  "alternative_url": "https://setapp.com",
+  "price_url": "https://setapp.com/pricing",
+  "basis": "Mac plan for 1 Mac, $8.99 a month billed yearly ($107.88 plus tax); no free plan, a 7-day trial",
+  "fetched_at": "2026-11-01T02:07:05Z"
+ },
+ "wanted:sketch": {
+  "year_one_usd": 120,
+  "alternative": "Sketch Mac-only license",
+  "alternative_url": "https://www.sketch.com",
+  "price_url": "https://www.sketch.com/pricing/",
+  "basis": "Mac-only license, $120 per seat one time, includes a year of updates; no free plan, a 30-day trial",
+  "fetched_at": "2026-11-01T02:07:19Z"
+ },
+ "wanted:superhuman": {
+  "year_one_usd": 300,
+  "alternative": "Superhuman Mail Starter",
+  "alternative_url": "https://superhuman.com/mail",
+  "price_url": "https://superhuman.com/mail/pricing",
+  "basis": "Mail Starter, $25 per member a month billed annually; no free Mail plan",
+  "fetched_at": "2026-11-01T02:07:29Z"
+ },
+ "maccy": {
+  "year_one_usd": 29.0,
+  "alternative": "Supaste",
+  "alternative_url": "https://www.supaste.com",
+  "price_url": "https://www.supaste.com/",
+  "basis": "Lifetime access, One-time payment; Sale seen: $15 shown against list $29. USD excl. VAT. iOS app free; no free Mac tier stated (14-day refund instead).",
+  "fetched_at": "2026-11-04T18:58:41Z",
+  "listing_url": "https://alternativeto.net/software/maccy/",
+  "listing_read_at": "2026-11-04T18:23:00Z"
+ },
+ "vorssaint": {
+  "year_one_usd": 9.99,
+  "alternative": "Droppy for macOS",
+  "alternative_url": "https://getdroppy.app",
+  "price_url": "https://getdroppy.app/",
+  "basis": "License (2 Macs), $9.99, once (one-time payment, lifetime updates); 3-day trial only. A search snippet earlier showed $9.99 struck to $6.99; the live page shows $9.99. Lower regional prices at checkout.",
+  "fetched_at": "2026-11-04T18:59:26Z",
+  "listing_url": "https://alternativeto.net/software/vorssaint/",
+  "listing_read_at": "2026-11-04T18:23:00Z"
+ },
+ "openmtp": {
+  "year_one_usd": 49.95,
+  "alternative": "MobiKin Assistant for Android (Mac Version)",
+  "alternative_url": "https://www.mobikin.com",
+  "price_url": "https://www.mobikin.com/purchase/buy-assistant-for-android-mac.html",
+  "basis": "1 Year license, 1 PC, 1 Year (renews automatically); Sale seen: list $49.95 shown as $29.95 for 1 Year/1 PC; Lifetime 1 PC list $59.95 shown as $39.95. Free trial only.",
+  "fetched_at": "2026-11-04T19:02:44Z",
+  "listing_url": "https://alternativeto.net/software/openmtp--advanced-android-file-transfer-application-for-macos/",
+  "listing_read_at": "2026-11-04T18:23:00Z"
+ },
+ "lulu": {
+  "year_one_usd": 9.0,
+  "alternative": "Radio Silence",
+  "alternative_url": "https://radiosilenceapp.com",
+  "price_url": "https://radiosilenceapp.com/buy",
+  "basis": "Personal (single user), One-time purchase; Trial is 24 hours only (FAQ). Team $49.",
+  "fetched_at": "2026-11-04T18:59:38Z",
+  "listing_url": "https://alternativeto.net/software/lulu-by-objective-see/",
+  "listing_read_at": "2026-11-04T18:23:00Z"
+ },
+ "handy": {
+  "year_one_usd": 19.0,
+  "alternative": "HoldSpeak",
+  "alternative_url": "https://holdspeak.com",
+  "price_url": "https://holdspeak.com/",
+  "basis": "1 License, One-time purchase, lifetime access; 2 licenses $29, 3 licenses $39. 7-day trial only. USD, VAT may apply.",
+  "fetched_at": "2026-11-04T18:59:48Z",
+  "listing_url": "https://alternativeto.net/software/handy-stt/",
+  "listing_read_at": "2026-11-04T18:23:00Z"
+ },
+ "puremac": {
+  "year_one_usd": 39.95,
+  "alternative": "CleanMyMac",
+  "alternative_url": "https://macpaw.com",
+  "price_url": "https://macpaw.com/store/cleanmymac",
+  "basis": "Annual - Plan for 1 Mac, $3.33/month, billed $39.95 per year; Monthly $9.95/month; One Time $119.95 (1 Mac). Free trial only.",
+  "fetched_at": "2026-11-04T19:01:06Z",
+  "listing_url": "https://alternativeto.net/software/puremac/",
+  "listing_read_at": "2026-11-04T18:23:00Z"
+ },
+ "fluidvoice": {
+  "year_one_usd": 19.0,
+  "alternative": "HoldSpeak",
+  "alternative_url": "https://holdspeak.com",
+  "price_url": "https://holdspeak.com/",
+  "basis": "1 License, One-time purchase, lifetime access; 7-day trial only.",
+  "fetched_at": "2026-11-04T18:59:48Z",
+  "listing_url": "https://alternativeto.net/software/fluid-ai/",
+  "listing_read_at": "2026-11-04T18:23:00Z"
+ },
+ "meetingbar": {
+  "year_one_usd": 9.99,
+  "alternative": "MeetingMenu",
+  "alternative_url": "https://apps.apple.com",
+  "price_url": "https://apps.apple.com/us/app/meetingmenu/id6538714770",
+  "basis": "MeetingMenu (paid app, lifetime license), one-time; Mac App Store, kind mac-software, developer Up Hail, Inc., $9.99 paid up front.",
+  "fetched_at": "2026-11-04T18:59:58Z",
+  "listing_url": "https://alternativeto.net/software/meetingbar/",
+  "listing_read_at": "2026-11-04T18:23:00Z"
+ },
+ "macshot": {
+  "year_one_usd": 35.0,
+  "alternative": "CleanShot X",
+  "alternative_url": "https://cleanshot.com",
+  "price_url": "https://cleanshot.com/pricing",
+  "basis": "CleanShot Basic, Pay once, use forever (one year of updates); No trial; 30-day money-back. Pro is $10/user/mo billed annually. Optional update renewal $19/yr.",
+  "fetched_at": "2026-11-04T18:59:10Z",
+  "listing_url": "https://alternativeto.net/software/macshot/",
+  "listing_read_at": "2026-11-04T18:23:00Z"
+ },
+ "losslesscut": {
+  "year_one_usd": 34.95,
+  "alternative": "Boilsoft Video Splitter",
+  "alternative_url": "https://www.boilsoft.com",
+  "price_url": "https://www.boilsoft.com/buy-mac.html",
+  "basis": "Boilsoft Video Splitter for Mac, one-time (free lifetime upgrades); Trial version is limited; buying removes limits. Site footer copyright 2023, so the Mac build may be old; check current macOS support.",
+  "fetched_at": "2026-11-04T18:59:45Z",
+  "listing_url": "https://alternativeto.net/software/lossless-cut/",
+  "listing_read_at": "2026-11-04T18:23:00Z"
+ },
+ "switchhosts": {
+  "year_one_usd": 4.99,
+  "alternative": "ToggleHosts",
+  "alternative_url": "https://www.togglehosts.com",
+  "price_url": "https://www.togglehosts.com/en/pricing",
+  "basis": "Solo License, one-time payment, 1 year of updates; No free trial; 14-day refund. Dual $8.99, Team $15/seat.",
+  "fetched_at": "2026-11-04T18:59:35Z",
+  "listing_url": "https://alternativeto.net/software/switchhosts-/",
+  "listing_read_at": "2026-11-04T18:23:00Z"
+ },
+ "flashspace": {
+  "year_one_usd": 25.0,
+  "alternative": "Spencer for Mac",
+  "alternative_url": "https://macspencer.app",
+  "price_url": "https://macspencer.app/",
+  "basis": "1 Mac (Your main Mac), one-time purchase; November Deal 20% off with code NOV26 seen (sale, not used). 7-day trial only.",
+  "fetched_at": "2026-11-04T18:59:35Z",
+  "listing_url": "https://alternativeto.net/software/flashspace/",
+  "listing_read_at": "2026-11-04T18:23:00Z"
+ },
+ "sol": {
+  "year_one_usd": 39.0,
+  "alternative": "Monarch Launcher",
+  "alternative_url": "https://www.monarchlauncher.com",
+  "price_url": "https://www.monarchlauncher.com/",
+  "basis": "Freya, One-time purchase, perpetual license; Printed '$39 $30' (struck-through list $39, reduced $30); list $39 used. 30-day trial, no free plan.",
+  "fetched_at": "2026-11-04T18:59:45Z",
+  "listing_url": "https://alternativeto.net/software/sol/",
+  "listing_read_at": "2026-11-04T18:23:00Z"
+ },
+ "bettercapture": {
+  "year_one_usd": 64.95,
+  "alternative": "Movavi Screen Recorder",
+  "alternative_url": "https://www.movavi.com",
+  "price_url": "https://www.movavi.com/screen-recorder/personal/buynow.html",
+  "basis": "Screen Recorder 1-year subscription, 1-year subscription; List $64.95; sale $44.95 (30% off, valid until Nov 8, 2026). 1-month $19.95. Trial is 7 days with watermark per movavi.com/movavi-screen-recorder-mac.html, so no free plan.",
+  "fetched_at": "2026-11-04T19:02:55Z",
+  "listing_url": "https://alternativeto.net/software/bettercapture/",
+  "listing_read_at": "2026-11-04T18:23:00Z"
+ },
+ "virtualbuddy": {
+  "year_one_usd": 79.0,
+  "alternative": "MacVisor",
+  "alternative_url": "https://scaleninja.com",
+  "price_url": "https://scaleninja.com/docs/macvisor/pricing/",
+  "basis": "MacVisor 27 Pro Individual, One-time, covers MacVisor 27.x; Regular price $79; launch price $59 until 1 Dec 2026 (page: '$59 (then $79)'). Free Trial is 30 days only. Requires macOS 27 on Apple Silicon.",
+  "fetched_at": "2026-11-04T19:03:00Z",
+  "listing_url": "https://alternativeto.net/software/virtualbuddy/",
+  "listing_read_at": "2026-11-04T18:23:00Z"
+ },
+ "deskreen": {
+  "year_one_usd": 35.88,
+  "alternative": "Duet Display",
+  "alternative_url": "https://www.duetdisplay.com",
+  "price_url": "https://www.duetdisplay.com/",
+  "basis": "DUET STARTER, $2.99 / month, Billed Annually; year_one = 2.99 x 12. Lifetime Starter $104 (sale, -30% from $149). 7-day free trial only.",
+  "fetched_at": "2026-11-04T19:00:44Z",
+  "listing_url": "https://alternativeto.net/software/deskreen/",
+  "listing_read_at": "2026-11-04T18:23:00Z"
+ },
+ "petrichor": {
+  "year_one_usd": 3.99,
+  "alternative": "GhostDeck",
+  "alternative_url": "https://apps.apple.com",
+  "price_url": "https://apps.apple.com/us/app/ghostdeck-retro-music-player/id6810734377?mt=12",
+  "basis": "GhostDeck: Retro Music Player (Mac App Store), one-time; iTunes lookup kind=mac-software, developer Djordje Janjic, $3.99. Vendor site ghost-deck.app: one purchase, no subscription, no in-app purchases.",
+  "fetched_at": "2026-11-04T18:59:24Z",
+  "listing_url": "https://alternativeto.net/software/petrichor/",
+  "listing_read_at": "2026-11-04T18:23:00Z"
+ },
+ "freac": {
+  "year_one_usd": 48.0,
+  "alternative": "dBpoweramp",
+  "alternative_url": "https://secure.dbpoweramp.com",
+  "price_url": "https://secure.dbpoweramp.com/store_combi.aspx?c=9",
+  "basis": "Reference Personal, one-time (never expires, updates included for 2 years); Billed in US Dollar. Family Pack $84 (5 PCs/Macs), Business $85. No free tier on the store page.",
+  "fetched_at": "2026-11-04T19:00:59Z",
+  "listing_url": "https://alternativeto.net/software/bonkenc/",
+  "listing_read_at": "2026-11-04T18:23:00Z"
+ }
+}

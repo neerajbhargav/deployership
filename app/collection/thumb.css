@@ -1,0 +1,101 @@
+/* Card thumbnail: the credential face-on, still, no JS. Lengths in cqw so it scales as one object.
+   Palettes match components/card.css (m1 shadow, m2 body, m3 highlight, ink engraving). */
+
+.dt { position: relative; width: 100%; aspect-ratio: 85.6 / 53.98; container-type: inline-size; --hi: rgb(255 255 255 / 0.5); --lo: rgb(0 0 0 / 0.22); --rule: rgb(0 0 0 / 0.14); }
+.dt[data-tier="common"] { --m1: #5d5f5d; --m2: #8a8c88; --m3: #c3c4c0; --ink: #343533; --hi: rgb(255 255 255 / 0.28); --lo: rgb(0 0 0 / 0.3); }
+.dt[data-tier="foil"] { --m1: #9a9ea3; --m2: #c6c9cc; --m3: #f2f3f3; --ink: #4a4e53; }
+.dt[data-tier="holo"] { --m1: #a2a7af; --m2: #cbd0d6; --m3: #f4f6f8; --ink: #474d56; }
+.dt[data-tier="gold"] {
+  --m1: #977544; --m2: #cfae78; --m3: #f6e5bd; --ink: #5c421c; --hi: rgb(255 246 220 / 0.5); --lo: rgb(70 45 0 / 0.3); --rule: rgb(70 45 0 / 0.2);
+  --foil: #b8934f, #fbe9b7 18%, #a7843f 34%, #f6dd9c 52%, #9c7a38 70%, #fff0c4 86%, #b8934f;
+}
+.dt[data-tier="secret"] {
+  --m1: #0e0f11; --m2: #222428; --m3: #4c5058; --ink: #a9adb4; --hi: rgb(255 255 255 / 0.07); --lo: rgb(0 0 0 / 0.7); --rule: rgb(255 255 255 / 0.12);
+  --foil: #ff9aa2, #ffd59a 16%, #f6f7a0 32%, #a6f0c0 48%, #9ad8ff 64%, #c5a6ff 80%, #ff9aa2;
+}
+.dt[data-tier="unminted"] { --m1: #d2d0ca; --m2: #d8d6d0; --m3: #dedcd6; --ink: #6f6c65; --hi: rgb(255 255 255 / 0.75); --lo: rgb(0 0 0 / 0.1); --rule: rgb(0 0 0 / 0.08); }
+/* Sealed: the reverse of a card before its reveal. Graphite, with the guilloche only. */
+.dt[data-tier="sealed"] { --m1: #1b1c1f; --m2: #2a2c30; --m3: #3d4046; --ink: #9a9ea6; --hi: rgb(255 255 255 / 0.06); --lo: rgb(0 0 0 / 0.6); --rule: rgb(255 255 255 / 0.1); }
+
+.dt-face {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 3.7cqw;
+  color: var(--ink);
+  background: linear-gradient(101deg, var(--m1) 0%, var(--m2) 26%, var(--m3) var(--light, 50%), var(--m2) 74%, var(--m1) 100%);
+  box-shadow:
+    inset 0 0.25cqw 0.35cqw rgb(255 255 255 / 0.35),
+    inset 0 -0.3cqw 0.5cqw rgb(0 0 0 / 0.18),
+    0 0.4cqw 0.8cqw rgb(18 20 24 / 0.14),
+    0 3cqw 6cqw -1.5cqw rgb(18 20 24 / 0.26);
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  padding: 6.4cqw 7.4cqw 6cqw;
+}
+.dt-face > * { position: relative; }
+.dt[data-tier="holo"] .dt-face::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(118deg, #ff8fb0 0%, #7cc8ff 9%, #b49bff 18%, #7cf0c0 27%, #ffd37c 36%, #ff8fb0 45%) 30% 40% / 260% 260%;
+  mix-blend-mode: color;
+  opacity: 0.26;
+}
+.dt-face::after { content: ""; position: absolute; inset: 2.6cqw; border-radius: 2.3cqw; border: max(0.2cqw, 0.5px) solid var(--rule); pointer-events: none; }
+
+.dt-cut { text-shadow: 0 0.15cqw 0 var(--hi), 0 -0.15cqw 0 var(--lo); }
+.dt-top { display: flex; justify-content: space-between; gap: 3cqw; font: 500 max(3.1cqw, 7px)/1 var(--font-mono); letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.9; white-space: nowrap; }
+.dt-id { align-self: center; min-width: 0; padding-right: 16cqw; }
+.dt-name { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; font: 500 9.6cqw/1 var(--font-serif); letter-spacing: -0.01em; overflow: hidden; text-wrap: balance; padding-bottom: 0.3cqw; }
+.dt-maker { display: block; margin-top: 1.8cqw; font: 500 max(4.4cqw, 9px)/1.2 var(--font-sans); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dt-figure { display: flex; flex-direction: column; gap: 1.2cqw; padding-right: 20cqw; min-width: 0; }
+.dt-amount { font: 500 8.6cqw/0.9 var(--font-serif); font-variation-settings: "opsz" 11; font-variant-numeric: lining-nums tabular-nums; letter-spacing: 0.01em; }
+.dt-label { font: 400 max(3.7cqw, 8px)/1.2 var(--font-sans); opacity: 0.85; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dt-stamp { font: 500 max(3.1cqw, 7px)/1 var(--font-mono); letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.9; }
+
+.dt-seal {
+  position: absolute;
+  right: 6.4cqw;
+  bottom: 6.4cqw;
+  width: 15cqw;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font: 500 7cqw/1 var(--font-serif);
+  color: rgb(0 0 0 / 0.5);
+  background:
+    repeating-radial-gradient(circle at 50% 50%, rgb(255 255 255 / 0) 0 0.3cqw, rgb(0 0 0 / 0.07) 0.36cqw 0.42cqw),
+    conic-gradient(from 40deg, var(--foil, #c9ccd0, #f7f8f8 18%, #9fa4aa 34%, #eef0f1 52%, #a8adb3 70%, #f4f5f6 86%, #c9ccd0));
+  box-shadow: inset 0 0.3cqw 0.4cqw rgb(255 255 255 / 0.6), inset 0 -0.4cqw 0.6cqw rgb(0 0 0 / 0.25), 0 0.4cqw 0.9cqw rgb(0 0 0 / 0.22);
+}
+.dt[data-tier="unminted"] .dt-seal { background: var(--m2); color: var(--ink); box-shadow: inset 0 0.4cqw 0.8cqw rgb(0 0 0 / 0.14), inset 0 -0.2cqw 0.3cqw var(--hi); }
+
+.dt-rosette { position: absolute; width: 46cqw; left: 50%; top: 50%; translate: -50% -50%; fill: none; stroke: var(--ink); stroke-width: 0.45px; opacity: 0.32; }
+
+/* Sealed back: the rosette and the serial, nothing else. */
+.dt-sealed { place-items: center; grid-template-rows: 1fr; padding: 0; }
+.dt-numeral { font: 500 8cqw/1 var(--font-serif); font-variation-settings: "opsz" 11; font-variant-numeric: lining-nums; letter-spacing: 0.06em; }
+
+/* Swatch: the registry's small card, the initial only. */
+.dt-swatch .dt-face { padding: 0; place-items: center; grid-template-rows: 1fr; }
+.dt-swatch .dt-face::after { inset: 5cqw; border-radius: 4cqw; }
+.dt-initial { font: 500 36cqw/1 var(--font-serif); translate: 0 -2cqw; }
+
+/* Small thumbnails (two to a row on a phone): drop what would be too small to read. */
+@container (width < 220px) {
+  .dt-top, .dt-label, .dt-stamp { display: none; }
+  .dt-face { grid-template-rows: 1fr auto; padding: 7cqw 8cqw; }
+  .dt-name { font-size: 11cqw; }
+  .dt-maker { font-size: 6cqw; }
+  .dt-amount { font-size: 10cqw; }
+}
+
+@media (prefers-color-scheme: dark) {
+  .dt-face { box-shadow: inset 0 0.25cqw 0.35cqw rgb(255 255 255 / 0.3), inset 0 -0.3cqw 0.5cqw rgb(0 0 0 / 0.2), 0 0.4cqw 0.8cqw rgb(0 0 0 / 0.5), 0 3cqw 6cqw -1.5cqw rgb(0 0 0 / 0.7); }
+}
+
+@media (prefers-color-scheme: dark) {
+  .dt[data-tier="secret"] .dt-face, .dt[data-tier="sealed"] .dt-face { outline: 1px solid rgb(255 255 255 / 0.07); outline-offset: -1px; }
+}
