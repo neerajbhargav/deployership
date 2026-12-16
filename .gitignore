@@ -8,3 +8,4 @@ next-env.d.ts
 data/raw/
 
 .DS_Store
+__pycache__/

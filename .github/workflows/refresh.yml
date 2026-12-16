@@ -24,7 +24,8 @@ jobs:
         id: fetch
         continue-on-error: true # failed cards keep yesterday's file; the last step reports them
         env:
-          # The default token allows about 1,000 API calls an hour; a full run needs about 1,500.
+          # The default token allows about 1,000 API calls an hour, about what a full run needs. The Series 1
+          # picks go first; cards the limit leaves out keep their file and go first next run (not a failure).
           # EVIDENCE_TOKEN is a fine-grained token with public read access only (docs/STACK.md).
           GH_TOKEN: ${{ secrets.EVIDENCE_TOKEN || github.token }}
         run: python3 scripts/refresh.py --series1

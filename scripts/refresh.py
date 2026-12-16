@@ -3,7 +3,8 @@
 
 Usage:
   python3 scripts/refresh.py handy stats maccy     # these casks
-  python3 scripts/refresh.py --series1             # every Series 1 candidate in research/data/series1-candidates.json
+  python3 scripts/refresh.py --series1             # every Series 1 candidate in research/data/series1-candidates.json,
+                                                   # the picks in data/series1.json first, then the oldest cards
 
 Sources: Homebrew cask API (installs 30/90/365d), GitHub REST via `gh api` (repo, releases, maker,
 shipped.json, a repo appcast), the Mac App Store lookup by bundle ID, a Sparkle appcast when the
@@ -256,12 +257,49 @@ def refresh(token):
     }
 
 
+def series1_picks():
+    return [p['slug'] for p in json.load(open(os.path.join(ROOT, 'data', 'series1.json')))['picks']]
+
+
+def card_age(token):
+    """fetched_at of the card on disk ('' when there is none), so the oldest cards sort first."""
+    try:
+        with open(os.path.join(OUT, f'{token}.json')) as f:
+            return json.load(f).get('fetched_at') or ''
+    except (OSError, ValueError):
+        return ''
+
+
 def series1_tokens():
+    """Every Series 1 candidate: the picks first, then the rest, oldest card first.
+    A full run needs about 1,000 GitHub calls, the hourly limit of the Actions token, so the picks always
+    refresh and whatever one run cannot reach is the most recently refreshed card."""
     rows = json.load(open(os.path.join(ROOT, 'research', 'data', 'series1-candidates.json')))
-    return [r['token'] for r in rows if r['small_builder'] and r['alive_180d'] and r['open_source_license'] and not r['archived']]
+    tokens = [r['token'] for r in rows if r['small_builder'] and r['alive_180d'] and r['open_source_license'] and not r['archived']]
+    picks = series1_picks()
+    return picks + sorted((t for t in tokens if t not in picks), key=card_age)
+
+
+PICKS = set()
+SKIPPED = 'skipped: GitHub rate limit'
+# A card needs up to about 8 GitHub calls and 6 run at once: below this many calls left, other cards wait for the next run.
+RESERVE = 60
+
+
+def github_calls_left():
+    """Core GitHub API calls left this hour (reading the limit costs none), or None when unknown."""
+    r = subprocess.run(['gh', 'api', 'rate_limit', '--jq', '.resources.core.remaining'], capture_output=True, text=True)
+    try:
+        return int(r.stdout.strip())
+    except ValueError:
+        return None
 
 
 def run(token):
+    if token not in PICKS:
+        left = github_calls_left()
+        if left is not None and left < RESERVE:
+            return token, None, SKIPPED  # keeps its file; it sorts first next run
     try:
         card = refresh(token)
     except Exception as e:  # one broken app must not stop the batch; it is reported and keeps its old file
@@ -274,9 +312,13 @@ def run(token):
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
     tokens = series1_tokens() if sys.argv[1:] == ['--series1'] else sys.argv[1:]
-    failed = []
+    PICKS.update(series1_picks() if sys.argv[1:] == ['--series1'] else tokens)
+    failed, skipped = [], []
     with ThreadPoolExecutor(6) as ex:
         for token, card, err in ex.map(run, tokens):
+            if err == SKIPPED:
+                skipped.append(token)
+                continue
             if err:
                 failed.append(token)
                 print(f'{token} FAILED {err}', flush=True)
@@ -284,5 +326,7 @@ if __name__ == '__main__':
             f = card['facts']
             extra = ' '.join(k for k in ('app_store', 'sparkle', 'shipped_json') if k in f)
             print(token, f['installs_365d']['value'], f['release_downloads']['value'], f['latest_release']['value'], f['homepage_status']['value'], extra, flush=True)
-    print(f'done: {len(tokens) - len(failed)} written, {len(failed)} failed {failed}')
+    print(f'done: {len(tokens) - len(failed) - len(skipped)} written, {len(failed)} failed {failed}')
+    if skipped:
+        print(f'{len(skipped)} left for the next run (GitHub rate limit; they keep their file and go first next time): {skipped}')
     sys.exit(1 if failed else 0)

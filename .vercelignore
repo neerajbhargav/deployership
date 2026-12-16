@@ -1,0 +1,8 @@
+# Never upload what git ignores for privacy (CLI deploys do not read .gitignore).
+research/private/
+data/raw/
+.env*
+supabase/.env
+node_modules/
+.next/
+__pycache__/

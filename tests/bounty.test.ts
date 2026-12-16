@@ -31,7 +31,8 @@ test("a claimed card linked to a Wanted card, with an OSI license, gets Bounty c
     m.reached.receipts.map((r) => [r.what, r.value, r.source_url, r.fetched_at]),
     [
       ["Claimed by its builder", "cjpais/Handy", "https://api.github.com/repos/cjpais/Handy", "2026-10-31T22:00:00Z"],
-      ["License", "MIT", "https://api.github.com/repos/cjpais/Handy", "2026-11-01T01:19:02Z"],
+      // The license receipt carries the card's own fetch time, which the daily refresh moves forward.
+      ["License", "MIT", "https://api.github.com/repos/cjpais/Handy", handy.facts.license.fetched_at],
       ["Linked to a Wanted card", "Superhuman", "/wanted/superhuman", "2026-11-01T03:00:00Z"],
     ],
   );
