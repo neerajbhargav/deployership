@@ -11,105 +11,105 @@
   "x": "ActivityWatchIt",
   "type": "Organization"
  },
- "fetched_at": "2026-12-16T18:24:26Z",
+ "fetched_at": "2026-12-16T19:44:33Z",
  "facts": {
   "installs_365d": {
    "value": 4014,
    "source_url": "https://formulae.brew.sh/api/cask/activitywatch.json",
    "field": "analytics.install.365d.activitywatch",
-   "fetched_at": "2026-12-16T18:24:26Z",
+   "fetched_at": "2026-12-16T19:44:33Z",
    "note": "install events, not people"
   },
   "installs_90d": {
    "value": 1684,
    "source_url": "https://formulae.brew.sh/api/cask/activitywatch.json",
    "field": "analytics.install.90d.activitywatch",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "installs_30d": {
    "value": 656,
    "source_url": "https://formulae.brew.sh/api/cask/activitywatch.json",
    "field": "analytics.install.30d.activitywatch",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/activitywatch.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "stars": {
-   "value": 20107,
+   "value": 20108,
    "source_url": "https://api.github.com/repos/ActivityWatch/activitywatch",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "license": {
    "value": "MPL-2.0",
    "source_url": "https://api.github.com/repos/ActivityWatch/activitywatch",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "created_at": {
    "value": "2016-04-27",
    "source_url": "https://api.github.com/repos/ActivityWatch/activitywatch",
    "field": "created_at",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "pushed_at": {
    "value": "2026-12-16",
    "source_url": "https://api.github.com/repos/ActivityWatch/activitywatch",
    "field": "pushed_at",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/ActivityWatch/activitywatch",
    "field": "archived",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "releases": {
    "value": 77,
    "source_url": "https://api.github.com/repos/ActivityWatch/activitywatch/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "release_downloads": {
-   "value": 994987,
+   "value": 995097,
    "source_url": "https://api.github.com/repos/ActivityWatch/activitywatch/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 77 releases",
-   "fetched_at": "2026-12-16T18:24:26Z",
+   "fetched_at": "2026-12-16T19:44:33Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-11-15",
    "source_url": "https://api.github.com/repos/ActivityWatch/activitywatch/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "oldest_release_seen": {
    "value": "2016-06-29",
    "source_url": "https://api.github.com/repos/ActivityWatch/activitywatch/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "first_release": {
    "value": "2016-06-29",
    "source_url": "https://api.github.com/repos/ActivityWatch/activitywatch/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "release_months_12": {
    "value": 2,
    "source_url": "https://api.github.com/repos/ActivityWatch/activitywatch/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://activitywatch.net/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   }
  }
 }

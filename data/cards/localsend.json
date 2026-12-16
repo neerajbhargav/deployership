@@ -11,105 +11,105 @@
   "x": null,
   "type": "Organization"
  },
- "fetched_at": "2026-12-16T18:24:26Z",
+ "fetched_at": "2026-12-16T19:44:33Z",
  "facts": {
   "installs_365d": {
    "value": 81356,
    "source_url": "https://formulae.brew.sh/api/cask/localsend.json",
    "field": "analytics.install.365d.localsend",
-   "fetched_at": "2026-12-16T18:24:26Z",
+   "fetched_at": "2026-12-16T19:44:33Z",
    "note": "install events, not people"
   },
   "installs_90d": {
    "value": 28957,
    "source_url": "https://formulae.brew.sh/api/cask/localsend.json",
    "field": "analytics.install.90d.localsend",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "installs_30d": {
    "value": 16132,
    "source_url": "https://formulae.brew.sh/api/cask/localsend.json",
    "field": "analytics.install.30d.localsend",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/localsend.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "stars": {
-   "value": 104315,
+   "value": 104324,
    "source_url": "https://api.github.com/repos/localsend/localsend",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "license": {
    "value": "Apache-2.0",
    "source_url": "https://api.github.com/repos/localsend/localsend",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "created_at": {
    "value": "2022-12-16",
    "source_url": "https://api.github.com/repos/localsend/localsend",
    "field": "created_at",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "pushed_at": {
    "value": "2026-12-14",
    "source_url": "https://api.github.com/repos/localsend/localsend",
    "field": "pushed_at",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/localsend/localsend",
    "field": "archived",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "releases": {
    "value": 29,
    "source_url": "https://api.github.com/repos/localsend/localsend/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "release_downloads": {
-   "value": 12839825,
+   "value": 12842687,
    "source_url": "https://api.github.com/repos/localsend/localsend/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 29 releases",
-   "fetched_at": "2026-12-16T18:24:26Z",
+   "fetched_at": "2026-12-16T19:44:33Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-12-12",
    "source_url": "https://api.github.com/repos/localsend/localsend/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "oldest_release_seen": {
    "value": "2023-01-04",
    "source_url": "https://api.github.com/repos/localsend/localsend/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "first_release": {
    "value": "2023-01-04",
    "source_url": "https://api.github.com/repos/localsend/localsend/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "release_months_12": {
    "value": 2,
    "source_url": "https://api.github.com/repos/localsend/localsend/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://localsend.org/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   }
  }
 }

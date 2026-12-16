@@ -461,6 +461,20 @@
       "note": "install events, not people"
      }
     ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-12-16",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1009547,
+      "source_url": "https://api.github.com/repos/block/goose/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-12-16T19:44:33Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
    }
   },
   "bruno": {
@@ -569,6 +583,22 @@
       "source_url": "https://github.com/pakerwreah/Calendr",
       "field": "HTTP status (HEAD, then GET)",
       "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "caskhub": {
+   "10k-installs": {
+    "first_seen": "2026-12-16",
+    "after": "2026-11-01",
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 15019,
+      "source_url": "https://formulae.brew.sh/api/cask/caskhub.json",
+      "field": "analytics.install.365d.caskhub",
+      "fetched_at": "2026-12-16T19:44:33Z",
+      "note": "install events, not people"
      }
     ]
    }
@@ -754,6 +784,26 @@
       "note": "installers only; may include auto-updates; not unique users"
      }
     ]
+   },
+   "one-year": {
+    "first_seen": "2026-12-16",
+    "after": "2026-11-01",
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2025-11-16",
+      "source_url": "https://api.github.com/repos/steipete/CodexBar/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-12-16T19:44:33Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://codexbar.app/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-12-16T19:44:33Z"
+     }
+    ]
    }
   },
   "corelocationcli": {
@@ -856,6 +906,22 @@
       "source_url": "https://dbgate.org/",
       "field": "HTTP status (HEAD, then GET)",
       "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "dbx": {
+   "10k-installs": {
+    "first_seen": "2026-12-16",
+    "after": "2026-11-01",
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 10813,
+      "source_url": "https://formulae.brew.sh/api/cask/dbx.json",
+      "field": "analytics.install.365d.dbx",
+      "fetched_at": "2026-12-16T19:44:33Z",
+      "note": "install events, not people"
      }
     ]
    }
@@ -1250,6 +1316,20 @@
       "fetched_at": "2026-11-01T01:19:02Z"
      }
     ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-12-16",
+    "after": "2026-11-01",
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1128945,
+      "source_url": "https://api.github.com/repos/Floorp-Projects/Floorp/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 70 releases",
+      "fetched_at": "2026-12-16T19:44:33Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
    }
   },
   "flowvision": {
@@ -1537,6 +1617,28 @@
     ]
    }
   },
+  "gonhanh": {
+   "one-year": {
+    "first_seen": "2026-12-16",
+    "after": "2026-11-01",
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2025-12-07",
+      "source_url": "https://api.github.com/repos/khaphanspace/gonhanh.org/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-12-16T19:44:33Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://github.com/khaphanspace/gonhanh.org",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-12-16T19:44:33Z"
+     }
+    ]
+   }
+  },
   "halloy": {
    "one-year": {
     "first_seen": "2026-11-01",
@@ -1818,6 +1920,26 @@
       "field": "assets[].download_count, app files only, latest 51 releases",
       "fetched_at": "2026-11-01T01:19:02Z",
       "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   },
+   "one-year": {
+    "first_seen": "2026-12-16",
+    "after": "2026-11-01",
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2025-11-07",
+      "source_url": "https://api.github.com/repos/nab138/iloader/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-12-16T19:44:33Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://iloader.app/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-12-16T19:44:33Z"
      }
     ]
    }
@@ -2365,6 +2487,21 @@
     ]
    }
   },
+  "mac-sai": {
+   "v1": {
+    "first_seen": "2026-12-16",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Update feed version",
+      "value": "1.32.0",
+      "source_url": "https://github.com/iliyami/MacSai/releases/download/v1.33.1/appcast-previous-b76398a48715405387f959934bb01164.xml",
+      "field": "newest item: version, pubDate",
+      "fetched_at": "2026-12-16T19:44:33Z"
+     }
+    ]
+   }
+  },
   "maccy": {
    "v1": {
     "first_seen": "2026-11-01",
@@ -2457,6 +2594,28 @@
     ]
    }
   },
+  "macusb": {
+   "one-year": {
+    "first_seen": "2026-12-16",
+    "after": "2026-11-01",
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2025-12-14",
+      "source_url": "https://api.github.com/repos/Kruszoneq/macUSB/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-12-16T19:44:33Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://www.macusb.app/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-12-16T19:44:33Z"
+     }
+    ]
+   }
+  },
   "macvim-app": {
    "one-year": {
     "first_seen": "2026-11-01",
@@ -2506,6 +2665,27 @@
       "field": "analytics.install.365d.maestro",
       "fetched_at": "2026-11-01T01:19:02Z",
       "note": "install events, not people"
+     }
+    ]
+   },
+   "one-year": {
+    "first_seen": "2026-12-16",
+    "after": "2026-11-01",
+    "receipts": [
+     {
+      "what": "Oldest release read",
+      "value": "2025-11-29",
+      "source_url": "https://api.github.com/repos/pedramamini/Maestro/releases?per_page=100",
+      "field": "min published_at of the releases read",
+      "fetched_at": "2026-12-16T19:44:33Z",
+      "note": "the first release is older"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://runmaestro.ai/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-12-16T19:44:33Z"
      }
     ]
    }
@@ -2987,6 +3167,28 @@
     ]
    }
   },
+  "openchamber": {
+   "one-year": {
+    "first_seen": "2026-12-16",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2025-12-07",
+      "source_url": "https://api.github.com/repos/openchamber/openchamber/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-12-16T19:44:33Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://openchamber.dev/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-12-16T19:44:33Z"
+     }
+    ]
+   }
+  },
   "openineditor-lite": {
    "one-year": {
     "first_seen": "2026-11-01",
@@ -3196,6 +3398,20 @@
       "note": "installers only; may include auto-updates; not unique users"
      }
     ]
+   },
+   "10k-installs": {
+    "first_seen": "2026-12-16",
+    "after": "2026-11-01",
+    "receipts": [
+     {
+      "what": "Homebrew installs, 12 months",
+      "value": 10657,
+      "source_url": "https://formulae.brew.sh/api/cask/orcaslicer.json",
+      "field": "analytics.install.365d.orcaslicer",
+      "fetched_at": "2026-12-16T19:44:33Z",
+      "note": "install events, not people"
+     }
+    ]
    }
   },
   "orchard": {
@@ -3389,6 +3605,20 @@
       "source_url": "https://www.tracktion.com/develop/pluginval",
       "field": "HTTP status (HEAD, then GET)",
       "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-12-16",
+    "after": "2026-11-01",
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1147293,
+      "source_url": "https://api.github.com/repos/Tracktion/pluginval/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 28 releases",
+      "fetched_at": "2026-12-16T19:44:33Z",
+      "note": "installers only; may include auto-updates; not unique users"
      }
     ]
    }
@@ -4029,6 +4259,21 @@
     ]
    }
   },
+  "snapzy": {
+   "v1": {
+    "first_seen": "2026-12-16",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Update feed version",
+      "value": "2.3.4",
+      "source_url": "https://raw.githubusercontent.com/duongductrong/Snapzy/master/appcast.xml",
+      "field": "newest item: version, pubDate",
+      "fetched_at": "2026-12-16T19:44:33Z"
+     }
+    ]
+   }
+  },
   "sol": {
    "one-year": {
     "first_seen": "2026-11-01",
@@ -4344,6 +4589,36 @@
       "note": "install events, not people"
      }
     ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-12-16",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1004531,
+      "source_url": "https://api.github.com/repos/pingdotgg/t3code/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-12-16T19:44:33Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
+   }
+  },
+  "t3-code@nightly": {
+   "1m-downloads": {
+    "first_seen": "2026-12-16",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1004710,
+      "source_url": "https://api.github.com/repos/pingdotgg/t3code/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-12-16T19:44:33Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
    }
   },
   "tabby": {
@@ -4623,6 +4898,20 @@
       "note": "install events, not people"
      }
     ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-12-16",
+    "after": null,
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1053251,
+      "source_url": "https://api.github.com/repos/ungoogled-software/ungoogled-chromium-macos/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-12-16T19:44:33Z",
+      "note": "installers only; may include auto-updates; not unique users"
+     }
+    ]
    }
   },
   "unnaturalscrollwheels": {
@@ -4665,6 +4954,20 @@
       "source_url": "https://unsloth.ai/",
       "field": "HTTP status (HEAD, then GET)",
       "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   },
+   "1m-downloads": {
+    "first_seen": "2026-12-16",
+    "after": "2026-11-01",
+    "receipts": [
+     {
+      "what": "Release downloads",
+      "value": 1393410,
+      "source_url": "https://api.github.com/repos/unslothai/unsloth/releases?per_page=100",
+      "field": "assets[].download_count, app files only, latest 100 releases",
+      "fetched_at": "2026-12-16T19:44:33Z",
+      "note": "installers only; may include auto-updates; not unique users"
      }
     ]
    }
@@ -4832,6 +5135,28 @@
       "source_url": "https://github.com/insidegui/VirtualBuddy",
       "field": "HTTP status (HEAD, then GET)",
       "fetched_at": "2026-11-01T01:19:02Z"
+     }
+    ]
+   }
+  },
+  "visualdiffer": {
+   "one-year": {
+    "first_seen": "2026-12-16",
+    "after": null,
+    "receipts": [
+     {
+      "what": "First release",
+      "value": "2025-11-02",
+      "source_url": "https://api.github.com/repos/visualdiffer/visualdiffer/releases?per_page=100",
+      "field": "min published_at, all releases read",
+      "fetched_at": "2026-12-16T19:44:33Z"
+     },
+     {
+      "what": "Homepage",
+      "value": 200,
+      "source_url": "https://visualdiffer.com/",
+      "field": "HTTP status (HEAD, then GET)",
+      "fetched_at": "2026-12-16T19:44:33Z"
      }
     ]
    }
@@ -5110,20 +5435,20 @@
  },
  "below": {
   "activitywatch": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "aerial": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "agentsview": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "one-year",
     "10k-installs",
@@ -5131,48 +5456,48 @@
    ]
   },
   "alt-tab": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "altair-graphql-client": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "amical": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "another-redis-desktop-manager": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "appflowy": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "v1",
     "10k-installs"
    ]
   },
   "applite": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "1m-downloads"
    ]
   },
   "atoll": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "atv-remote": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
@@ -5183,11 +5508,11 @@
    "ids": []
   },
   "bambu-studio": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "bettercapture": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "one-year",
     "10k-installs",
@@ -5195,7 +5520,7 @@
    ]
   },
   "bettercmdtab": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "one-year",
     "10k-installs",
@@ -5203,11 +5528,11 @@
    ]
   },
   "block-goose": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "brewy": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "one-year",
     "10k-installs",
@@ -5215,48 +5540,47 @@
    ]
   },
   "bruno": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "buzz": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "calendr": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "caskhub": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "v1",
     "one-year",
-    "10k-installs",
     "1m-downloads"
    ]
   },
   "cc-switch": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "cherry-studio": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "clash-mi": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "claude-devtools": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "one-year",
     "10k-installs",
@@ -5264,7 +5588,7 @@
    ]
   },
   "claudebar": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "one-year",
     "10k-installs",
@@ -5272,25 +5596,24 @@
    ]
   },
   "clipy": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "codexbar": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
-    "v1",
-    "one-year"
+    "v1"
    ]
   },
   "corelocationcli": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "crisp": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "one-year",
     "10k-installs",
@@ -5298,226 +5621,223 @@
    ]
   },
   "cryptomator": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "cutter": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "dbgate": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "dbx": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "one-year",
-    "10k-installs",
     "1m-downloads"
    ]
   },
   "deskreen": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "easydict": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "1m-downloads"
    ]
   },
   "elasticvue": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "electerm": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "emdash": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "ente-auth": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "eqmac": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "espanso": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "1m-downloads"
    ]
   },
   "excalidrawz": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "expo-orbit": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "ferdium": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "finetune": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "one-year",
     "1m-downloads"
    ]
   },
   "flashspace": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "floorp": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
-    "10k-installs",
-    "1m-downloads"
+    "10k-installs"
    ]
   },
   "flowvision": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "fluidvoice": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "1m-downloads"
    ]
   },
   "folo": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "freac": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "freecad": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "freelens": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "1m-downloads"
    ]
   },
   "fsnotes": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "gitify": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "gitup-app": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "glide": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "gonhanh": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
-    "one-year",
     "10k-installs",
     "1m-downloads"
    ]
   },
   "halloy": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "handy": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "headlamp": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "helium-browser": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "heroic": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "hiddenbar": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "1m-downloads"
    ]
   },
   "hop": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "one-year",
     "10k-installs",
@@ -5525,114 +5845,113 @@
    ]
   },
   "http-toolkit": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "iloader": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
-    "one-year",
     "10k-installs"
    ]
   },
   "impactor": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "insomnia": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "iptvnator": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "jupyterlab-app": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "keycastr": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "1m-downloads"
    ]
   },
   "keyclu": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "keystore-explorer": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "kitty": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "knockknock": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "kopiaui": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "lapce": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "legcord": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "localsend": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "logseq": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "losslesscut": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "lulu": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "mac-sai": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "one-year",
     "10k-installs",
@@ -5640,11 +5959,11 @@
    ]
   },
   "maccy": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "macshot": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "one-year",
     "10k-installs",
@@ -5652,14 +5971,14 @@
    ]
   },
   "macsyzones": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "mactools": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "one-year",
     "10k-installs",
@@ -5667,28 +5986,24 @@
    ]
   },
   "macusb": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
-    "one-year",
     "10k-installs",
     "1m-downloads"
    ]
   },
   "macvim-app": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "maestro": {
-   "on": "2026-11-01",
-   "ids": [
-    "one-year",
-    "1m-downloads"
-   ]
+   "on": "2026-12-16",
+   "ids": []
   },
   "markdown-preview": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "v1",
     "one-year",
@@ -5697,104 +6012,104 @@
    ]
   },
   "markedit": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "1m-downloads"
    ]
   },
   "meetingbar": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "menumeters": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "miaoyan": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "middleclick": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "mockoon": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "monitorcontrol": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "moonlight": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "mqttx": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "music-decoy": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "neohtop": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "neovide-app": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "netnewswire": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "netron": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "nodebox": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "notchi": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "one-year",
     "10k-installs",
@@ -5802,71 +6117,71 @@
    ]
   },
   "notesnook": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "omniwm": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "only-switch": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "open-design": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "one-year",
     "10k-installs"
    ]
   },
   "open-video-downloader": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "openchamber": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "openineditor-lite": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "openinterminal": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "openinterminal-lite": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "openmtp": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "openpencil": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "one-year",
     "10k-installs",
@@ -5874,13 +6189,13 @@
    ]
   },
   "openra": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "openusage": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "one-year",
     "10k-installs",
@@ -5888,123 +6203,118 @@
    ]
   },
   "openwhispr": {
-   "on": "2026-11-01",
-   "ids": [
-    "10k-installs",
-    "1m-downloads"
-   ]
-  },
-  "orcaslicer": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
+  "orcaslicer": {
+   "on": "2026-12-16",
+   "ids": []
+  },
   "orchard": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "osaurus": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
-    "10k-installs",
-    "1m-downloads"
+    "10k-installs"
    ]
   },
   "pcsx2": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "pdfsam-basic": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "petrichor": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "pika": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "playcover-community": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "pluginval": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
-    "10k-installs",
-    "1m-downloads"
+    "10k-installs"
    ]
   },
   "prismlauncher": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "proxy-audio-device": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "prusaslicer": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "puremac": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "one-year",
     "1m-downloads"
    ]
   },
   "qdirstat": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "qlmarkdown": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "1m-downloads"
    ]
   },
   "qmk-toolbox": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "quicklook-video": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "radix": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "one-year",
     "10k-installs",
@@ -6012,59 +6322,57 @@
    ]
   },
   "rancher": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "rclone-ui": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
-    "10k-installs",
-    "1m-downloads"
+    "10k-installs"
    ]
   },
   "reactotron": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "readest": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "reminders-menubar": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "repobar": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "v1",
-    "one-year",
     "10k-installs",
     "1m-downloads"
    ]
   },
   "requestly": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "rio": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "robbietilton-compositor": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "one-year",
     "10k-installs",
@@ -6072,43 +6380,43 @@
    ]
   },
   "rsyncui": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "rustdesk": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "secretive": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "session": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "shotcut": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "siyuan": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "snapzy": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "one-year",
     "10k-installs",
@@ -6116,86 +6424,86 @@
    ]
   },
   "sol": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "standard-notes": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "stats": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "super-productivity": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "swiftbar": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "1m-downloads"
    ]
   },
   "swiftformat-for-xcode": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "switchhosts": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "syncthing-app": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "syntax-highlight": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "t3-code": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "t3-code@nightly": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "tabby": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "tablepro": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "v1",
     "10k-installs"
    ]
   },
   "taskexplorer": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "textream": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "one-year",
     "10k-installs",
@@ -6203,14 +6511,14 @@
    ]
   },
   "thaw": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "one-year",
     "1m-downloads"
    ]
   },
   "thaw@beta": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "one-year",
     "10k-installs",
@@ -6218,141 +6526,140 @@
    ]
   },
   "thorium": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "tolaria": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "trex": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "trilium-notes": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "twine-app": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "ultimaker-cura": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "ungoogled-chromium": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "unnaturalscrollwheels": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "unsloth": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
-    "10k-installs",
-    "1m-downloads"
+    "10k-installs"
    ]
   },
   "utm": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "vcmi": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "vesktop": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "vimr": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "v1",
     "10k-installs"
    ]
   },
   "virtualbuddy": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "visualdiffer": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "vorssaint": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "one-year"
    ]
   },
   "vorta": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs",
     "1m-downloads"
    ]
   },
   "vscodium": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": []
   },
   "wailbrew": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "1m-downloads"
    ]
   },
   "xcodes-app": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "1m-downloads"
    ]
   },
   "yaak": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "yacreader": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]
   },
   "zettlr": {
-   "on": "2026-11-01",
+   "on": "2026-12-16",
    "ids": [
     "10k-installs"
    ]

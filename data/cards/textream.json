@@ -11,105 +11,105 @@
   "x": "fkadev",
   "type": "User"
  },
- "fetched_at": "2026-12-16T18:24:26Z",
+ "fetched_at": "2026-12-16T19:44:33Z",
  "facts": {
   "installs_365d": {
    "value": 2998,
    "source_url": "https://formulae.brew.sh/api/cask/textream.json",
    "field": "analytics.install.365d.textream",
-   "fetched_at": "2026-12-16T18:24:26Z",
+   "fetched_at": "2026-12-16T19:44:33Z",
    "note": "install events, not people"
   },
   "installs_90d": {
    "value": 2720,
    "source_url": "https://formulae.brew.sh/api/cask/textream.json",
    "field": "analytics.install.90d.textream",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "installs_30d": {
    "value": 960,
    "source_url": "https://formulae.brew.sh/api/cask/textream.json",
    "field": "analytics.install.30d.textream",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/textream.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "stars": {
    "value": 4554,
    "source_url": "https://api.github.com/repos/f/textream",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "license": {
    "value": "MIT",
    "source_url": "https://api.github.com/repos/f/textream",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "created_at": {
    "value": "2026-02-08",
    "source_url": "https://api.github.com/repos/f/textream",
    "field": "created_at",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "pushed_at": {
    "value": "2026-11-30",
    "source_url": "https://api.github.com/repos/f/textream",
    "field": "pushed_at",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/f/textream",
    "field": "archived",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "releases": {
    "value": 30,
    "source_url": "https://api.github.com/repos/f/textream/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "release_downloads": {
-   "value": 82508,
+   "value": 82540,
    "source_url": "https://api.github.com/repos/f/textream/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 30 releases",
-   "fetched_at": "2026-12-16T18:24:26Z",
+   "fetched_at": "2026-12-16T19:44:33Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-11-25",
    "source_url": "https://api.github.com/repos/f/textream/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "oldest_release_seen": {
    "value": "2026-02-08",
    "source_url": "https://api.github.com/repos/f/textream/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "first_release": {
    "value": "2026-02-08",
    "source_url": "https://api.github.com/repos/f/textream/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "release_months_12": {
    "value": 6,
    "source_url": "https://api.github.com/repos/f/textream/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://github.com/f/textream",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   }
  }
 }

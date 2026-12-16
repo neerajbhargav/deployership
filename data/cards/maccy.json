@@ -11,105 +11,105 @@
   "x": "p0deje",
   "type": "User"
  },
- "fetched_at": "2026-12-16T18:24:26Z",
+ "fetched_at": "2026-12-16T19:44:33Z",
  "facts": {
   "installs_365d": {
    "value": 108463,
    "source_url": "https://formulae.brew.sh/api/cask/maccy.json",
    "field": "analytics.install.365d.maccy",
-   "fetched_at": "2026-12-16T18:24:26Z",
+   "fetched_at": "2026-12-16T19:44:33Z",
    "note": "install events, not people"
   },
   "installs_90d": {
    "value": 22075,
    "source_url": "https://formulae.brew.sh/api/cask/maccy.json",
    "field": "analytics.install.90d.maccy",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "installs_30d": {
    "value": 6701,
    "source_url": "https://formulae.brew.sh/api/cask/maccy.json",
    "field": "analytics.install.30d.maccy",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/maccy.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "stars": {
    "value": 22714,
    "source_url": "https://api.github.com/repos/p0deje/Maccy",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "license": {
    "value": "MIT",
    "source_url": "https://api.github.com/repos/p0deje/Maccy",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "created_at": {
    "value": "2018-01-31",
    "source_url": "https://api.github.com/repos/p0deje/Maccy",
    "field": "created_at",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "pushed_at": {
    "value": "2026-12-06",
    "source_url": "https://api.github.com/repos/p0deje/Maccy",
    "field": "pushed_at",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/p0deje/Maccy",
    "field": "archived",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "releases": {
    "value": 92,
    "source_url": "https://api.github.com/repos/p0deje/Maccy/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "release_downloads": {
-   "value": 3152514,
+   "value": 3152875,
    "source_url": "https://api.github.com/repos/p0deje/Maccy/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 92 releases",
-   "fetched_at": "2026-12-16T18:24:26Z",
+   "fetched_at": "2026-12-16T19:44:33Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-10-26",
    "source_url": "https://api.github.com/repos/p0deje/Maccy/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "oldest_release_seen": {
    "value": "2018-01-31",
    "source_url": "https://api.github.com/repos/p0deje/Maccy/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "first_release": {
    "value": "2018-01-31",
    "source_url": "https://api.github.com/repos/p0deje/Maccy/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "release_months_12": {
    "value": 3,
    "source_url": "https://api.github.com/repos/p0deje/Maccy/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://maccy.app/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "app_store": {
    "value": {
@@ -120,7 +120,7 @@
    },
    "source_url": "https://itunes.apple.com/lookup?bundleId=org.p0deje.Maccy&entity=macSoftware&country=us",
    "field": "results[kind=mac-software]: version, currentVersionReleaseDate, price",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   },
   "sparkle": {
    "value": {
@@ -129,7 +129,7 @@
    },
    "source_url": "https://raw.githubusercontent.com/p0deje/Maccy/master/appcast.xml",
    "field": "newest item: version, pubDate",
-   "fetched_at": "2026-12-16T18:24:26Z"
+   "fetched_at": "2026-12-16T19:44:33Z"
   }
  }
 }
