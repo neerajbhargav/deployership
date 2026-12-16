@@ -88,7 +88,7 @@ Source for every row: N, 10-31, pasted Aside review 2 (19:45). The proposed tier
 | 45 | **Series 1 = the 24 qualifying apps minus TaskExplorer.** Of the 25 that qualify (`research/data/series1-alternatives.md`), TaskExplorer is dropped: it is objective-see's third app in the drop (LuLu and KnockKnock stay), it has no official price on file, and it has the fewest installs of the three. Picks are in `data/series1.json`, ordered by Homebrew installs (365 d). | Aside default, 12-16; #11 |
 | 46 | **Reveal schedule moves to Mon Jan 4 to Fri Jan 15, 2027**, two cards a day at 14:00 UTC (9 AM ET), because the Dec 2 to 13 schedule passed with no launch. Move the dates if the launch day changes. | Aside default, 12-16 |
 | 47 | **The removed-cards list fails closed in production** (`lib/claims.ts`, `REMOVALS_STRICT`): an unreadable list stops the build or keeps the last good page rather than republishing a card its builder removed. This follows the hard rule "Honor removals fast." | Aside default, 12-16; STATUS 11-04 proposal |
-| 48 | **Unshipped prompt phone test:** the /unshipped page was checked at 390 px by Aside; running the prompt in ChatGPT or Claude on his own phone stays his (it needs his chat history). | Aside, 12-16 |
+| 48 | **Unshipped prompt phone test:** stays open. The /unshipped page was last checked at 390 px on Nov 4 (not re-checked Dec 16); running the prompt in ChatGPT or Claude on his own phone stays his (it needs his chat history). | Aside, 12-16 |
 
 ## Owner actions (not decisions)
 - Buy deployership.com. Reported by Aside on 10-31, not verified here: unregistered; Porkbun lists .com + .net at $21.07; .dev at $8.75 for the first year, renewing at $12.87.
