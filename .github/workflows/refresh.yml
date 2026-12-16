@@ -47,6 +47,7 @@ jobs:
             echo "No card changed."
           else
             git commit -m "Refresh card evidence $(date -u +%F)"
+            git pull --rebase origin main # main may have moved while the cards were fetched
             git push
           fi
 
