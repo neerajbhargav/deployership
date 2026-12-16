@@ -11,105 +11,105 @@
   "x": null,
   "type": "Organization"
  },
- "fetched_at": "2026-11-01T01:19:02Z",
+ "fetched_at": "2026-12-16T18:24:26Z",
  "facts": {
   "installs_365d": {
-   "value": 2782,
+   "value": 4189,
    "source_url": "https://formulae.brew.sh/api/cask/open-design.json",
    "field": "analytics.install.365d.open-design",
-   "fetched_at": "2026-11-01T01:19:02Z",
+   "fetched_at": "2026-12-16T18:24:26Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 1671,
+   "value": 2220,
    "source_url": "https://formulae.brew.sh/api/cask/open-design.json",
    "field": "analytics.install.90d.open-design",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "installs_30d": {
-   "value": 596,
+   "value": 1153,
    "source_url": "https://formulae.brew.sh/api/cask/open-design.json",
    "field": "analytics.install.30d.open-design",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/open-design.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "stars": {
-   "value": 105198,
+   "value": 112462,
    "source_url": "https://api.github.com/repos/nexu-io/open-design",
    "field": "stargazers_count",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "license": {
    "value": "Apache-2.0",
    "source_url": "https://api.github.com/repos/nexu-io/open-design",
    "field": "license.spdx_id",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "created_at": {
    "value": "2026-04-28",
    "source_url": "https://api.github.com/repos/nexu-io/open-design",
    "field": "created_at",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "pushed_at": {
-   "value": "2026-11-01",
+   "value": "2026-12-16",
    "source_url": "https://api.github.com/repos/nexu-io/open-design",
    "field": "pushed_at",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/nexu-io/open-design",
    "field": "archived",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "releases": {
-   "value": 41,
+   "value": 46,
    "source_url": "https://api.github.com/repos/nexu-io/open-design/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "release_downloads": {
-   "value": 1042033,
+   "value": 1206742,
    "source_url": "https://api.github.com/repos/nexu-io/open-design/releases?per_page=100",
-   "field": "assets[].download_count, app files only, latest 41 releases",
-   "fetched_at": "2026-11-01T01:19:02Z",
+   "field": "assets[].download_count, app files only, latest 46 releases",
+   "fetched_at": "2026-12-16T18:24:26Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
-   "value": "2026-10-22",
+   "value": "2026-12-09",
    "source_url": "https://api.github.com/repos/nexu-io/open-design/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "oldest_release_seen": {
    "value": "2026-05-01",
    "source_url": "https://api.github.com/repos/nexu-io/open-design/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "first_release": {
    "value": "2026-05-01",
    "source_url": "https://api.github.com/repos/nexu-io/open-design/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "release_months_12": {
-   "value": 6,
+   "value": 7,
    "source_url": "https://api.github.com/repos/nexu-io/open-design/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://open-design.ai/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   }
  }
 }

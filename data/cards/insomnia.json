@@ -11,105 +11,105 @@
   "x": null,
   "type": "Organization"
  },
- "fetched_at": "2026-11-01T01:19:02Z",
+ "fetched_at": "2026-12-16T18:24:26Z",
  "facts": {
   "installs_365d": {
-   "value": 15560,
+   "value": 16442,
    "source_url": "https://formulae.brew.sh/api/cask/insomnia.json",
    "field": "analytics.install.365d.insomnia",
-   "fetched_at": "2026-11-01T01:19:02Z",
+   "fetched_at": "2026-12-16T18:24:26Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 2213,
+   "value": 4745,
    "source_url": "https://formulae.brew.sh/api/cask/insomnia.json",
    "field": "analytics.install.90d.insomnia",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "installs_30d": {
-   "value": 814,
+   "value": 3246,
    "source_url": "https://formulae.brew.sh/api/cask/insomnia.json",
    "field": "analytics.install.30d.insomnia",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/insomnia.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "stars": {
-   "value": 40105,
+   "value": 40228,
    "source_url": "https://api.github.com/repos/Kong/insomnia",
    "field": "stargazers_count",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "license": {
    "value": "Apache-2.0",
    "source_url": "https://api.github.com/repos/Kong/insomnia",
    "field": "license.spdx_id",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "created_at": {
    "value": "2016-04-23",
    "source_url": "https://api.github.com/repos/Kong/insomnia",
    "field": "created_at",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "pushed_at": {
-   "value": "2026-10-31",
+   "value": "2026-12-16",
    "source_url": "https://api.github.com/repos/Kong/insomnia",
    "field": "pushed_at",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/Kong/insomnia",
    "field": "archived",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "releases": {
    "value": 100,
    "source_url": "https://api.github.com/repos/Kong/insomnia/releases?per_page=100",
    "field": "count of the 100 releases read; more exist",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "release_downloads": {
-   "value": 4663206,
+   "value": 4984958,
    "source_url": "https://api.github.com/repos/Kong/insomnia/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 100 releases",
-   "fetched_at": "2026-11-01T01:19:02Z",
+   "fetched_at": "2026-12-16T18:24:26Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
-   "value": "2026-10-29",
+   "value": "2026-11-25",
    "source_url": "https://api.github.com/repos/Kong/insomnia/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "oldest_release_seen": {
-   "value": "2024-10-16",
+   "value": "2024-10-24",
    "source_url": "https://api.github.com/repos/Kong/insomnia/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "first_release": {
    "value": null,
    "source_url": "https://api.github.com/repos/Kong/insomnia/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "release_months_12": {
    "value": 12,
    "source_url": "https://api.github.com/repos/Kong/insomnia/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://insomnia.rest/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   }
  }
 }

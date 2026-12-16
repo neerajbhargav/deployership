@@ -11,105 +11,105 @@
   "x": null,
   "type": "Organization"
  },
- "fetched_at": "2026-11-01T01:19:02Z",
+ "fetched_at": "2026-12-16T18:24:26Z",
  "facts": {
   "installs_365d": {
-   "value": 3766,
+   "value": 4691,
    "source_url": "https://formulae.brew.sh/api/cask/electerm.json",
    "field": "analytics.install.365d.electerm",
-   "fetched_at": "2026-11-01T01:19:02Z",
+   "fetched_at": "2026-12-16T18:24:26Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 1083,
+   "value": 1900,
    "source_url": "https://formulae.brew.sh/api/cask/electerm.json",
    "field": "analytics.install.90d.electerm",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "installs_30d": {
-   "value": 461,
+   "value": 1062,
    "source_url": "https://formulae.brew.sh/api/cask/electerm.json",
    "field": "analytics.install.30d.electerm",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/electerm.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "stars": {
-   "value": 15515,
+   "value": 15872,
    "source_url": "https://api.github.com/repos/electerm/electerm",
    "field": "stargazers_count",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "license": {
    "value": "MIT",
    "source_url": "https://api.github.com/repos/electerm/electerm",
    "field": "license.spdx_id",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "created_at": {
    "value": "2017-10-07",
    "source_url": "https://api.github.com/repos/electerm/electerm",
    "field": "created_at",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "pushed_at": {
-   "value": "2026-10-31",
+   "value": "2026-12-16",
    "source_url": "https://api.github.com/repos/electerm/electerm",
    "field": "pushed_at",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/electerm/electerm",
    "field": "archived",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "releases": {
-   "value": 100,
+   "value": 200,
    "source_url": "https://api.github.com/repos/electerm/electerm/releases?per_page=100",
-   "field": "count of the 100 releases read; more exist",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "field": "count of the 200 releases read; more exist",
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "release_downloads": {
-   "value": 1423545,
+   "value": 1609597,
    "source_url": "https://api.github.com/repos/electerm/electerm/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 100 releases",
-   "fetched_at": "2026-11-01T01:19:02Z",
+   "fetched_at": "2026-12-16T18:24:26Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
-   "value": "2026-10-30",
+   "value": "2026-12-16",
    "source_url": "https://api.github.com/repos/electerm/electerm/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "oldest_release_seen": {
-   "value": "2025-10-13",
+   "value": "2024-01-29",
    "source_url": "https://api.github.com/repos/electerm/electerm/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "first_release": {
    "value": null,
    "source_url": "https://api.github.com/repos/electerm/electerm/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "release_months_12": {
    "value": 12,
    "source_url": "https://api.github.com/repos/electerm/electerm/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://electerm.org/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   }
  }
 }

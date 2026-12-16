@@ -11,105 +11,105 @@
   "x": null,
   "type": "Organization"
  },
- "fetched_at": "2026-11-01T01:19:02Z",
+ "fetched_at": "2026-12-16T18:24:26Z",
  "facts": {
   "installs_365d": {
-   "value": 11017,
+   "value": 16919,
    "source_url": "https://formulae.brew.sh/api/cask/bambu-studio.json",
    "field": "analytics.install.365d.bambu-studio",
-   "fetched_at": "2026-11-01T01:19:02Z",
+   "fetched_at": "2026-12-16T18:24:26Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 3549,
+   "value": 9139,
    "source_url": "https://formulae.brew.sh/api/cask/bambu-studio.json",
    "field": "analytics.install.90d.bambu-studio",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "installs_30d": {
-   "value": 1723,
+   "value": 5773,
    "source_url": "https://formulae.brew.sh/api/cask/bambu-studio.json",
    "field": "analytics.install.30d.bambu-studio",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/bambu-studio.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "stars": {
-   "value": 5200,
+   "value": 5477,
    "source_url": "https://api.github.com/repos/bambulab/BambuStudio",
    "field": "stargazers_count",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "license": {
    "value": "AGPL-3.0",
    "source_url": "https://api.github.com/repos/bambulab/BambuStudio",
    "field": "license.spdx_id",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "created_at": {
    "value": "2022-07-08",
    "source_url": "https://api.github.com/repos/bambulab/BambuStudio",
    "field": "created_at",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "pushed_at": {
-   "value": "2026-10-13",
+   "value": "2026-12-16",
    "source_url": "https://api.github.com/repos/bambulab/BambuStudio",
    "field": "pushed_at",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/bambulab/BambuStudio",
    "field": "archived",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "releases": {
-   "value": 79,
+   "value": 82,
    "source_url": "https://api.github.com/repos/bambulab/BambuStudio/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "release_downloads": {
-   "value": 19189376,
+   "value": 21660020,
    "source_url": "https://api.github.com/repos/bambulab/BambuStudio/releases?per_page=100",
-   "field": "assets[].download_count, app files only, latest 79 releases",
-   "fetched_at": "2026-11-01T01:19:02Z",
+   "field": "assets[].download_count, app files only, latest 82 releases",
+   "fetched_at": "2026-12-16T18:24:26Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
-   "value": "2026-08-21",
+   "value": "2026-12-08",
    "source_url": "https://api.github.com/repos/bambulab/BambuStudio/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "oldest_release_seen": {
    "value": "2022-07-17",
    "source_url": "https://api.github.com/repos/bambulab/BambuStudio/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "first_release": {
    "value": "2022-07-17",
    "source_url": "https://api.github.com/repos/bambulab/BambuStudio/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "release_months_12": {
    "value": 5,
    "source_url": "https://api.github.com/repos/bambulab/BambuStudio/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://bambulab.com/en/download/studio",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   }
  }
 }

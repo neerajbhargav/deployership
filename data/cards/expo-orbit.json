@@ -11,114 +11,114 @@
   "x": "expo",
   "type": "Organization"
  },
- "fetched_at": "2026-11-01T01:19:02Z",
+ "fetched_at": "2026-12-16T18:24:26Z",
  "facts": {
   "installs_365d": {
-   "value": 4560,
+   "value": 4154,
    "source_url": "https://formulae.brew.sh/api/cask/expo-orbit.json",
    "field": "analytics.install.365d.expo-orbit",
-   "fetched_at": "2026-11-01T01:19:02Z",
+   "fetched_at": "2026-12-16T18:24:26Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 537,
+   "value": 783,
    "source_url": "https://formulae.brew.sh/api/cask/expo-orbit.json",
    "field": "analytics.install.90d.expo-orbit",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "installs_30d": {
-   "value": 192,
+   "value": 416,
    "source_url": "https://formulae.brew.sh/api/cask/expo-orbit.json",
    "field": "analytics.install.30d.expo-orbit",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/expo-orbit.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "stars": {
-   "value": 898,
+   "value": 936,
    "source_url": "https://api.github.com/repos/expo/orbit",
    "field": "stargazers_count",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "license": {
    "value": "MIT",
    "source_url": "https://api.github.com/repos/expo/orbit",
    "field": "license.spdx_id",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "created_at": {
    "value": "2023-05-10",
    "source_url": "https://api.github.com/repos/expo/orbit",
    "field": "created_at",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "pushed_at": {
-   "value": "2026-10-21",
+   "value": "2026-12-16",
    "source_url": "https://api.github.com/repos/expo/orbit",
    "field": "pushed_at",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/expo/orbit",
    "field": "archived",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "releases": {
-   "value": 28,
+   "value": 31,
    "source_url": "https://api.github.com/repos/expo/orbit/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "release_downloads": {
-   "value": 346340,
+   "value": 365062,
    "source_url": "https://api.github.com/repos/expo/orbit/releases?per_page=100",
-   "field": "assets[].download_count, app files only, latest 28 releases",
-   "fetched_at": "2026-11-01T01:19:02Z",
+   "field": "assets[].download_count, app files only, latest 31 releases",
+   "fetched_at": "2026-12-16T18:24:26Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
-   "value": "2026-08-17",
+   "value": "2026-12-16",
    "source_url": "https://api.github.com/repos/expo/orbit/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "oldest_release_seen": {
    "value": "2023-08-09",
    "source_url": "https://api.github.com/repos/expo/orbit/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "first_release": {
    "value": "2023-08-09",
    "source_url": "https://api.github.com/repos/expo/orbit/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "release_months_12": {
    "value": 6,
    "source_url": "https://api.github.com/repos/expo/orbit/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://github.com/expo/orbit/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "sparkle": {
    "value": {
-    "version": "2.8.1",
-    "date": "2026-08-17"
+    "version": "2.10.1",
+    "date": "2026-12-16"
    },
    "source_url": "https://raw.githubusercontent.com/expo/orbit/main/appcast.xml",
    "field": "newest item: version, pubDate",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   }
  }
 }

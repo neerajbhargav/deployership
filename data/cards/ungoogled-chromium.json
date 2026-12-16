@@ -11,105 +11,105 @@
   "x": null,
   "type": "Organization"
  },
- "fetched_at": "2026-11-01T01:19:02Z",
+ "fetched_at": "2026-12-16T18:24:26Z",
  "facts": {
   "installs_365d": {
-   "value": 23606,
+   "value": 27804,
    "source_url": "https://formulae.brew.sh/api/cask/ungoogled-chromium.json",
    "field": "analytics.install.365d.ungoogled-chromium",
-   "fetched_at": "2026-11-01T01:19:02Z",
+   "fetched_at": "2026-12-16T18:24:26Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 5052,
+   "value": 10378,
    "source_url": "https://formulae.brew.sh/api/cask/ungoogled-chromium.json",
    "field": "analytics.install.90d.ungoogled-chromium",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "installs_30d": {
-   "value": 2208,
+   "value": 6369,
    "source_url": "https://formulae.brew.sh/api/cask/ungoogled-chromium.json",
    "field": "analytics.install.30d.ungoogled-chromium",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/ungoogled-chromium.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "stars": {
-   "value": 716,
+   "value": 737,
    "source_url": "https://api.github.com/repos/ungoogled-software/ungoogled-chromium-macos",
    "field": "stargazers_count",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "license": {
    "value": "BSD-3-Clause",
    "source_url": "https://api.github.com/repos/ungoogled-software/ungoogled-chromium-macos",
    "field": "license.spdx_id",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "created_at": {
    "value": "2019-03-22",
    "source_url": "https://api.github.com/repos/ungoogled-software/ungoogled-chromium-macos",
    "field": "created_at",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "pushed_at": {
-   "value": "2026-10-28",
+   "value": "2026-12-12",
    "source_url": "https://api.github.com/repos/ungoogled-software/ungoogled-chromium-macos",
    "field": "pushed_at",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/ungoogled-software/ungoogled-chromium-macos",
    "field": "archived",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "releases": {
    "value": 100,
    "source_url": "https://api.github.com/repos/ungoogled-software/ungoogled-chromium-macos/releases?per_page=100",
    "field": "count of the 100 releases read; more exist",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "release_downloads": {
-   "value": 921372,
+   "value": 1053078,
    "source_url": "https://api.github.com/repos/ungoogled-software/ungoogled-chromium-macos/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 100 releases",
-   "fetched_at": "2026-11-01T01:19:02Z",
+   "fetched_at": "2026-12-16T18:24:26Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
-   "value": "2026-10-28",
+   "value": "2026-12-12",
    "source_url": "https://api.github.com/repos/ungoogled-software/ungoogled-chromium-macos/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "oldest_release_seen": {
-   "value": "2024-02-10",
+   "value": "2024-03-09",
    "source_url": "https://api.github.com/repos/ungoogled-software/ungoogled-chromium-macos/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "first_release": {
    "value": null,
    "source_url": "https://api.github.com/repos/ungoogled-software/ungoogled-chromium-macos/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "release_months_12": {
    "value": 12,
    "source_url": "https://api.github.com/repos/ungoogled-software/ungoogled-chromium-macos/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://ungoogled-software.github.io/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   }
  }
 }

@@ -11,105 +11,105 @@
   "x": null,
   "type": "User"
  },
- "fetched_at": "2026-11-01T01:19:02Z",
+ "fetched_at": "2026-12-16T18:24:26Z",
  "facts": {
   "installs_365d": {
-   "value": 7986,
+   "value": 7776,
    "source_url": "https://formulae.brew.sh/api/cask/syntax-highlight.json",
    "field": "analytics.install.365d.syntax-highlight",
-   "fetched_at": "2026-11-01T01:19:02Z",
+   "fetched_at": "2026-12-16T18:24:26Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 1679,
+   "value": 1802,
    "source_url": "https://formulae.brew.sh/api/cask/syntax-highlight.json",
    "field": "analytics.install.90d.syntax-highlight",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "installs_30d": {
-   "value": 677,
+   "value": 526,
    "source_url": "https://formulae.brew.sh/api/cask/syntax-highlight.json",
    "field": "analytics.install.30d.syntax-highlight",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/syntax-highlight.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "stars": {
-   "value": 4327,
+   "value": 4376,
    "source_url": "https://api.github.com/repos/sbarex/SourceCodeSyntaxHighlight",
    "field": "stargazers_count",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "license": {
    "value": "GPL-3.0",
    "source_url": "https://api.github.com/repos/sbarex/SourceCodeSyntaxHighlight",
    "field": "license.spdx_id",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "created_at": {
    "value": "2019-10-20",
    "source_url": "https://api.github.com/repos/sbarex/SourceCodeSyntaxHighlight",
    "field": "created_at",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "pushed_at": {
    "value": "2026-09-16",
    "source_url": "https://api.github.com/repos/sbarex/SourceCodeSyntaxHighlight",
    "field": "pushed_at",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/sbarex/SourceCodeSyntaxHighlight",
    "field": "archived",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "releases": {
    "value": 70,
    "source_url": "https://api.github.com/repos/sbarex/SourceCodeSyntaxHighlight/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "release_downloads": {
-   "value": 180337,
+   "value": 191577,
    "source_url": "https://api.github.com/repos/sbarex/SourceCodeSyntaxHighlight/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 70 releases",
-   "fetched_at": "2026-11-01T01:19:02Z",
+   "fetched_at": "2026-12-16T18:24:26Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-09-16",
    "source_url": "https://api.github.com/repos/sbarex/SourceCodeSyntaxHighlight/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "oldest_release_seen": {
    "value": "2019-10-27",
    "source_url": "https://api.github.com/repos/sbarex/SourceCodeSyntaxHighlight/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "first_release": {
    "value": "2019-10-27",
    "source_url": "https://api.github.com/repos/sbarex/SourceCodeSyntaxHighlight/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "release_months_12": {
-   "value": 4,
+   "value": 3,
    "source_url": "https://api.github.com/repos/sbarex/SourceCodeSyntaxHighlight/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://github.com/sbarex/SourceCodeSyntaxHighlight",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   }
  }
 }

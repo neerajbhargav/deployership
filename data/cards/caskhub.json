@@ -11,114 +11,114 @@
   "x": "alielsokary",
   "type": "User"
  },
- "fetched_at": "2026-11-01T01:19:02Z",
+ "fetched_at": "2026-12-16T18:24:26Z",
  "facts": {
   "installs_365d": {
-   "value": 9683,
+   "value": 15019,
    "source_url": "https://formulae.brew.sh/api/cask/caskhub.json",
    "field": "analytics.install.365d.caskhub",
-   "fetched_at": "2026-11-01T01:19:02Z",
+   "fetched_at": "2026-12-16T18:24:26Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 9683,
+   "value": 7990,
    "source_url": "https://formulae.brew.sh/api/cask/caskhub.json",
    "field": "analytics.install.90d.caskhub",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "installs_30d": {
-   "value": 1725,
+   "value": 4632,
    "source_url": "https://formulae.brew.sh/api/cask/caskhub.json",
    "field": "analytics.install.30d.caskhub",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/caskhub.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "stars": {
-   "value": 1406,
+   "value": 1544,
    "source_url": "https://api.github.com/repos/alielsokary/CaskHub",
    "field": "stargazers_count",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "license": {
    "value": "MIT",
    "source_url": "https://api.github.com/repos/alielsokary/CaskHub",
    "field": "license.spdx_id",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "created_at": {
    "value": "2026-02-06",
    "source_url": "https://api.github.com/repos/alielsokary/CaskHub",
    "field": "created_at",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "pushed_at": {
-   "value": "2026-10-25",
+   "value": "2026-12-08",
    "source_url": "https://api.github.com/repos/alielsokary/CaskHub",
    "field": "pushed_at",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/alielsokary/CaskHub",
    "field": "archived",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "releases": {
-   "value": 25,
+   "value": 28,
    "source_url": "https://api.github.com/repos/alielsokary/CaskHub/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "release_downloads": {
-   "value": 123423,
+   "value": 174559,
    "source_url": "https://api.github.com/repos/alielsokary/CaskHub/releases?per_page=100",
-   "field": "assets[].download_count, app files only, latest 25 releases",
-   "fetched_at": "2026-11-01T01:19:02Z",
+   "field": "assets[].download_count, app files only, latest 28 releases",
+   "fetched_at": "2026-12-16T18:24:26Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
-   "value": "2026-10-13",
+   "value": "2026-12-07",
    "source_url": "https://api.github.com/repos/alielsokary/CaskHub/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "oldest_release_seen": {
    "value": "2026-07-07",
    "source_url": "https://api.github.com/repos/alielsokary/CaskHub/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "first_release": {
    "value": "2026-07-07",
    "source_url": "https://api.github.com/repos/alielsokary/CaskHub/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "release_months_12": {
-   "value": 4,
+   "value": 5,
    "source_url": "https://api.github.com/repos/alielsokary/CaskHub/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://caskhub.app/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "sparkle": {
    "value": {
-    "version": "0.9.3",
-    "date": "2026-10-13"
+    "version": "0.10.2",
+    "date": "2026-12-07"
    },
    "source_url": "https://raw.githubusercontent.com/alielsokary/CaskHub/master/appcast.xml",
    "field": "newest item: version, pubDate",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   }
  }
 }

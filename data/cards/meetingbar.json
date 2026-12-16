@@ -2,7 +2,7 @@
  "slug": "meetingbar",
  "cask": "meetingbar",
  "name": "MeetingBar",
- "desc": "Shows the next meeting in the menu bar",
+ "desc": "Meetings in your menu bar",
  "homepage": "https://github.com/leits/MeetingBar",
  "repo": "leits/MeetingBar",
  "maker": {
@@ -11,105 +11,105 @@
   "x": "leits_dev",
   "type": "User"
  },
- "fetched_at": "2026-11-01T01:19:02Z",
+ "fetched_at": "2026-12-16T18:24:26Z",
  "facts": {
   "installs_365d": {
-   "value": 6564,
+   "value": 6782,
    "source_url": "https://formulae.brew.sh/api/cask/meetingbar.json",
    "field": "analytics.install.365d.meetingbar",
-   "fetched_at": "2026-11-01T01:19:02Z",
+   "fetched_at": "2026-12-16T18:24:26Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 1451,
+   "value": 1792,
    "source_url": "https://formulae.brew.sh/api/cask/meetingbar.json",
    "field": "analytics.install.90d.meetingbar",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "installs_30d": {
-   "value": 549,
+   "value": 752,
    "source_url": "https://formulae.brew.sh/api/cask/meetingbar.json",
    "field": "analytics.install.30d.meetingbar",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/meetingbar.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "stars": {
-   "value": 5393,
+   "value": 5433,
    "source_url": "https://api.github.com/repos/leits/MeetingBar",
    "field": "stargazers_count",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "license": {
    "value": "Apache-2.0",
    "source_url": "https://api.github.com/repos/leits/MeetingBar",
    "field": "license.spdx_id",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "created_at": {
    "value": "2020-05-07",
    "source_url": "https://api.github.com/repos/leits/MeetingBar",
    "field": "created_at",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "pushed_at": {
-   "value": "2026-10-26",
+   "value": "2026-12-02",
    "source_url": "https://api.github.com/repos/leits/MeetingBar",
    "field": "pushed_at",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/leits/MeetingBar",
    "field": "archived",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "releases": {
-   "value": 71,
+   "value": 72,
    "source_url": "https://api.github.com/repos/leits/MeetingBar/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "release_downloads": {
-   "value": 178967,
+   "value": 201617,
    "source_url": "https://api.github.com/repos/leits/MeetingBar/releases?per_page=100",
-   "field": "assets[].download_count, app files only, latest 71 releases",
-   "fetched_at": "2026-11-01T01:19:02Z",
+   "field": "assets[].download_count, app files only, latest 72 releases",
+   "fetched_at": "2026-12-16T18:24:26Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
-   "value": "2025-06-13",
+   "value": "2026-11-07",
    "source_url": "https://api.github.com/repos/leits/MeetingBar/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "oldest_release_seen": {
    "value": "2020-05-07",
    "source_url": "https://api.github.com/repos/leits/MeetingBar/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "first_release": {
    "value": "2020-05-07",
    "source_url": "https://api.github.com/repos/leits/MeetingBar/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "release_months_12": {
-   "value": 0,
+   "value": 1,
    "source_url": "https://api.github.com/repos/leits/MeetingBar/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://github.com/leits/MeetingBar",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   }
  }
 }

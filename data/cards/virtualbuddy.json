@@ -11,105 +11,105 @@
   "x": "_inside",
   "type": "User"
  },
- "fetched_at": "2026-11-01T01:19:02Z",
+ "fetched_at": "2026-12-16T18:24:26Z",
  "facts": {
   "installs_365d": {
-   "value": 2473,
+   "value": 2812,
    "source_url": "https://formulae.brew.sh/api/cask/virtualbuddy.json",
    "field": "analytics.install.365d.virtualbuddy",
-   "fetched_at": "2026-11-01T01:19:02Z",
+   "fetched_at": "2026-12-16T18:24:26Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 852,
+   "value": 1099,
    "source_url": "https://formulae.brew.sh/api/cask/virtualbuddy.json",
    "field": "analytics.install.90d.virtualbuddy",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "installs_30d": {
-   "value": 457,
+   "value": 309,
    "source_url": "https://formulae.brew.sh/api/cask/virtualbuddy.json",
    "field": "analytics.install.30d.virtualbuddy",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/virtualbuddy.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "stars": {
-   "value": 8887,
+   "value": 9154,
    "source_url": "https://api.github.com/repos/insidegui/VirtualBuddy",
    "field": "stargazers_count",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "license": {
    "value": "BSD-2-Clause",
    "source_url": "https://api.github.com/repos/insidegui/VirtualBuddy",
    "field": "license.spdx_id",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "created_at": {
    "value": "2022-04-12",
    "source_url": "https://api.github.com/repos/insidegui/VirtualBuddy",
    "field": "created_at",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "pushed_at": {
-   "value": "2026-10-28",
+   "value": "2026-12-16",
    "source_url": "https://api.github.com/repos/insidegui/VirtualBuddy",
    "field": "pushed_at",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/insidegui/VirtualBuddy",
    "field": "archived",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "releases": {
-   "value": 41,
+   "value": 45,
    "source_url": "https://api.github.com/repos/insidegui/VirtualBuddy/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "release_downloads": {
-   "value": 142513,
+   "value": 168615,
    "source_url": "https://api.github.com/repos/insidegui/VirtualBuddy/releases?per_page=100",
-   "field": "assets[].download_count, app files only, latest 41 releases",
-   "fetched_at": "2026-11-01T01:19:02Z",
+   "field": "assets[].download_count, app files only, latest 45 releases",
+   "fetched_at": "2026-12-16T18:24:26Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
-   "value": "2026-10-19",
+   "value": "2026-11-03",
    "source_url": "https://api.github.com/repos/insidegui/VirtualBuddy/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "oldest_release_seen": {
    "value": "2022-06-25",
    "source_url": "https://api.github.com/repos/insidegui/VirtualBuddy/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "first_release": {
    "value": "2022-06-25",
    "source_url": "https://api.github.com/repos/insidegui/VirtualBuddy/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "release_months_12": {
-   "value": 1,
+   "value": 2,
    "source_url": "https://api.github.com/repos/insidegui/VirtualBuddy/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://github.com/insidegui/VirtualBuddy",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-11-01T01:19:02Z"
+   "fetched_at": "2026-12-16T18:24:26Z"
   }
  }
 }
