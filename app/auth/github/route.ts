@@ -1,9 +1,11 @@
 // Start GitHub sign-in. A claim always signs in again, so the callback has a fresh GitHub token to check the repo with.
 import { NextResponse, type NextRequest } from "next/server";
 import { safeNext } from "@/lib/ideas";
-import { supabaseServer } from "@/lib/supabase/server";
+import { supabaseConfigured, supabaseServer } from "@/lib/supabase/server";
 
 export async function POST(request: NextRequest) {
+  // Accounts are off until Supabase is configured (docs/SUPABASE.md); the sign-in page says so instead of a 500.
+  if (!supabaseConfigured()) return NextResponse.redirect(new URL("/auth/sign-in", request.nextUrl.origin), 303);
   const form = await request.formData();
   const origin = request.nextUrl.origin;
   const next = safeNext(String(form.get("next") ?? ""), origin);

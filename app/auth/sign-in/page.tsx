@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import SiteHeader from "@/app/auth/SiteHeader";
 import { field, label, primary, btn } from "@/app/ideas/ui";
+import { supabaseConfigured } from "@/lib/supabase/server";
 
 export const metadata: Metadata = { title: "Sign in | Deployership", robots: { index: false } };
 
@@ -20,7 +21,17 @@ export default async function SignIn({ searchParams }: Props) {
     <main className="mx-auto max-w-[1180px] px-4 pb-24 sm:px-8">
       <SiteHeader />
       <section className="mx-auto max-w-[420px] pt-12 sm:pt-24">
-        {sent ? (
+        {!supabaseConfigured() ? (
+          <>
+            <h1 className="font-display text-[40px] leading-[1.05] sm:text-[48px]">Sign in</h1>
+            <p className="mt-4 text-[16px] leading-relaxed text-ink-2">
+              Accounts are not open yet. The collection, Your Mac and every card work without one.
+            </p>
+            <a href="/collection" className="mt-8 inline-block text-[14px] underline decoration-line underline-offset-4">
+              Browse the collection
+            </a>
+          </>
+        ) : sent ? (
           <>
             <h1 className="font-display text-[40px] leading-[1.05] sm:text-[48px]">Check your email</h1>
             <p className="mt-4 text-[16px] leading-relaxed text-ink-2">

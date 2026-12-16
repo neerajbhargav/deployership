@@ -2,9 +2,11 @@
 import type { EmailOtpType } from "@supabase/supabase-js";
 import { NextResponse, type NextRequest } from "next/server";
 import { safeNext } from "@/lib/ideas";
-import { supabaseServer } from "@/lib/supabase/server";
+import { supabaseConfigured, supabaseServer } from "@/lib/supabase/server";
 
 export async function GET(request: NextRequest) {
+  // Accounts are off until Supabase is configured (docs/SUPABASE.md); the sign-in page says so instead of a 500.
+  if (!supabaseConfigured()) return NextResponse.redirect(new URL("/auth/sign-in", request.nextUrl.origin), 303);
   const q = request.nextUrl.searchParams;
   const origin = request.nextUrl.origin;
   const tokenHash = q.get("token_hash");
