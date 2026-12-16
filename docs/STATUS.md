@@ -1,5 +1,10 @@
 # Status
 
+## 2026-12-16 Aside session (idea-board sweep)
+- **Where it stopped:** the three open calls are set as defaults he can veto (DECISIONS #45 to #48): Series 1 = 24 apps (TaskExplorer dropped), reveals Jan 4 to 15, 2027, removals fail closed in production. `data/series1.json` filled. Committed locally; no push, no deploy.
+- **Checks:** `tsc` clean; `npm test` 105 pass, 0 fail, 4 skipped (route tests need `BASE_URL`). `next build` and `test:db` not rerun today (the Mac was overloaded).
+- **Publish steps (his):** `gh repo create neerajbhargav/deployership --public --source . --push` (MIT; confirm `research/private/` and `data/raw/` stay ignored first), then `vercel link` and `vercel deploy --prod` on his personal account with the Supabase env vars from `docs/SUPABASE.md`. Buy deployership.com only if he wants it (paid).
+
 ## 2026-11-04 15:20 ET — Aside session: names, Unshipped as a project card, dollar figures, homepage
 - **Where it stopped:** done and checked, uncommitted. No push, no deploy.
 - **Decided (DECISIONS.md #42 to #44):** brand Deployership; the shipped card is the Deployership card; Unshipped is a project in progress, one card per project, plus the AI-chat import to find them (no cause of death, no builder type); Deployership cards get the estimated replacement spend; the homepage leads with a Deployership card. Not changed (Neeraj didn't pick them): organization apps stay in the collection; post-launch features stay visible.

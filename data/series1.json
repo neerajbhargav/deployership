@@ -1,101 +1,101 @@
 {
- "series": 1,
- "picks": [
-  {
-   "reveal": "2026-12-02T14:00:00Z",
-   "slug": null
-  },
-  {
-   "reveal": "2026-12-02T14:00:00Z",
-   "slug": null
-  },
-  {
-   "reveal": "2026-12-03T14:00:00Z",
-   "slug": null
-  },
-  {
-   "reveal": "2026-12-03T14:00:00Z",
-   "slug": null
-  },
-  {
-   "reveal": "2026-12-04T14:00:00Z",
-   "slug": null
-  },
-  {
-   "reveal": "2026-12-04T14:00:00Z",
-   "slug": null
-  },
-  {
-   "reveal": "2026-12-05T14:00:00Z",
-   "slug": null
-  },
-  {
-   "reveal": "2026-12-05T14:00:00Z",
-   "slug": null
-  },
-  {
-   "reveal": "2026-12-06T14:00:00Z",
-   "slug": null
-  },
-  {
-   "reveal": "2026-12-06T14:00:00Z",
-   "slug": null
-  },
-  {
-   "reveal": "2026-12-07T14:00:00Z",
-   "slug": null
-  },
-  {
-   "reveal": "2026-12-07T14:00:00Z",
-   "slug": null
-  },
-  {
-   "reveal": "2026-12-08T14:00:00Z",
-   "slug": null
-  },
-  {
-   "reveal": "2026-12-08T14:00:00Z",
-   "slug": null
-  },
-  {
-   "reveal": "2026-12-09T14:00:00Z",
-   "slug": null
-  },
-  {
-   "reveal": "2026-12-09T14:00:00Z",
-   "slug": null
-  },
-  {
-   "reveal": "2026-12-10T14:00:00Z",
-   "slug": null
-  },
-  {
-   "reveal": "2026-12-10T14:00:00Z",
-   "slug": null
-  },
-  {
-   "reveal": "2026-12-11T14:00:00Z",
-   "slug": null
-  },
-  {
-   "reveal": "2026-12-11T14:00:00Z",
-   "slug": null
-  },
-  {
-   "reveal": "2026-12-12T14:00:00Z",
-   "slug": null
-  },
-  {
-   "reveal": "2026-12-12T14:00:00Z",
-   "slug": null
-  },
-  {
-   "reveal": "2026-12-13T14:00:00Z",
-   "slug": null
-  },
-  {
-   "reveal": "2026-12-13T14:00:00Z",
-   "slug": null
-  }
- ]
+  "series": 1,
+  "picks": [
+    {
+      "reveal": "2027-01-04T14:00:00Z",
+      "slug": "maccy"
+    },
+    {
+      "reveal": "2027-01-04T14:00:00Z",
+      "slug": "vorssaint"
+    },
+    {
+      "reveal": "2027-01-05T14:00:00Z",
+      "slug": "openmtp"
+    },
+    {
+      "reveal": "2027-01-05T14:00:00Z",
+      "slug": "lulu"
+    },
+    {
+      "reveal": "2027-01-06T14:00:00Z",
+      "slug": "handy"
+    },
+    {
+      "reveal": "2027-01-06T14:00:00Z",
+      "slug": "puremac"
+    },
+    {
+      "reveal": "2027-01-07T14:00:00Z",
+      "slug": "fluidvoice"
+    },
+    {
+      "reveal": "2027-01-07T14:00:00Z",
+      "slug": "caskhub"
+    },
+    {
+      "reveal": "2027-01-08T14:00:00Z",
+      "slug": "dbx"
+    },
+    {
+      "reveal": "2027-01-08T14:00:00Z",
+      "slug": "meetingbar"
+    },
+    {
+      "reveal": "2027-01-09T14:00:00Z",
+      "slug": "macshot"
+    },
+    {
+      "reveal": "2027-01-09T14:00:00Z",
+      "slug": "knockknock"
+    },
+    {
+      "reveal": "2027-01-10T14:00:00Z",
+      "slug": "losslesscut"
+    },
+    {
+      "reveal": "2027-01-10T14:00:00Z",
+      "slug": "switchhosts"
+    },
+    {
+      "reveal": "2027-01-11T14:00:00Z",
+      "slug": "iptvnator"
+    },
+    {
+      "reveal": "2027-01-11T14:00:00Z",
+      "slug": "flashspace"
+    },
+    {
+      "reveal": "2027-01-12T14:00:00Z",
+      "slug": "sol"
+    },
+    {
+      "reveal": "2027-01-12T14:00:00Z",
+      "slug": "bettercapture"
+    },
+    {
+      "reveal": "2027-01-13T14:00:00Z",
+      "slug": "virtualbuddy"
+    },
+    {
+      "reveal": "2027-01-13T14:00:00Z",
+      "slug": "vimr"
+    },
+    {
+      "reveal": "2027-01-14T14:00:00Z",
+      "slug": "deskreen"
+    },
+    {
+      "reveal": "2027-01-14T14:00:00Z",
+      "slug": "petrichor"
+    },
+    {
+      "reveal": "2027-01-15T14:00:00Z",
+      "slug": "calendr"
+    },
+    {
+      "reveal": "2027-01-15T14:00:00Z",
+      "slug": "freac"
+    }
+  ]
 }
