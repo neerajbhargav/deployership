@@ -11,105 +11,105 @@
   "x": "ganeshrvel",
   "type": "User"
  },
- "fetched_at": "2026-12-16T19:44:33Z",
+ "fetched_at": "2026-12-17T15:50:33Z",
  "facts": {
   "installs_365d": {
-   "value": 32941,
+   "value": 33026,
    "source_url": "https://formulae.brew.sh/api/cask/openmtp.json",
    "field": "analytics.install.365d.openmtp",
-   "fetched_at": "2026-12-16T19:44:33Z",
+   "fetched_at": "2026-12-17T15:50:33Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 14190,
+   "value": 14317,
    "source_url": "https://formulae.brew.sh/api/cask/openmtp.json",
    "field": "analytics.install.90d.openmtp",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "installs_30d": {
-   "value": 3842,
+   "value": 3822,
    "source_url": "https://formulae.brew.sh/api/cask/openmtp.json",
    "field": "analytics.install.30d.openmtp",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/openmtp.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "stars": {
-   "value": 7892,
+   "value": 7894,
    "source_url": "https://api.github.com/repos/ganeshrvel/openmtp",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "license": {
    "value": "MIT",
    "source_url": "https://api.github.com/repos/ganeshrvel/openmtp",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "created_at": {
    "value": "2018-12-13",
    "source_url": "https://api.github.com/repos/ganeshrvel/openmtp",
    "field": "created_at",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "pushed_at": {
    "value": "2026-09-23",
    "source_url": "https://api.github.com/repos/ganeshrvel/openmtp",
    "field": "pushed_at",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/ganeshrvel/openmtp",
    "field": "archived",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "releases": {
    "value": 54,
    "source_url": "https://api.github.com/repos/ganeshrvel/openmtp/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "release_downloads": {
-   "value": 2449404,
+   "value": 2453788,
    "source_url": "https://api.github.com/repos/ganeshrvel/openmtp/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 54 releases",
-   "fetched_at": "2026-12-16T19:44:33Z",
+   "fetched_at": "2026-12-17T15:50:33Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-08-22",
    "source_url": "https://api.github.com/repos/ganeshrvel/openmtp/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "oldest_release_seen": {
    "value": "2018-12-15",
    "source_url": "https://api.github.com/repos/ganeshrvel/openmtp/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "first_release": {
    "value": "2018-12-15",
    "source_url": "https://api.github.com/repos/ganeshrvel/openmtp/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "release_months_12": {
    "value": 1,
    "source_url": "https://api.github.com/repos/ganeshrvel/openmtp/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://openmtp.ganeshrvel.com/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   }
  }
 }

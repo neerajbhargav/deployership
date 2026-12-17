@@ -11,105 +11,105 @@
   "x": null,
   "type": "Organization"
  },
- "fetched_at": "2026-12-16T19:44:33Z",
+ "fetched_at": "2026-12-17T15:50:33Z",
  "facts": {
   "installs_365d": {
-   "value": 8021,
+   "value": 8102,
    "source_url": "https://formulae.brew.sh/api/cask/claudebar.json",
    "field": "analytics.install.365d.claudebar",
-   "fetched_at": "2026-12-16T19:44:33Z",
+   "fetched_at": "2026-12-17T15:50:33Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 2871,
+   "value": 2952,
    "source_url": "https://formulae.brew.sh/api/cask/claudebar.json",
    "field": "analytics.install.90d.claudebar",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "installs_30d": {
-   "value": 1955,
+   "value": 1992,
    "source_url": "https://formulae.brew.sh/api/cask/claudebar.json",
    "field": "analytics.install.30d.claudebar",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/claudebar.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "stars": {
    "value": 1621,
    "source_url": "https://api.github.com/repos/tddworks/ClaudeBar",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "license": {
    "value": "Apache-2.0",
    "source_url": "https://api.github.com/repos/tddworks/ClaudeBar",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "created_at": {
    "value": "2025-12-20",
    "source_url": "https://api.github.com/repos/tddworks/ClaudeBar",
    "field": "created_at",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "pushed_at": {
    "value": "2026-12-16",
    "source_url": "https://api.github.com/repos/tddworks/ClaudeBar",
    "field": "pushed_at",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/tddworks/ClaudeBar",
    "field": "archived",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "releases": {
    "value": 177,
    "source_url": "https://api.github.com/repos/tddworks/ClaudeBar/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "release_downloads": {
-   "value": 76576,
+   "value": 77041,
    "source_url": "https://api.github.com/repos/tddworks/ClaudeBar/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 100 releases",
-   "fetched_at": "2026-12-16T19:44:33Z",
+   "fetched_at": "2026-12-17T15:50:33Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-12-16",
    "source_url": "https://api.github.com/repos/tddworks/ClaudeBar/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "oldest_release_seen": {
    "value": "2025-12-21",
    "source_url": "https://api.github.com/repos/tddworks/ClaudeBar/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "first_release": {
    "value": "2025-12-21",
    "source_url": "https://api.github.com/repos/tddworks/ClaudeBar/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "release_months_12": {
    "value": 12,
    "source_url": "https://api.github.com/repos/tddworks/ClaudeBar/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://github.com/tddworks/ClaudeBar",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   }
  }
 }

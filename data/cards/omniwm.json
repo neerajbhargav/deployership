@@ -11,105 +11,105 @@
   "x": null,
   "type": "Organization"
  },
- "fetched_at": "2026-12-16T19:44:33Z",
+ "fetched_at": "2026-12-17T15:50:33Z",
  "facts": {
   "installs_365d": {
-   "value": 4282,
+   "value": 4406,
    "source_url": "https://formulae.brew.sh/api/cask/omniwm.json",
    "field": "analytics.install.365d.omniwm",
-   "fetched_at": "2026-12-16T19:44:33Z",
+   "fetched_at": "2026-12-17T15:50:33Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 4274,
+   "value": 4395,
    "source_url": "https://formulae.brew.sh/api/cask/omniwm.json",
    "field": "analytics.install.90d.omniwm",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "installs_30d": {
-   "value": 1788,
+   "value": 1851,
    "source_url": "https://formulae.brew.sh/api/cask/omniwm.json",
    "field": "analytics.install.30d.omniwm",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/omniwm.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "stars": {
-   "value": 3910,
+   "value": 3931,
    "source_url": "https://api.github.com/repos/OmniNull/OmniWM",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "license": {
    "value": "GPL-2.0",
    "source_url": "https://api.github.com/repos/OmniNull/OmniWM",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "created_at": {
    "value": "2025-10-20",
    "source_url": "https://api.github.com/repos/OmniNull/OmniWM",
    "field": "created_at",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "pushed_at": {
-   "value": "2026-12-16",
+   "value": "2026-12-17",
    "source_url": "https://api.github.com/repos/OmniNull/OmniWM",
    "field": "pushed_at",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/OmniNull/OmniWM",
    "field": "archived",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "releases": {
-   "value": 143,
+   "value": 144,
    "source_url": "https://api.github.com/repos/OmniNull/OmniWM/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "release_downloads": {
-   "value": 99698,
+   "value": 99943,
    "source_url": "https://api.github.com/repos/OmniNull/OmniWM/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 100 releases",
-   "fetched_at": "2026-12-16T19:44:33Z",
+   "fetched_at": "2026-12-17T15:50:33Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-12-13",
    "source_url": "https://api.github.com/repos/OmniNull/OmniWM/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "oldest_release_seen": {
    "value": "2025-12-25",
    "source_url": "https://api.github.com/repos/OmniNull/OmniWM/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "first_release": {
    "value": "2025-12-25",
    "source_url": "https://api.github.com/repos/OmniNull/OmniWM/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "release_months_12": {
    "value": 12,
    "source_url": "https://api.github.com/repos/OmniNull/OmniWM/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://omniwm.app/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   }
  }
 }

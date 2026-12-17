@@ -11,105 +11,105 @@
   "x": null,
   "type": "User"
  },
- "fetched_at": "2026-12-16T19:44:33Z",
+ "fetched_at": "2026-12-17T15:50:33Z",
  "facts": {
   "installs_365d": {
-   "value": 1623,
+   "value": 1624,
    "source_url": "https://formulae.brew.sh/api/cask/open-video-downloader.json",
    "field": "analytics.install.365d.open-video-downloader",
-   "fetched_at": "2026-12-16T19:44:33Z",
+   "fetched_at": "2026-12-17T15:50:33Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 556,
+   "value": 559,
    "source_url": "https://formulae.brew.sh/api/cask/open-video-downloader.json",
    "field": "analytics.install.90d.open-video-downloader",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "installs_30d": {
-   "value": 134,
+   "value": 135,
    "source_url": "https://formulae.brew.sh/api/cask/open-video-downloader.json",
    "field": "analytics.install.30d.open-video-downloader",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/open-video-downloader.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "stars": {
-   "value": 9877,
+   "value": 9885,
    "source_url": "https://api.github.com/repos/jely2002/youtube-dl-gui",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "license": {
    "value": "AGPL-3.0",
    "source_url": "https://api.github.com/repos/jely2002/youtube-dl-gui",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "created_at": {
    "value": "2020-04-02",
    "source_url": "https://api.github.com/repos/jely2002/youtube-dl-gui",
    "field": "created_at",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "pushed_at": {
    "value": "2026-10-31",
    "source_url": "https://api.github.com/repos/jely2002/youtube-dl-gui",
    "field": "pushed_at",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/jely2002/youtube-dl-gui",
    "field": "archived",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "releases": {
    "value": 38,
    "source_url": "https://api.github.com/repos/jely2002/youtube-dl-gui/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "release_downloads": {
-   "value": 1340124,
+   "value": 1340950,
    "source_url": "https://api.github.com/repos/jely2002/youtube-dl-gui/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 38 releases",
-   "fetched_at": "2026-12-16T19:44:33Z",
+   "fetched_at": "2026-12-17T15:50:33Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-07-05",
    "source_url": "https://api.github.com/repos/jely2002/youtube-dl-gui/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "oldest_release_seen": {
    "value": "2020-04-02",
    "source_url": "https://api.github.com/repos/jely2002/youtube-dl-gui/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "first_release": {
    "value": "2020-04-02",
    "source_url": "https://api.github.com/repos/jely2002/youtube-dl-gui/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "release_months_12": {
    "value": 5,
    "source_url": "https://api.github.com/repos/jely2002/youtube-dl-gui/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://github.com/jely2002/youtube-dl-gui",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-16T19:44:33Z"
+   "fetched_at": "2026-12-17T15:50:33Z"
   }
  }
 }
