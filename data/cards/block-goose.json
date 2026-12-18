@@ -11,105 +11,105 @@
   "x": "blockopensource",
   "type": "Organization"
  },
- "fetched_at": "2026-12-17T15:50:33Z",
+ "fetched_at": "2026-12-18T15:47:53Z",
  "facts": {
   "installs_365d": {
-   "value": 14137,
+   "value": 14244,
    "source_url": "https://formulae.brew.sh/api/cask/block-goose.json",
    "field": "analytics.install.365d.block-goose",
-   "fetched_at": "2026-12-17T15:50:33Z",
+   "fetched_at": "2026-12-18T15:47:53Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 5521,
+   "value": 5660,
    "source_url": "https://formulae.brew.sh/api/cask/block-goose.json",
    "field": "analytics.install.90d.block-goose",
-   "fetched_at": "2026-12-17T15:50:33Z"
+   "fetched_at": "2026-12-18T15:47:53Z"
   },
   "installs_30d": {
-   "value": 3494,
+   "value": 3499,
    "source_url": "https://formulae.brew.sh/api/cask/block-goose.json",
    "field": "analytics.install.30d.block-goose",
-   "fetched_at": "2026-12-17T15:50:33Z"
+   "fetched_at": "2026-12-18T15:47:53Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/block-goose.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-17T15:50:33Z"
+   "fetched_at": "2026-12-18T15:47:53Z"
   },
   "stars": {
-   "value": 57808,
+   "value": 57843,
    "source_url": "https://api.github.com/repos/block/goose",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-17T15:50:33Z"
+   "fetched_at": "2026-12-18T15:47:53Z"
   },
   "license": {
    "value": "Apache-2.0",
    "source_url": "https://api.github.com/repos/block/goose",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-17T15:50:33Z"
+   "fetched_at": "2026-12-18T15:47:53Z"
   },
   "created_at": {
    "value": "2024-08-23",
    "source_url": "https://api.github.com/repos/block/goose",
    "field": "created_at",
-   "fetched_at": "2026-12-17T15:50:33Z"
+   "fetched_at": "2026-12-18T15:47:53Z"
   },
   "pushed_at": {
-   "value": "2026-12-17",
+   "value": "2026-12-18",
    "source_url": "https://api.github.com/repos/block/goose",
    "field": "pushed_at",
-   "fetched_at": "2026-12-17T15:50:33Z"
+   "fetched_at": "2026-12-18T15:47:53Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/block/goose",
    "field": "archived",
-   "fetched_at": "2026-12-17T15:50:33Z"
+   "fetched_at": "2026-12-18T15:47:53Z"
   },
   "releases": {
    "value": 100,
    "source_url": "https://api.github.com/repos/block/goose/releases?per_page=100",
    "field": "count of the 100 releases read; more exist",
-   "fetched_at": "2026-12-17T15:50:33Z"
+   "fetched_at": "2026-12-18T15:47:53Z"
   },
   "release_downloads": {
-   "value": 1014405,
+   "value": 1022507,
    "source_url": "https://api.github.com/repos/block/goose/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 100 releases",
-   "fetched_at": "2026-12-17T15:50:33Z",
+   "fetched_at": "2026-12-18T15:47:53Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
-   "value": "2026-12-10",
+   "value": "2026-12-17",
    "source_url": "https://api.github.com/repos/block/goose/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-17T15:50:33Z"
+   "fetched_at": "2026-12-18T15:47:53Z"
   },
   "oldest_release_seen": {
-   "value": "2025-08-16",
+   "value": "2025-08-18",
    "source_url": "https://api.github.com/repos/block/goose/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-17T15:50:33Z"
+   "fetched_at": "2026-12-18T15:47:53Z"
   },
   "first_release": {
    "value": null,
    "source_url": "https://api.github.com/repos/block/goose/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-17T15:50:33Z"
+   "fetched_at": "2026-12-18T15:47:53Z"
   },
   "release_months_12": {
    "value": 12,
    "source_url": "https://api.github.com/repos/block/goose/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-17T15:50:33Z"
+   "fetched_at": "2026-12-18T15:47:53Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://block.github.io/goose/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-17T15:50:33Z"
+   "fetched_at": "2026-12-18T15:47:53Z"
   }
  }
 }
