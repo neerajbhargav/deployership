@@ -11,105 +11,105 @@
   "x": "readestapp",
   "type": "Organization"
  },
- "fetched_at": "2026-12-18T15:47:53Z",
+ "fetched_at": "2026-12-19T15:00:14Z",
  "facts": {
   "installs_365d": {
    "value": 2470,
    "source_url": "https://formulae.brew.sh/api/cask/readest.json",
    "field": "analytics.install.365d.readest",
-   "fetched_at": "2026-12-18T15:47:53Z",
+   "fetched_at": "2026-12-19T15:00:14Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 998,
+   "value": 1003,
    "source_url": "https://formulae.brew.sh/api/cask/readest.json",
    "field": "analytics.install.90d.readest",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "installs_30d": {
-   "value": 573,
+   "value": 566,
    "source_url": "https://formulae.brew.sh/api/cask/readest.json",
    "field": "analytics.install.30d.readest",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/readest.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "stars": {
-   "value": 27458,
+   "value": 27489,
    "source_url": "https://api.github.com/repos/readest/readest",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "license": {
    "value": "AGPL-3.0",
    "source_url": "https://api.github.com/repos/readest/readest",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "created_at": {
    "value": "2024-10-12",
    "source_url": "https://api.github.com/repos/readest/readest",
    "field": "created_at",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "pushed_at": {
-   "value": "2026-12-18",
+   "value": "2026-12-19",
    "source_url": "https://api.github.com/repos/readest/readest",
    "field": "pushed_at",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/readest/readest",
    "field": "archived",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "releases": {
    "value": 100,
    "source_url": "https://api.github.com/repos/readest/readest/releases?per_page=100",
    "field": "count of the 100 releases read; more exist",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "release_downloads": {
-   "value": 1250039,
+   "value": 1253583,
    "source_url": "https://api.github.com/repos/readest/readest/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 100 releases",
-   "fetched_at": "2026-12-18T15:47:53Z",
+   "fetched_at": "2026-12-19T15:00:14Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-11-26",
    "source_url": "https://api.github.com/repos/readest/readest/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "oldest_release_seen": {
    "value": "2025-01-10",
    "source_url": "https://api.github.com/repos/readest/readest/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "first_release": {
    "value": null,
    "source_url": "https://api.github.com/repos/readest/readest/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "release_months_12": {
    "value": 12,
    "source_url": "https://api.github.com/repos/readest/readest/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://readest.com/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   }
  }
 }

@@ -11,105 +11,105 @@
   "x": null,
   "type": "Organization"
  },
- "fetched_at": "2026-12-18T15:47:53Z",
+ "fetched_at": "2026-12-19T15:00:14Z",
  "facts": {
   "installs_365d": {
-   "value": 19863,
+   "value": 19966,
    "source_url": "https://formulae.brew.sh/api/cask/markedit.json",
    "field": "analytics.install.365d.markedit",
-   "fetched_at": "2026-12-18T15:47:53Z",
+   "fetched_at": "2026-12-19T15:00:14Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 5380,
+   "value": 5507,
    "source_url": "https://formulae.brew.sh/api/cask/markedit.json",
    "field": "analytics.install.90d.markedit",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "installs_30d": {
-   "value": 2322,
+   "value": 2408,
    "source_url": "https://formulae.brew.sh/api/cask/markedit.json",
    "field": "analytics.install.30d.markedit",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/markedit.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "stars": {
    "value": 6131,
    "source_url": "https://api.github.com/repos/MarkEdit-app/MarkEdit",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "license": {
    "value": "MIT",
    "source_url": "https://api.github.com/repos/MarkEdit-app/MarkEdit",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "created_at": {
    "value": "2023-02-05",
    "source_url": "https://api.github.com/repos/MarkEdit-app/MarkEdit",
    "field": "created_at",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "pushed_at": {
    "value": "2026-12-18",
    "source_url": "https://api.github.com/repos/MarkEdit-app/MarkEdit",
    "field": "pushed_at",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/MarkEdit-app/MarkEdit",
    "field": "archived",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "releases": {
    "value": 98,
    "source_url": "https://api.github.com/repos/MarkEdit-app/MarkEdit/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "release_downloads": {
-   "value": 929191,
+   "value": 932282,
    "source_url": "https://api.github.com/repos/MarkEdit-app/MarkEdit/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 98 releases",
-   "fetched_at": "2026-12-18T15:47:53Z",
+   "fetched_at": "2026-12-19T15:00:14Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-12-10",
    "source_url": "https://api.github.com/repos/MarkEdit-app/MarkEdit/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "oldest_release_seen": {
    "value": "2023-02-08",
    "source_url": "https://api.github.com/repos/MarkEdit-app/MarkEdit/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "first_release": {
    "value": "2023-02-08",
    "source_url": "https://api.github.com/repos/MarkEdit-app/MarkEdit/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "release_months_12": {
    "value": 11,
    "source_url": "https://api.github.com/repos/MarkEdit-app/MarkEdit/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://github.com/MarkEdit-app/MarkEdit",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   }
  }
 }

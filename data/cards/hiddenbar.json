@@ -11,105 +11,105 @@
   "x": "console_labs",
   "type": "Organization"
  },
- "fetched_at": "2026-12-18T15:47:53Z",
+ "fetched_at": "2026-12-19T15:00:14Z",
  "facts": {
   "installs_365d": {
-   "value": 38565,
+   "value": 39684,
    "source_url": "https://formulae.brew.sh/api/cask/hiddenbar.json",
    "field": "analytics.install.365d.hiddenbar",
-   "fetched_at": "2026-12-18T15:47:53Z",
+   "fetched_at": "2026-12-19T15:00:14Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 17163,
+   "value": 18369,
    "source_url": "https://formulae.brew.sh/api/cask/hiddenbar.json",
    "field": "analytics.install.90d.hiddenbar",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "installs_30d": {
-   "value": 9991,
+   "value": 10530,
    "source_url": "https://formulae.brew.sh/api/cask/hiddenbar.json",
    "field": "analytics.install.30d.hiddenbar",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/hiddenbar.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "stars": {
-   "value": 15884,
+   "value": 15899,
    "source_url": "https://api.github.com/repos/consolelabs/hidden",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "license": {
    "value": "MIT",
    "source_url": "https://api.github.com/repos/consolelabs/hidden",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "created_at": {
    "value": "2019-02-12",
    "source_url": "https://api.github.com/repos/consolelabs/hidden",
    "field": "created_at",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "pushed_at": {
-   "value": "2026-12-18",
+   "value": "2026-12-19",
    "source_url": "https://api.github.com/repos/consolelabs/hidden",
    "field": "pushed_at",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/consolelabs/hidden",
    "field": "archived",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "releases": {
    "value": 19,
    "source_url": "https://api.github.com/repos/consolelabs/hidden/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "release_downloads": {
-   "value": 1014690,
+   "value": 1022953,
    "source_url": "https://api.github.com/repos/consolelabs/hidden/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 19 releases",
-   "fetched_at": "2026-12-18T15:47:53Z",
+   "fetched_at": "2026-12-19T15:00:14Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-12-17",
    "source_url": "https://api.github.com/repos/consolelabs/hidden/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "oldest_release_seen": {
    "value": "2019-02-12",
    "source_url": "https://api.github.com/repos/consolelabs/hidden/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "first_release": {
    "value": "2019-02-12",
    "source_url": "https://api.github.com/repos/consolelabs/hidden/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "release_months_12": {
    "value": 3,
    "source_url": "https://api.github.com/repos/consolelabs/hidden/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://github.com/consolelabs/hidden/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "app_store": {
    "value": {
@@ -120,7 +120,7 @@
    },
    "source_url": "https://itunes.apple.com/lookup?bundleId=com.dwarvesv.minimalbar&entity=macSoftware&country=us",
    "field": "results[kind=mac-software]: version, currentVersionReleaseDate, price",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "sparkle": {
    "value": {
@@ -129,7 +129,7 @@
    },
    "source_url": "https://github.com/consolelabs/hidden/releases/download/v1.14.0/appcast.xml",
    "field": "newest item: version, pubDate",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   }
  }
 }

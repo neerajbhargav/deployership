@@ -11,105 +11,105 @@
   "x": null,
   "type": "User"
  },
- "fetched_at": "2026-12-18T15:47:53Z",
+ "fetched_at": "2026-12-19T15:00:14Z",
  "facts": {
   "installs_365d": {
-   "value": 1452,
+   "value": 1449,
    "source_url": "https://formulae.brew.sh/api/cask/menumeters.json",
    "field": "analytics.install.365d.menumeters",
-   "fetched_at": "2026-12-18T15:47:53Z",
+   "fetched_at": "2026-12-19T15:00:14Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 379,
+   "value": 381,
    "source_url": "https://formulae.brew.sh/api/cask/menumeters.json",
    "field": "analytics.install.90d.menumeters",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "installs_30d": {
    "value": 145,
    "source_url": "https://formulae.brew.sh/api/cask/menumeters.json",
    "field": "analytics.install.30d.menumeters",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/menumeters.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "stars": {
    "value": 3099,
    "source_url": "https://api.github.com/repos/yujitach/MenuMeters",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "license": {
    "value": "GPL-2.0",
    "source_url": "https://api.github.com/repos/yujitach/MenuMeters",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "created_at": {
    "value": "2015-07-31",
    "source_url": "https://api.github.com/repos/yujitach/MenuMeters",
    "field": "created_at",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "pushed_at": {
    "value": "2026-10-28",
    "source_url": "https://api.github.com/repos/yujitach/MenuMeters",
    "field": "pushed_at",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/yujitach/MenuMeters",
    "field": "archived",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "releases": {
    "value": 29,
    "source_url": "https://api.github.com/repos/yujitach/MenuMeters/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "release_downloads": {
-   "value": 265569,
+   "value": 265831,
    "source_url": "https://api.github.com/repos/yujitach/MenuMeters/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 29 releases",
-   "fetched_at": "2026-12-18T15:47:53Z",
+   "fetched_at": "2026-12-19T15:00:14Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-10-28",
    "source_url": "https://api.github.com/repos/yujitach/MenuMeters/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "oldest_release_seen": {
    "value": "2016-12-25",
    "source_url": "https://api.github.com/repos/yujitach/MenuMeters/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "first_release": {
    "value": "2016-12-25",
    "source_url": "https://api.github.com/repos/yujitach/MenuMeters/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "release_months_12": {
    "value": 1,
    "source_url": "https://api.github.com/repos/yujitach/MenuMeters/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://member.ipmu.jp/yuji.tachikawa/MenuMetersElCapitan/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   }
  }
 }

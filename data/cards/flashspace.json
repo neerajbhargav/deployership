@@ -11,105 +11,105 @@
   "x": "kulik_wojciech",
   "type": "User"
  },
- "fetched_at": "2026-12-18T15:47:53Z",
+ "fetched_at": "2026-12-19T15:00:14Z",
  "facts": {
   "installs_365d": {
-   "value": 2550,
+   "value": 2543,
    "source_url": "https://formulae.brew.sh/api/cask/flashspace.json",
    "field": "analytics.install.365d.flashspace",
-   "fetched_at": "2026-12-18T15:47:53Z",
+   "fetched_at": "2026-12-19T15:00:14Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 364,
+   "value": 367,
    "source_url": "https://formulae.brew.sh/api/cask/flashspace.json",
    "field": "analytics.install.90d.flashspace",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "installs_30d": {
-   "value": 109,
+   "value": 107,
    "source_url": "https://formulae.brew.sh/api/cask/flashspace.json",
    "field": "analytics.install.30d.flashspace",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/flashspace.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "stars": {
    "value": 3578,
    "source_url": "https://api.github.com/repos/wojciech-kulik/FlashSpace",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "license": {
    "value": "GPL-3.0",
    "source_url": "https://api.github.com/repos/wojciech-kulik/FlashSpace",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "created_at": {
    "value": "2025-01-19",
    "source_url": "https://api.github.com/repos/wojciech-kulik/FlashSpace",
    "field": "created_at",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "pushed_at": {
    "value": "2026-10-26",
    "source_url": "https://api.github.com/repos/wojciech-kulik/FlashSpace",
    "field": "pushed_at",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/wojciech-kulik/FlashSpace",
    "field": "archived",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "releases": {
    "value": 81,
    "source_url": "https://api.github.com/repos/wojciech-kulik/FlashSpace/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "release_downloads": {
-   "value": 60339,
+   "value": 60373,
    "source_url": "https://api.github.com/repos/wojciech-kulik/FlashSpace/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 81 releases",
-   "fetched_at": "2026-12-18T15:47:53Z",
+   "fetched_at": "2026-12-19T15:00:14Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-10-26",
    "source_url": "https://api.github.com/repos/wojciech-kulik/FlashSpace/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "oldest_release_seen": {
    "value": "2025-01-20",
    "source_url": "https://api.github.com/repos/wojciech-kulik/FlashSpace/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "first_release": {
    "value": "2025-01-20",
    "source_url": "https://api.github.com/repos/wojciech-kulik/FlashSpace/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "release_months_12": {
    "value": 6,
    "source_url": "https://api.github.com/repos/wojciech-kulik/FlashSpace/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://github.com/wojciech-kulik/FlashSpace",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   }
  }
 }

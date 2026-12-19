@@ -11,105 +11,105 @@
   "x": null,
   "type": "User"
  },
- "fetched_at": "2026-12-18T15:47:53Z",
+ "fetched_at": "2026-12-19T15:00:14Z",
  "facts": {
   "installs_365d": {
-   "value": 8844,
+   "value": 8880,
    "source_url": "https://formulae.brew.sh/api/cask/quicklook-video.json",
    "field": "analytics.install.365d.quicklook-video",
-   "fetched_at": "2026-12-18T15:47:53Z",
+   "fetched_at": "2026-12-19T15:00:14Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 3293,
+   "value": 3345,
    "source_url": "https://formulae.brew.sh/api/cask/quicklook-video.json",
    "field": "analytics.install.90d.quicklook-video",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "installs_30d": {
-   "value": 2139,
+   "value": 2142,
    "source_url": "https://formulae.brew.sh/api/cask/quicklook-video.json",
    "field": "analytics.install.30d.quicklook-video",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/quicklook-video.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "stars": {
-   "value": 3692,
+   "value": 3695,
    "source_url": "https://api.github.com/repos/Marginal/QuickLookVideo",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "license": {
    "value": "GPL-2.0",
    "source_url": "https://api.github.com/repos/Marginal/QuickLookVideo",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "created_at": {
    "value": "2014-07-16",
    "source_url": "https://api.github.com/repos/Marginal/QuickLookVideo",
    "field": "created_at",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "pushed_at": {
    "value": "2026-12-12",
    "source_url": "https://api.github.com/repos/Marginal/QuickLookVideo",
    "field": "pushed_at",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/Marginal/QuickLookVideo",
    "field": "archived",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "releases": {
    "value": 52,
    "source_url": "https://api.github.com/repos/Marginal/QuickLookVideo/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "release_downloads": {
-   "value": 764718,
+   "value": 765944,
    "source_url": "https://api.github.com/repos/Marginal/QuickLookVideo/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 52 releases",
-   "fetched_at": "2026-12-18T15:47:53Z",
+   "fetched_at": "2026-12-19T15:00:14Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-11-25",
    "source_url": "https://api.github.com/repos/Marginal/QuickLookVideo/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "oldest_release_seen": {
    "value": "2014-07-16",
    "source_url": "https://api.github.com/repos/Marginal/QuickLookVideo/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "first_release": {
    "value": "2014-07-16",
    "source_url": "https://api.github.com/repos/Marginal/QuickLookVideo/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "release_months_12": {
    "value": 8,
    "source_url": "https://api.github.com/repos/Marginal/QuickLookVideo/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://github.com/Marginal/QuickLookVideo",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-18T15:47:53Z"
+   "fetched_at": "2026-12-19T15:00:14Z"
   }
  }
 }
