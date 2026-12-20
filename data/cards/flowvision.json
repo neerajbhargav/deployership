@@ -11,105 +11,105 @@
   "x": null,
   "type": "User"
  },
- "fetched_at": "2026-12-19T15:00:14Z",
+ "fetched_at": "2026-12-20T15:16:18Z",
  "facts": {
   "installs_365d": {
-   "value": 2291,
+   "value": 2299,
    "source_url": "https://formulae.brew.sh/api/cask/flowvision.json",
    "field": "analytics.install.365d.flowvision",
-   "fetched_at": "2026-12-19T15:00:14Z",
+   "fetched_at": "2026-12-20T15:16:18Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 486,
+   "value": 497,
    "source_url": "https://formulae.brew.sh/api/cask/flowvision.json",
    "field": "analytics.install.90d.flowvision",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "installs_30d": {
-   "value": 185,
+   "value": 191,
    "source_url": "https://formulae.brew.sh/api/cask/flowvision.json",
    "field": "analytics.install.30d.flowvision",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/flowvision.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "stars": {
    "value": 1502,
    "source_url": "https://api.github.com/repos/netdcy/FlowVision",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "license": {
    "value": "GPL-3.0",
    "source_url": "https://api.github.com/repos/netdcy/FlowVision",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "created_at": {
    "value": "2024-06-07",
    "source_url": "https://api.github.com/repos/netdcy/FlowVision",
    "field": "created_at",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "pushed_at": {
    "value": "2026-12-18",
    "source_url": "https://api.github.com/repos/netdcy/FlowVision",
    "field": "pushed_at",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/netdcy/FlowVision",
    "field": "archived",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "releases": {
    "value": 36,
    "source_url": "https://api.github.com/repos/netdcy/FlowVision/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "release_downloads": {
-   "value": 449268,
+   "value": 450001,
    "source_url": "https://api.github.com/repos/netdcy/FlowVision/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 36 releases",
-   "fetched_at": "2026-12-19T15:00:14Z",
+   "fetched_at": "2026-12-20T15:16:18Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-09-08",
    "source_url": "https://api.github.com/repos/netdcy/FlowVision/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "oldest_release_seen": {
    "value": "2024-06-10",
    "source_url": "https://api.github.com/repos/netdcy/FlowVision/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "first_release": {
    "value": "2024-06-10",
    "source_url": "https://api.github.com/repos/netdcy/FlowVision/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "release_months_12": {
    "value": 8,
    "source_url": "https://api.github.com/repos/netdcy/FlowVision/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://flowvision.app/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   }
  }
 }

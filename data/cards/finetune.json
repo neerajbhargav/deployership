@@ -11,105 +11,105 @@
   "x": null,
   "type": "User"
  },
- "fetched_at": "2026-12-19T15:00:14Z",
+ "fetched_at": "2026-12-20T15:16:18Z",
  "facts": {
   "installs_365d": {
-   "value": 21051,
+   "value": 21092,
    "source_url": "https://formulae.brew.sh/api/cask/finetune.json",
    "field": "analytics.install.365d.finetune",
-   "fetched_at": "2026-12-19T15:00:14Z",
+   "fetched_at": "2026-12-20T15:16:18Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 4634,
+   "value": 4672,
    "source_url": "https://formulae.brew.sh/api/cask/finetune.json",
    "field": "analytics.install.90d.finetune",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "installs_30d": {
-   "value": 1056,
+   "value": 1070,
    "source_url": "https://formulae.brew.sh/api/cask/finetune.json",
    "field": "analytics.install.30d.finetune",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/finetune.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "stars": {
-   "value": 10525,
+   "value": 10538,
    "source_url": "https://api.github.com/repos/ronitsingh10/FineTune",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "license": {
    "value": "GPL-3.0",
    "source_url": "https://api.github.com/repos/ronitsingh10/FineTune",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "created_at": {
    "value": "2026-01-18",
    "source_url": "https://api.github.com/repos/ronitsingh10/FineTune",
    "field": "created_at",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "pushed_at": {
    "value": "2026-07-09",
    "source_url": "https://api.github.com/repos/ronitsingh10/FineTune",
    "field": "pushed_at",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/ronitsingh10/FineTune",
    "field": "archived",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "releases": {
    "value": 13,
    "source_url": "https://api.github.com/repos/ronitsingh10/FineTune/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "release_downloads": {
-   "value": 382694,
+   "value": 383634,
    "source_url": "https://api.github.com/repos/ronitsingh10/FineTune/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 13 releases",
-   "fetched_at": "2026-12-19T15:00:14Z",
+   "fetched_at": "2026-12-20T15:16:18Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-07-09",
    "source_url": "https://api.github.com/repos/ronitsingh10/FineTune/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "oldest_release_seen": {
    "value": "2026-01-19",
    "source_url": "https://api.github.com/repos/ronitsingh10/FineTune/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "first_release": {
    "value": "2026-01-19",
    "source_url": "https://api.github.com/repos/ronitsingh10/FineTune/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "release_months_12": {
    "value": 7,
    "source_url": "https://api.github.com/repos/ronitsingh10/FineTune/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://github.com/ronitsingh10/FineTune",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "sparkle": {
    "value": {
@@ -118,7 +118,7 @@
    },
    "source_url": "https://raw.githubusercontent.com/ronitsingh10/FineTune/main/appcast.xml",
    "field": "newest item: version, pubDate",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   }
  }
 }

@@ -11,105 +11,105 @@
   "x": "playcoverapp",
   "type": "Organization"
  },
- "fetched_at": "2026-12-19T15:00:14Z",
+ "fetched_at": "2026-12-20T15:16:18Z",
  "facts": {
   "installs_365d": {
-   "value": 4479,
+   "value": 4489,
    "source_url": "https://formulae.brew.sh/api/cask/playcover-community.json",
    "field": "analytics.install.365d.playcover-community",
-   "fetched_at": "2026-12-19T15:00:14Z",
+   "fetched_at": "2026-12-20T15:16:18Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 1179,
+   "value": 1190,
    "source_url": "https://formulae.brew.sh/api/cask/playcover-community.json",
    "field": "analytics.install.90d.playcover-community",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "installs_30d": {
-   "value": 284,
+   "value": 289,
    "source_url": "https://formulae.brew.sh/api/cask/playcover-community.json",
    "field": "analytics.install.30d.playcover-community",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/playcover-community.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "stars": {
-   "value": 12304,
+   "value": 12306,
    "source_url": "https://api.github.com/repos/PlayCover/PlayCover",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "license": {
    "value": "GPL-3.0",
    "source_url": "https://api.github.com/repos/PlayCover/PlayCover",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "created_at": {
    "value": "2022-07-08",
    "source_url": "https://api.github.com/repos/PlayCover/PlayCover",
    "field": "created_at",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "pushed_at": {
    "value": "2026-10-22",
    "source_url": "https://api.github.com/repos/PlayCover/PlayCover",
    "field": "pushed_at",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/PlayCover/PlayCover",
    "field": "archived",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "releases": {
    "value": 17,
    "source_url": "https://api.github.com/repos/PlayCover/PlayCover/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "release_downloads": {
-   "value": 2763446,
+   "value": 2765952,
    "source_url": "https://api.github.com/repos/PlayCover/PlayCover/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 17 releases",
-   "fetched_at": "2026-12-19T15:00:14Z",
+   "fetched_at": "2026-12-20T15:16:18Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2024-09-02",
    "source_url": "https://api.github.com/repos/PlayCover/PlayCover/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "oldest_release_seen": {
    "value": "2022-07-12",
    "source_url": "https://api.github.com/repos/PlayCover/PlayCover/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "first_release": {
    "value": "2022-07-12",
    "source_url": "https://api.github.com/repos/PlayCover/PlayCover/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "release_months_12": {
    "value": 0,
    "source_url": "https://api.github.com/repos/PlayCover/PlayCover/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://github.com/PlayCover/PlayCover",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   }
  }
 }

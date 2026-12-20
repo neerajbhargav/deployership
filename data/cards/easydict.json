@@ -11,105 +11,105 @@
   "x": null,
   "type": "User"
  },
- "fetched_at": "2026-12-19T15:00:14Z",
+ "fetched_at": "2026-12-20T15:16:18Z",
  "facts": {
   "installs_365d": {
-   "value": 12549,
+   "value": 12637,
    "source_url": "https://formulae.brew.sh/api/cask/easydict.json",
    "field": "analytics.install.365d.easydict",
-   "fetched_at": "2026-12-19T15:00:14Z",
+   "fetched_at": "2026-12-20T15:16:18Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 4579,
+   "value": 4676,
    "source_url": "https://formulae.brew.sh/api/cask/easydict.json",
    "field": "analytics.install.90d.easydict",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "installs_30d": {
-   "value": 2338,
+   "value": 2403,
    "source_url": "https://formulae.brew.sh/api/cask/easydict.json",
    "field": "analytics.install.30d.easydict",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/easydict.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "stars": {
-   "value": 15675,
+   "value": 15682,
    "source_url": "https://api.github.com/repos/tisfeng/Easydict",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "license": {
    "value": "GPL-3.0",
    "source_url": "https://api.github.com/repos/tisfeng/Easydict",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "created_at": {
    "value": "2022-11-15",
    "source_url": "https://api.github.com/repos/tisfeng/Easydict",
    "field": "created_at",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "pushed_at": {
-   "value": "2026-12-19",
+   "value": "2026-12-20",
    "source_url": "https://api.github.com/repos/tisfeng/Easydict",
    "field": "pushed_at",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/tisfeng/Easydict",
    "field": "archived",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "releases": {
    "value": 61,
    "source_url": "https://api.github.com/repos/tisfeng/Easydict/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "release_downloads": {
-   "value": 423254,
+   "value": 424554,
    "source_url": "https://api.github.com/repos/tisfeng/Easydict/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 61 releases",
-   "fetched_at": "2026-12-19T15:00:14Z",
+   "fetched_at": "2026-12-20T15:16:18Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-12-16",
    "source_url": "https://api.github.com/repos/tisfeng/Easydict/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "oldest_release_seen": {
    "value": "2023-01-03",
    "source_url": "https://api.github.com/repos/tisfeng/Easydict/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "first_release": {
    "value": "2023-01-03",
    "source_url": "https://api.github.com/repos/tisfeng/Easydict/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "release_months_12": {
    "value": 9,
    "source_url": "https://api.github.com/repos/tisfeng/Easydict/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://github.com/tisfeng/Easydict/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "sparkle": {
    "value": {
@@ -118,7 +118,7 @@
    },
    "source_url": "https://raw.githubusercontent.com/tisfeng/Easydict/dev/appcast.xml",
    "field": "newest item: version, pubDate",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   }
  }
 }

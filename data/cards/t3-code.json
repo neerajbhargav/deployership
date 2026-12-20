@@ -11,105 +11,105 @@
   "x": "pingdotgg",
   "type": "Organization"
  },
- "fetched_at": "2026-12-19T15:00:14Z",
+ "fetched_at": "2026-12-20T15:16:18Z",
  "facts": {
   "installs_365d": {
-   "value": 36974,
+   "value": 37819,
    "source_url": "https://formulae.brew.sh/api/cask/t3-code.json",
    "field": "analytics.install.365d.t3-code",
-   "fetched_at": "2026-12-19T15:00:14Z",
+   "fetched_at": "2026-12-20T15:16:18Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 26875,
+   "value": 27717,
    "source_url": "https://formulae.brew.sh/api/cask/t3-code.json",
    "field": "analytics.install.90d.t3-code",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "installs_30d": {
-   "value": 15142,
+   "value": 15682,
    "source_url": "https://formulae.brew.sh/api/cask/t3-code.json",
    "field": "analytics.install.30d.t3-code",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/t3-code.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "stars": {
-   "value": 105435,
+   "value": 106305,
    "source_url": "https://api.github.com/repos/pingdotgg/t3code",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "license": {
    "value": "MIT",
    "source_url": "https://api.github.com/repos/pingdotgg/t3code",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "created_at": {
    "value": "2026-02-08",
    "source_url": "https://api.github.com/repos/pingdotgg/t3code",
    "field": "created_at",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "pushed_at": {
-   "value": "2026-12-19",
+   "value": "2026-12-20",
    "source_url": "https://api.github.com/repos/pingdotgg/t3code",
    "field": "pushed_at",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/pingdotgg/t3code",
    "field": "archived",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "releases": {
    "value": 500,
    "source_url": "https://api.github.com/repos/pingdotgg/t3code/releases?per_page=100",
    "field": "count of the 500 releases read; more exist",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "release_downloads": {
-   "value": 1042430,
+   "value": 884549,
    "source_url": "https://api.github.com/repos/pingdotgg/t3code/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 100 releases",
-   "fetched_at": "2026-12-19T15:00:14Z",
+   "fetched_at": "2026-12-20T15:16:18Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-12-19",
    "source_url": "https://api.github.com/repos/pingdotgg/t3code/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "oldest_release_seen": {
-   "value": "2026-09-04",
+   "value": "2026-09-05",
    "source_url": "https://api.github.com/repos/pingdotgg/t3code/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "first_release": {
    "value": null,
    "source_url": "https://api.github.com/repos/pingdotgg/t3code/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "release_months_12": {
    "value": 3,
    "source_url": "https://api.github.com/repos/pingdotgg/t3code/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://t3.codes/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-19T15:00:14Z"
+   "fetched_at": "2026-12-20T15:16:18Z"
   }
  }
 }
