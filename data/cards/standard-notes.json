@@ -11,105 +11,105 @@
   "x": null,
   "type": "Organization"
  },
- "fetched_at": "2026-12-20T15:16:18Z",
+ "fetched_at": "2026-12-21T19:02:16Z",
  "facts": {
   "installs_365d": {
-   "value": 1268,
+   "value": 1269,
    "source_url": "https://formulae.brew.sh/api/cask/standard-notes.json",
    "field": "analytics.install.365d.standard-notes",
-   "fetched_at": "2026-12-20T15:16:18Z",
+   "fetched_at": "2026-12-21T19:02:16Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 410,
+   "value": 415,
    "source_url": "https://formulae.brew.sh/api/cask/standard-notes.json",
    "field": "analytics.install.90d.standard-notes",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "installs_30d": {
-   "value": 180,
+   "value": 166,
    "source_url": "https://formulae.brew.sh/api/cask/standard-notes.json",
    "field": "analytics.install.30d.standard-notes",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/standard-notes.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "stars": {
-   "value": 6773,
+   "value": 6774,
    "source_url": "https://api.github.com/repos/standardnotes/app",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "license": {
    "value": "AGPL-3.0",
    "source_url": "https://api.github.com/repos/standardnotes/app",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "created_at": {
    "value": "2016-12-05",
    "source_url": "https://api.github.com/repos/standardnotes/app",
    "field": "created_at",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "pushed_at": {
    "value": "2026-12-05",
    "source_url": "https://api.github.com/repos/standardnotes/app",
    "field": "pushed_at",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/standardnotes/app",
    "field": "archived",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "releases": {
    "value": 200,
    "source_url": "https://api.github.com/repos/standardnotes/app/releases?per_page=100",
    "field": "count of the 200 releases read; more exist",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "release_downloads": {
-   "value": 1699104,
+   "value": 1705813,
    "source_url": "https://api.github.com/repos/standardnotes/app/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 100 releases",
-   "fetched_at": "2026-12-20T15:16:18Z",
+   "fetched_at": "2026-12-21T19:02:16Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-11-02",
    "source_url": "https://api.github.com/repos/standardnotes/app/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "oldest_release_seen": {
    "value": "2025-09-12",
    "source_url": "https://api.github.com/repos/standardnotes/app/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "first_release": {
    "value": null,
    "source_url": "https://api.github.com/repos/standardnotes/app/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "release_months_12": {
    "value": 7,
    "source_url": "https://api.github.com/repos/standardnotes/app/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://standardnotes.com/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   }
  }
 }

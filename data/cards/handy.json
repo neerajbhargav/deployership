@@ -11,105 +11,105 @@
   "x": "cj_pais",
   "type": "User"
  },
- "fetched_at": "2026-12-20T15:16:18Z",
+ "fetched_at": "2026-12-21T19:02:16Z",
  "facts": {
   "installs_365d": {
-   "value": 25527,
+   "value": 25665,
    "source_url": "https://formulae.brew.sh/api/cask/handy.json",
    "field": "analytics.install.365d.handy",
-   "fetched_at": "2026-12-20T15:16:18Z",
+   "fetched_at": "2026-12-21T19:02:16Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 13640,
+   "value": 13759,
    "source_url": "https://formulae.brew.sh/api/cask/handy.json",
    "field": "analytics.install.90d.handy",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "installs_30d": {
-   "value": 6006,
+   "value": 6023,
    "source_url": "https://formulae.brew.sh/api/cask/handy.json",
    "field": "analytics.install.30d.handy",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/handy.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "stars": {
-   "value": 43288,
+   "value": 43410,
    "source_url": "https://api.github.com/repos/cjpais/Handy",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "license": {
    "value": "MIT",
    "source_url": "https://api.github.com/repos/cjpais/Handy",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "created_at": {
    "value": "2025-02-13",
    "source_url": "https://api.github.com/repos/cjpais/Handy",
    "field": "created_at",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "pushed_at": {
    "value": "2026-12-09",
    "source_url": "https://api.github.com/repos/cjpais/Handy",
    "field": "pushed_at",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/cjpais/Handy",
    "field": "archived",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "releases": {
    "value": 70,
    "source_url": "https://api.github.com/repos/cjpais/Handy/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "release_downloads": {
-   "value": 2062720,
+   "value": 2074268,
    "source_url": "https://api.github.com/repos/cjpais/Handy/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 70 releases",
-   "fetched_at": "2026-12-20T15:16:18Z",
+   "fetched_at": "2026-12-21T19:02:16Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-12-07",
    "source_url": "https://api.github.com/repos/cjpais/Handy/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "oldest_release_seen": {
    "value": "2025-06-16",
    "source_url": "https://api.github.com/repos/cjpais/Handy/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "first_release": {
    "value": "2025-06-16",
    "source_url": "https://api.github.com/repos/cjpais/Handy/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "release_months_12": {
    "value": 10,
    "source_url": "https://api.github.com/repos/cjpais/Handy/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://handy.computer/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   }
  }
 }

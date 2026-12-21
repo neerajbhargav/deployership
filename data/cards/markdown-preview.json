@@ -11,105 +11,105 @@
   "x": "pluk_sh",
   "type": "Organization"
  },
- "fetched_at": "2026-12-20T15:16:18Z",
+ "fetched_at": "2026-12-21T19:02:16Z",
  "facts": {
   "installs_365d": {
-   "value": 6524,
+   "value": 6638,
    "source_url": "https://formulae.brew.sh/api/cask/markdown-preview.json",
    "field": "analytics.install.365d.markdown-preview",
-   "fetched_at": "2026-12-20T15:16:18Z",
+   "fetched_at": "2026-12-21T19:02:16Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 4341,
+   "value": 4444,
    "source_url": "https://formulae.brew.sh/api/cask/markdown-preview.json",
    "field": "analytics.install.90d.markdown-preview",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "installs_30d": {
-   "value": 2344,
+   "value": 2405,
    "source_url": "https://formulae.brew.sh/api/cask/markdown-preview.json",
    "field": "analytics.install.30d.markdown-preview",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/markdown-preview.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "stars": {
-   "value": 3149,
+   "value": 3166,
    "source_url": "https://api.github.com/repos/pluk-inc/markdown-preview",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "license": {
    "value": "MIT",
    "source_url": "https://api.github.com/repos/pluk-inc/markdown-preview",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "created_at": {
    "value": "2026-04-28",
    "source_url": "https://api.github.com/repos/pluk-inc/markdown-preview",
    "field": "created_at",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "pushed_at": {
-   "value": "2026-12-20",
+   "value": "2026-12-21",
    "source_url": "https://api.github.com/repos/pluk-inc/markdown-preview",
    "field": "pushed_at",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/pluk-inc/markdown-preview",
    "field": "archived",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "releases": {
    "value": 75,
    "source_url": "https://api.github.com/repos/pluk-inc/markdown-preview/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "release_downloads": {
-   "value": 86489,
+   "value": 87418,
    "source_url": "https://api.github.com/repos/pluk-inc/markdown-preview/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 75 releases",
-   "fetched_at": "2026-12-20T15:16:18Z",
+   "fetched_at": "2026-12-21T19:02:16Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-12-18",
    "source_url": "https://api.github.com/repos/pluk-inc/markdown-preview/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "oldest_release_seen": {
    "value": "2026-04-30",
    "source_url": "https://api.github.com/repos/pluk-inc/markdown-preview/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "first_release": {
    "value": "2026-04-30",
    "source_url": "https://api.github.com/repos/pluk-inc/markdown-preview/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "release_months_12": {
    "value": 8,
    "source_url": "https://api.github.com/repos/pluk-inc/markdown-preview/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://markdownpreview.app/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "sparkle": {
    "value": {
@@ -118,7 +118,7 @@
    },
    "source_url": "https://raw.githubusercontent.com/pluk-inc/markdown-preview/main/appcast.xml",
    "field": "newest item: version, pubDate",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   }
  }
 }

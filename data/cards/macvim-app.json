@@ -11,105 +11,105 @@
   "x": null,
   "type": "Organization"
  },
- "fetched_at": "2026-12-20T15:16:18Z",
+ "fetched_at": "2026-12-21T19:02:16Z",
  "facts": {
   "installs_365d": {
-   "value": 4937,
+   "value": 4934,
    "source_url": "https://formulae.brew.sh/api/cask/macvim-app.json",
    "field": "analytics.install.365d.macvim-app",
-   "fetched_at": "2026-12-20T15:16:18Z",
+   "fetched_at": "2026-12-21T19:02:16Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 1170,
+   "value": 1176,
    "source_url": "https://formulae.brew.sh/api/cask/macvim-app.json",
    "field": "analytics.install.90d.macvim-app",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "installs_30d": {
-   "value": 416,
+   "value": 412,
    "source_url": "https://formulae.brew.sh/api/cask/macvim-app.json",
    "field": "analytics.install.30d.macvim-app",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/macvim-app.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "stars": {
    "value": 7897,
    "source_url": "https://api.github.com/repos/macvim-dev/macvim",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "license": {
    "value": "Vim",
    "source_url": "https://api.github.com/repos/macvim-dev/macvim",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "created_at": {
    "value": "2012-09-01",
    "source_url": "https://api.github.com/repos/macvim-dev/macvim",
    "field": "created_at",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "pushed_at": {
    "value": "2026-12-18",
    "source_url": "https://api.github.com/repos/macvim-dev/macvim",
    "field": "pushed_at",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/macvim-dev/macvim",
    "field": "archived",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "releases": {
    "value": 100,
    "source_url": "https://api.github.com/repos/macvim-dev/macvim/releases?per_page=100",
    "field": "count of the 100 releases read; more exist",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "release_downloads": {
-   "value": 2890929,
+   "value": 2891573,
    "source_url": "https://api.github.com/repos/macvim-dev/macvim/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 100 releases",
-   "fetched_at": "2026-12-20T15:16:18Z",
+   "fetched_at": "2026-12-21T19:02:16Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-11-01",
    "source_url": "https://api.github.com/repos/macvim-dev/macvim/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "oldest_release_seen": {
    "value": "2016-01-18",
    "source_url": "https://api.github.com/repos/macvim-dev/macvim/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "first_release": {
    "value": null,
    "source_url": "https://api.github.com/repos/macvim-dev/macvim/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "release_months_12": {
    "value": 2,
    "source_url": "https://api.github.com/repos/macvim-dev/macvim/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://github.com/macvim-dev/macvim",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-20T15:16:18Z"
+   "fetched_at": "2026-12-21T19:02:16Z"
   }
  }
 }
