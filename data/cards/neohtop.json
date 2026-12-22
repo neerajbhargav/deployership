@@ -11,105 +11,105 @@
   "x": "__abdenasser",
   "type": "User"
  },
- "fetched_at": "2026-12-21T19:02:16Z",
+ "fetched_at": "2026-12-22T16:51:17Z",
  "facts": {
   "installs_365d": {
-   "value": 3384,
+   "value": 3398,
    "source_url": "https://formulae.brew.sh/api/cask/neohtop.json",
    "field": "analytics.install.365d.neohtop",
-   "fetched_at": "2026-12-21T19:02:16Z",
+   "fetched_at": "2026-12-22T16:51:17Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 872,
+   "value": 880,
    "source_url": "https://formulae.brew.sh/api/cask/neohtop.json",
    "field": "analytics.install.90d.neohtop",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "installs_30d": {
-   "value": 426,
+   "value": 432,
    "source_url": "https://formulae.brew.sh/api/cask/neohtop.json",
    "field": "analytics.install.30d.neohtop",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/neohtop.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "stars": {
-   "value": 9648,
+   "value": 9646,
    "source_url": "https://api.github.com/repos/Abdenasser/neohtop",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "license": {
    "value": "MIT",
    "source_url": "https://api.github.com/repos/Abdenasser/neohtop",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "created_at": {
    "value": "2024-10-30",
    "source_url": "https://api.github.com/repos/Abdenasser/neohtop",
    "field": "created_at",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "pushed_at": {
    "value": "2026-10-30",
    "source_url": "https://api.github.com/repos/Abdenasser/neohtop",
    "field": "pushed_at",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/Abdenasser/neohtop",
    "field": "archived",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "releases": {
    "value": 14,
    "source_url": "https://api.github.com/repos/Abdenasser/neohtop/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "release_downloads": {
-   "value": 150336,
+   "value": 150903,
    "source_url": "https://api.github.com/repos/Abdenasser/neohtop/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 14 releases",
-   "fetched_at": "2026-12-21T19:02:16Z",
+   "fetched_at": "2026-12-22T16:51:17Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-10-29",
    "source_url": "https://api.github.com/repos/Abdenasser/neohtop/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "oldest_release_seen": {
    "value": "2024-10-30",
    "source_url": "https://api.github.com/repos/Abdenasser/neohtop/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "first_release": {
    "value": "2024-10-30",
    "source_url": "https://api.github.com/repos/Abdenasser/neohtop/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "release_months_12": {
    "value": 1,
    "source_url": "https://api.github.com/repos/Abdenasser/neohtop/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://abdenasser.github.io/neohtop/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   }
  }
 }

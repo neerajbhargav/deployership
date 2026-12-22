@@ -11,105 +11,105 @@
   "x": "imolorhe",
   "type": "User"
  },
- "fetched_at": "2026-12-21T19:02:16Z",
+ "fetched_at": "2026-12-22T16:51:17Z",
  "facts": {
   "installs_365d": {
-   "value": 2334,
+   "value": 2358,
    "source_url": "https://formulae.brew.sh/api/cask/altair-graphql-client.json",
    "field": "analytics.install.365d.altair-graphql-client",
-   "fetched_at": "2026-12-21T19:02:16Z",
+   "fetched_at": "2026-12-22T16:51:17Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 874,
+   "value": 897,
    "source_url": "https://formulae.brew.sh/api/cask/altair-graphql-client.json",
    "field": "analytics.install.90d.altair-graphql-client",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "installs_30d": {
-   "value": 667,
+   "value": 692,
    "source_url": "https://formulae.brew.sh/api/cask/altair-graphql-client.json",
    "field": "analytics.install.30d.altair-graphql-client",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/altair-graphql-client.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "stars": {
-   "value": 5440,
+   "value": 5441,
    "source_url": "https://api.github.com/repos/imolorhe/altair",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "license": {
    "value": "MIT",
    "source_url": "https://api.github.com/repos/imolorhe/altair",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "created_at": {
    "value": "2017-03-25",
    "source_url": "https://api.github.com/repos/imolorhe/altair",
    "field": "created_at",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "pushed_at": {
    "value": "2026-12-15",
    "source_url": "https://api.github.com/repos/imolorhe/altair",
    "field": "pushed_at",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/imolorhe/altair",
    "field": "archived",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "releases": {
    "value": 100,
    "source_url": "https://api.github.com/repos/imolorhe/altair/releases?per_page=100",
    "field": "count of the 100 releases read; more exist",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "release_downloads": {
-   "value": 888327,
+   "value": 889033,
    "source_url": "https://api.github.com/repos/imolorhe/altair/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 100 releases",
-   "fetched_at": "2026-12-21T19:02:16Z",
+   "fetched_at": "2026-12-22T16:51:17Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-12-15",
    "source_url": "https://api.github.com/repos/imolorhe/altair/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "oldest_release_seen": {
    "value": "2022-08-13",
    "source_url": "https://api.github.com/repos/imolorhe/altair/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "first_release": {
    "value": null,
    "source_url": "https://api.github.com/repos/imolorhe/altair/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "release_months_12": {
    "value": 5,
    "source_url": "https://api.github.com/repos/imolorhe/altair/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://altairgraphql.dev/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   }
  }
 }

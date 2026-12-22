@@ -11,105 +11,105 @@
   "x": "httptoolkit",
   "type": "Organization"
  },
- "fetched_at": "2026-12-21T19:02:16Z",
+ "fetched_at": "2026-12-22T16:51:17Z",
  "facts": {
   "installs_365d": {
-   "value": 3550,
+   "value": 3554,
    "source_url": "https://formulae.brew.sh/api/cask/http-toolkit.json",
    "field": "analytics.install.365d.http-toolkit",
-   "fetched_at": "2026-12-21T19:02:16Z",
+   "fetched_at": "2026-12-22T16:51:17Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 761,
+   "value": 767,
    "source_url": "https://formulae.brew.sh/api/cask/http-toolkit.json",
    "field": "analytics.install.90d.http-toolkit",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "installs_30d": {
-   "value": 251,
+   "value": 257,
    "source_url": "https://formulae.brew.sh/api/cask/http-toolkit.json",
    "field": "analytics.install.30d.http-toolkit",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/http-toolkit.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "stars": {
    "value": 744,
    "source_url": "https://api.github.com/repos/httptoolkit/httptoolkit-desktop",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "license": {
    "value": "AGPL-3.0",
    "source_url": "https://api.github.com/repos/httptoolkit/httptoolkit-desktop",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "created_at": {
    "value": "2018-11-26",
    "source_url": "https://api.github.com/repos/httptoolkit/httptoolkit-desktop",
    "field": "created_at",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "pushed_at": {
    "value": "2026-12-16",
    "source_url": "https://api.github.com/repos/httptoolkit/httptoolkit-desktop",
    "field": "pushed_at",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/httptoolkit/httptoolkit-desktop",
    "field": "archived",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "releases": {
    "value": 100,
    "source_url": "https://api.github.com/repos/httptoolkit/httptoolkit-desktop/releases?per_page=100",
    "field": "count of the 100 releases read; more exist",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "release_downloads": {
-   "value": 1515466,
+   "value": 1516798,
    "source_url": "https://api.github.com/repos/httptoolkit/httptoolkit-desktop/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 100 releases",
-   "fetched_at": "2026-12-21T19:02:16Z",
+   "fetched_at": "2026-12-22T16:51:17Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-10-28",
    "source_url": "https://api.github.com/repos/httptoolkit/httptoolkit-desktop/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "oldest_release_seen": {
    "value": "2019-07-29",
    "source_url": "https://api.github.com/repos/httptoolkit/httptoolkit-desktop/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "first_release": {
    "value": null,
    "source_url": "https://api.github.com/repos/httptoolkit/httptoolkit-desktop/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "release_months_12": {
    "value": 9,
    "source_url": "https://api.github.com/repos/httptoolkit/httptoolkit-desktop/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://httptoolkit.tech/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   }
  }
 }

@@ -11,105 +11,105 @@
   "x": null,
   "type": "Organization"
  },
- "fetched_at": "2026-12-21T19:02:16Z",
+ "fetched_at": "2026-12-22T16:51:17Z",
  "facts": {
   "installs_365d": {
-   "value": 1577,
+   "value": 1580,
    "source_url": "https://formulae.brew.sh/api/cask/jupyterlab-app.json",
    "field": "analytics.install.365d.jupyterlab-app",
-   "fetched_at": "2026-12-21T19:02:16Z",
+   "fetched_at": "2026-12-22T16:51:17Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 440,
+   "value": 444,
    "source_url": "https://formulae.brew.sh/api/cask/jupyterlab-app.json",
    "field": "analytics.install.90d.jupyterlab-app",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "installs_30d": {
-   "value": 144,
+   "value": 151,
    "source_url": "https://formulae.brew.sh/api/cask/jupyterlab-app.json",
    "field": "analytics.install.30d.jupyterlab-app",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/jupyterlab-app.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "stars": {
    "value": 4356,
    "source_url": "https://api.github.com/repos/jupyterlab/jupyterlab-desktop",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "license": {
    "value": "BSD-3-Clause",
    "source_url": "https://api.github.com/repos/jupyterlab/jupyterlab-desktop",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "created_at": {
    "value": "2017-05-04",
    "source_url": "https://api.github.com/repos/jupyterlab/jupyterlab-desktop",
    "field": "created_at",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "pushed_at": {
    "value": "2026-12-15",
    "source_url": "https://api.github.com/repos/jupyterlab/jupyterlab-desktop",
    "field": "pushed_at",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/jupyterlab/jupyterlab-desktop",
    "field": "archived",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "releases": {
    "value": 48,
    "source_url": "https://api.github.com/repos/jupyterlab/jupyterlab-desktop/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "release_downloads": {
-   "value": 944947,
+   "value": 945391,
    "source_url": "https://api.github.com/repos/jupyterlab/jupyterlab-desktop/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 48 releases",
-   "fetched_at": "2026-12-21T19:02:16Z",
+   "fetched_at": "2026-12-22T16:51:17Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-08-26",
    "source_url": "https://api.github.com/repos/jupyterlab/jupyterlab-desktop/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "oldest_release_seen": {
    "value": "2017-08-04",
    "source_url": "https://api.github.com/repos/jupyterlab/jupyterlab-desktop/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "first_release": {
    "value": "2017-08-04",
    "source_url": "https://api.github.com/repos/jupyterlab/jupyterlab-desktop/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "release_months_12": {
    "value": 2,
    "source_url": "https://api.github.com/repos/jupyterlab/jupyterlab-desktop/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://github.com/jupyterlab/jupyterlab-desktop",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   }
  }
 }

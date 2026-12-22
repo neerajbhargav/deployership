@@ -11,105 +11,105 @@
   "x": null,
   "type": "User"
  },
- "fetched_at": "2026-12-21T19:02:16Z",
+ "fetched_at": "2026-12-22T16:51:17Z",
  "facts": {
   "installs_365d": {
-   "value": 2162,
+   "value": 2174,
    "source_url": "https://formulae.brew.sh/api/cask/proxy-audio-device.json",
    "field": "analytics.install.365d.proxy-audio-device",
-   "fetched_at": "2026-12-21T19:02:16Z",
+   "fetched_at": "2026-12-22T16:51:17Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 584,
+   "value": 597,
    "source_url": "https://formulae.brew.sh/api/cask/proxy-audio-device.json",
    "field": "analytics.install.90d.proxy-audio-device",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "installs_30d": {
-   "value": 207,
+   "value": 217,
    "source_url": "https://formulae.brew.sh/api/cask/proxy-audio-device.json",
    "field": "analytics.install.30d.proxy-audio-device",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/proxy-audio-device.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "stars": {
-   "value": 1129,
+   "value": 1128,
    "source_url": "https://api.github.com/repos/briankendall/proxy-audio-device",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "license": {
    "value": "Unlicense",
    "source_url": "https://api.github.com/repos/briankendall/proxy-audio-device",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "created_at": {
    "value": "2019-02-14",
    "source_url": "https://api.github.com/repos/briankendall/proxy-audio-device",
    "field": "created_at",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "pushed_at": {
    "value": "2026-10-18",
    "source_url": "https://api.github.com/repos/briankendall/proxy-audio-device",
    "field": "pushed_at",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/briankendall/proxy-audio-device",
    "field": "archived",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "releases": {
    "value": 10,
    "source_url": "https://api.github.com/repos/briankendall/proxy-audio-device/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "release_downloads": {
-   "value": 30298,
+   "value": 30436,
    "source_url": "https://api.github.com/repos/briankendall/proxy-audio-device/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 10 releases",
-   "fetched_at": "2026-12-21T19:02:16Z",
+   "fetched_at": "2026-12-22T16:51:17Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-10-18",
    "source_url": "https://api.github.com/repos/briankendall/proxy-audio-device/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "oldest_release_seen": {
    "value": "2019-02-15",
    "source_url": "https://api.github.com/repos/briankendall/proxy-audio-device/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "first_release": {
    "value": "2019-02-15",
    "source_url": "https://api.github.com/repos/briankendall/proxy-audio-device/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "release_months_12": {
    "value": 1,
    "source_url": "https://api.github.com/repos/briankendall/proxy-audio-device/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://github.com/briankendall/proxy-audio-device",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   }
  }
 }

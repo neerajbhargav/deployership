@@ -11,105 +11,105 @@
   "x": "t8y2_dev",
   "type": "User"
  },
- "fetched_at": "2026-12-21T19:02:16Z",
+ "fetched_at": "2026-12-22T16:51:17Z",
  "facts": {
   "installs_365d": {
-   "value": 11413,
+   "value": 11459,
    "source_url": "https://formulae.brew.sh/api/cask/dbx.json",
    "field": "analytics.install.365d.dbx",
-   "fetched_at": "2026-12-21T19:02:16Z",
+   "fetched_at": "2026-12-22T16:51:17Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 6118,
+   "value": 6119,
    "source_url": "https://formulae.brew.sh/api/cask/dbx.json",
    "field": "analytics.install.90d.dbx",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "installs_30d": {
-   "value": 2133,
+   "value": 2119,
    "source_url": "https://formulae.brew.sh/api/cask/dbx.json",
    "field": "analytics.install.30d.dbx",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/dbx.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "stars": {
-   "value": 34191,
+   "value": 34302,
    "source_url": "https://api.github.com/repos/t8y2/dbx",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "license": {
    "value": "Apache-2.0",
    "source_url": "https://api.github.com/repos/t8y2/dbx",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "created_at": {
    "value": "2026-04-29",
    "source_url": "https://api.github.com/repos/t8y2/dbx",
    "field": "created_at",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "pushed_at": {
-   "value": "2026-12-21",
+   "value": "2026-12-22",
    "source_url": "https://api.github.com/repos/t8y2/dbx",
    "field": "pushed_at",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/t8y2/dbx",
    "field": "archived",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "releases": {
-   "value": 499,
+   "value": 500,
    "source_url": "https://api.github.com/repos/t8y2/dbx/releases?per_page=100",
-   "field": "count of releases",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "field": "count of the 500 releases read; more exist",
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "release_downloads": {
-   "value": 345307,
+   "value": 345234,
    "source_url": "https://api.github.com/repos/t8y2/dbx/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 100 releases",
-   "fetched_at": "2026-12-21T19:02:16Z",
+   "fetched_at": "2026-12-22T16:51:17Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
-   "value": "2026-12-21",
+   "value": "2026-12-22",
    "source_url": "https://api.github.com/repos/t8y2/dbx/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "oldest_release_seen": {
-   "value": "2026-04-29",
+   "value": "2026-04-30",
    "source_url": "https://api.github.com/repos/t8y2/dbx/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "first_release": {
-   "value": "2026-04-29",
+   "value": null,
    "source_url": "https://api.github.com/repos/t8y2/dbx/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "release_months_12": {
    "value": 8,
    "source_url": "https://api.github.com/repos/t8y2/dbx/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://dbxio.com/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   }
  }
 }

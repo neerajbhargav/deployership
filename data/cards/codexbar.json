@@ -11,114 +11,114 @@
   "x": "steipete",
   "type": "User"
  },
- "fetched_at": "2026-12-21T19:02:16Z",
+ "fetched_at": "2026-12-22T16:51:17Z",
  "facts": {
   "installs_365d": {
-   "value": 43633,
+   "value": 43951,
    "source_url": "https://formulae.brew.sh/api/cask/codexbar.json",
    "field": "analytics.install.365d.codexbar",
-   "fetched_at": "2026-12-21T19:02:16Z",
+   "fetched_at": "2026-12-22T16:51:17Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 18414,
+   "value": 18554,
    "source_url": "https://formulae.brew.sh/api/cask/codexbar.json",
    "field": "analytics.install.90d.codexbar",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "installs_30d": {
-   "value": 11116,
+   "value": 11123,
    "source_url": "https://formulae.brew.sh/api/cask/codexbar.json",
    "field": "analytics.install.30d.codexbar",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/codexbar.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "stars": {
-   "value": 23861,
+   "value": 23876,
    "source_url": "https://api.github.com/repos/steipete/CodexBar",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "license": {
    "value": "MIT",
    "source_url": "https://api.github.com/repos/steipete/CodexBar",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "created_at": {
    "value": "2025-11-16",
    "source_url": "https://api.github.com/repos/steipete/CodexBar",
    "field": "created_at",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "pushed_at": {
-   "value": "2026-12-21",
+   "value": "2026-12-22",
    "source_url": "https://api.github.com/repos/steipete/CodexBar",
    "field": "pushed_at",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/steipete/CodexBar",
    "field": "archived",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "releases": {
-   "value": 159,
+   "value": 160,
    "source_url": "https://api.github.com/repos/steipete/CodexBar/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "release_downloads": {
-   "value": 2157691,
+   "value": 2152698,
    "source_url": "https://api.github.com/repos/steipete/CodexBar/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 100 releases",
-   "fetched_at": "2026-12-21T19:02:16Z",
+   "fetched_at": "2026-12-22T16:51:17Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
-   "value": "2026-12-13",
+   "value": "2026-12-22",
    "source_url": "https://api.github.com/repos/steipete/CodexBar/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "oldest_release_seen": {
    "value": "2025-11-16",
    "source_url": "https://api.github.com/repos/steipete/CodexBar/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "first_release": {
    "value": "2025-11-16",
    "source_url": "https://api.github.com/repos/steipete/CodexBar/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "release_months_12": {
    "value": 12,
    "source_url": "https://api.github.com/repos/steipete/CodexBar/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://codexbar.app/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   },
   "sparkle": {
    "value": {
-    "version": "0.87.0",
-    "date": "2026-12-13"
+    "version": "0.88.0",
+    "date": "2026-12-22"
    },
-   "source_url": "https://github.com/steipete/CodexBar/releases/download/v0.87.0/appcast.xml",
+   "source_url": "https://github.com/steipete/CodexBar/releases/download/v0.88.0/appcast.xml",
    "field": "newest item: version, pubDate",
-   "fetched_at": "2026-12-21T19:02:16Z"
+   "fetched_at": "2026-12-22T16:51:17Z"
   }
  }
 }
