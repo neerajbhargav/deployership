@@ -11,105 +11,105 @@
   "x": "openRA",
   "type": "Organization"
  },
- "fetched_at": "2026-12-22T16:51:17Z",
+ "fetched_at": "2026-12-23T16:40:01Z",
  "facts": {
   "installs_365d": {
-   "value": 2205,
+   "value": 2209,
    "source_url": "https://formulae.brew.sh/api/cask/openra.json",
    "field": "analytics.install.365d.openra",
-   "fetched_at": "2026-12-22T16:51:17Z",
+   "fetched_at": "2026-12-23T16:40:01Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 489,
+   "value": 497,
    "source_url": "https://formulae.brew.sh/api/cask/openra.json",
    "field": "analytics.install.90d.openra",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "installs_30d": {
-   "value": 116,
+   "value": 126,
    "source_url": "https://formulae.brew.sh/api/cask/openra.json",
    "field": "analytics.install.30d.openra",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/openra.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "stars": {
-   "value": 18000,
+   "value": 18005,
    "source_url": "https://api.github.com/repos/OpenRA/OpenRA",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "license": {
    "value": "GPL-3.0",
    "source_url": "https://api.github.com/repos/OpenRA/OpenRA",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "created_at": {
    "value": "2010-10-04",
    "source_url": "https://api.github.com/repos/OpenRA/OpenRA",
    "field": "created_at",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "pushed_at": {
    "value": "2026-12-20",
    "source_url": "https://api.github.com/repos/OpenRA/OpenRA",
    "field": "pushed_at",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/OpenRA/OpenRA",
    "field": "archived",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "releases": {
    "value": 100,
    "source_url": "https://api.github.com/repos/OpenRA/OpenRA/releases?per_page=100",
    "field": "count of the 100 releases read; more exist",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "release_downloads": {
-   "value": 4017601,
+   "value": 4019214,
    "source_url": "https://api.github.com/repos/OpenRA/OpenRA/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 100 releases",
-   "fetched_at": "2026-12-22T16:51:17Z",
+   "fetched_at": "2026-12-23T16:40:01Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2025-03-30",
    "source_url": "https://api.github.com/repos/OpenRA/OpenRA/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "oldest_release_seen": {
    "value": "2014-02-07",
    "source_url": "https://api.github.com/repos/OpenRA/OpenRA/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "first_release": {
    "value": null,
    "source_url": "https://api.github.com/repos/OpenRA/OpenRA/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "release_months_12": {
    "value": 0,
    "source_url": "https://api.github.com/repos/OpenRA/OpenRA/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://www.openra.net/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   }
  }
 }

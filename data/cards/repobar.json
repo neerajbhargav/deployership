@@ -11,114 +11,114 @@
   "x": "steipete",
   "type": "User"
  },
- "fetched_at": "2026-12-22T16:51:17Z",
+ "fetched_at": "2026-12-23T16:40:01Z",
  "facts": {
   "installs_365d": {
-   "value": 1868,
+   "value": 1970,
    "source_url": "https://formulae.brew.sh/api/cask/repobar.json",
    "field": "analytics.install.365d.repobar",
-   "fetched_at": "2026-12-22T16:51:17Z",
+   "fetched_at": "2026-12-23T16:40:01Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 461,
+   "value": 562,
    "source_url": "https://formulae.brew.sh/api/cask/repobar.json",
    "field": "analytics.install.90d.repobar",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "installs_30d": {
-   "value": 246,
+   "value": 343,
    "source_url": "https://formulae.brew.sh/api/cask/repobar.json",
    "field": "analytics.install.30d.repobar",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/repobar.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "stars": {
    "value": 2240,
    "source_url": "https://api.github.com/repos/steipete/RepoBar",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "license": {
    "value": "MIT",
    "source_url": "https://api.github.com/repos/steipete/RepoBar",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "created_at": {
    "value": "2025-11-24",
    "source_url": "https://api.github.com/repos/steipete/RepoBar",
    "field": "created_at",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "pushed_at": {
-   "value": "2026-12-22",
+   "value": "2026-12-23",
    "source_url": "https://api.github.com/repos/steipete/RepoBar",
    "field": "pushed_at",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/steipete/RepoBar",
    "field": "archived",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "releases": {
-   "value": 41,
+   "value": 43,
    "source_url": "https://api.github.com/repos/steipete/RepoBar/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "release_downloads": {
-   "value": 40176,
+   "value": 40483,
    "source_url": "https://api.github.com/repos/steipete/RepoBar/releases?per_page=100",
-   "field": "assets[].download_count, app files only, latest 41 releases",
-   "fetched_at": "2026-12-22T16:51:17Z",
+   "field": "assets[].download_count, app files only, latest 43 releases",
+   "fetched_at": "2026-12-23T16:40:01Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
-   "value": "2026-12-22",
+   "value": "2026-12-23",
    "source_url": "https://api.github.com/repos/steipete/RepoBar/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "oldest_release_seen": {
    "value": "2025-12-31",
    "source_url": "https://api.github.com/repos/steipete/RepoBar/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "first_release": {
    "value": "2025-12-31",
    "source_url": "https://api.github.com/repos/steipete/RepoBar/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "release_months_12": {
    "value": 9,
    "source_url": "https://api.github.com/repos/steipete/RepoBar/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://repobar.app/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "sparkle": {
    "value": {
-    "version": "0.12.0",
-    "date": "2026-12-22"
+    "version": "0.13.1",
+    "date": "2026-12-23"
    },
-   "source_url": "https://github.com/steipete/RepoBar/releases/download/v0.12.0/appcast.xml",
+   "source_url": "https://github.com/steipete/RepoBar/releases/download/v0.13.1/appcast.xml",
    "field": "newest item: version, pubDate",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   }
  }
 }

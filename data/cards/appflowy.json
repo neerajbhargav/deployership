@@ -11,114 +11,114 @@
   "x": null,
   "type": "Organization"
  },
- "fetched_at": "2026-12-22T16:51:17Z",
+ "fetched_at": "2026-12-23T16:40:01Z",
  "facts": {
   "installs_365d": {
-   "value": 2108,
+   "value": 2143,
    "source_url": "https://formulae.brew.sh/api/cask/appflowy.json",
    "field": "analytics.install.365d.appflowy",
-   "fetched_at": "2026-12-22T16:51:17Z",
+   "fetched_at": "2026-12-23T16:40:01Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 950,
+   "value": 982,
    "source_url": "https://formulae.brew.sh/api/cask/appflowy.json",
    "field": "analytics.install.90d.appflowy",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "installs_30d": {
-   "value": 515,
+   "value": 544,
    "source_url": "https://formulae.brew.sh/api/cask/appflowy.json",
    "field": "analytics.install.30d.appflowy",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/appflowy.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "stars": {
-   "value": 80782,
+   "value": 80826,
    "source_url": "https://api.github.com/repos/AppFlowy-IO/AppFlowy",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "license": {
    "value": "AGPL-3.0",
    "source_url": "https://api.github.com/repos/AppFlowy-IO/AppFlowy",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "created_at": {
    "value": "2021-06-16",
    "source_url": "https://api.github.com/repos/AppFlowy-IO/AppFlowy",
    "field": "created_at",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "pushed_at": {
-   "value": "2026-12-11",
+   "value": "2026-12-23",
    "source_url": "https://api.github.com/repos/AppFlowy-IO/AppFlowy",
    "field": "pushed_at",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/AppFlowy-IO/AppFlowy",
    "field": "archived",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "releases": {
    "value": 100,
    "source_url": "https://api.github.com/repos/AppFlowy-IO/AppFlowy/releases?per_page=100",
    "field": "count of the 100 releases read; more exist",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "release_downloads": {
-   "value": 983765,
+   "value": 983349,
    "source_url": "https://api.github.com/repos/AppFlowy-IO/AppFlowy/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 100 releases",
-   "fetched_at": "2026-12-22T16:51:17Z",
+   "fetched_at": "2026-12-23T16:40:01Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
-   "value": "2026-12-11",
+   "value": "2026-12-23",
    "source_url": "https://api.github.com/repos/AppFlowy-IO/AppFlowy/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "oldest_release_seen": {
-   "value": "2024-02-02",
+   "value": "2024-02-03",
    "source_url": "https://api.github.com/repos/AppFlowy-IO/AppFlowy/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "first_release": {
    "value": null,
    "source_url": "https://api.github.com/repos/AppFlowy-IO/AppFlowy/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "release_months_12": {
    "value": 12,
    "source_url": "https://api.github.com/repos/AppFlowy-IO/AppFlowy/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://www.appflowy.io/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   },
   "sparkle": {
    "value": {
-    "version": "0.15.3",
-    "date": "2026-12-11"
+    "version": "0.16.0",
+    "date": "2026-12-23"
    },
-   "source_url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.3/appcast-linux-x86_64.xml",
+   "source_url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/appcast-linux-x86_64.xml",
    "field": "newest item: version, pubDate",
-   "fetched_at": "2026-12-22T16:51:17Z"
+   "fetched_at": "2026-12-23T16:40:01Z"
   }
  }
 }
