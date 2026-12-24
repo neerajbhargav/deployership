@@ -11,105 +11,105 @@
   "x": "pavlobu",
   "type": "User"
  },
- "fetched_at": "2026-12-23T16:40:01Z",
+ "fetched_at": "2026-12-24T16:33:01Z",
  "facts": {
   "installs_365d": {
-   "value": 1759,
+   "value": 1769,
    "source_url": "https://formulae.brew.sh/api/cask/deskreen.json",
    "field": "analytics.install.365d.deskreen",
-   "fetched_at": "2026-12-23T16:40:01Z",
+   "fetched_at": "2026-12-24T16:33:01Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 691,
+   "value": 698,
    "source_url": "https://formulae.brew.sh/api/cask/deskreen.json",
    "field": "analytics.install.90d.deskreen",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "installs_30d": {
-   "value": 221,
+   "value": 230,
    "source_url": "https://formulae.brew.sh/api/cask/deskreen.json",
    "field": "analytics.install.30d.deskreen",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/deskreen.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "stars": {
-   "value": 21986,
+   "value": 21994,
    "source_url": "https://api.github.com/repos/pavlobu/deskreen",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "license": {
    "value": "AGPL-3.0",
    "source_url": "https://api.github.com/repos/pavlobu/deskreen",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "created_at": {
    "value": "2020-08-08",
    "source_url": "https://api.github.com/repos/pavlobu/deskreen",
    "field": "created_at",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "pushed_at": {
    "value": "2026-07-08",
    "source_url": "https://api.github.com/repos/pavlobu/deskreen",
    "field": "pushed_at",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/pavlobu/deskreen",
    "field": "archived",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "releases": {
    "value": 5,
    "source_url": "https://api.github.com/repos/pavlobu/deskreen/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "release_downloads": {
-   "value": 315520,
+   "value": 316614,
    "source_url": "https://api.github.com/repos/pavlobu/deskreen/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 5 releases",
-   "fetched_at": "2026-12-23T16:40:01Z",
+   "fetched_at": "2026-12-24T16:33:01Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-07-08",
    "source_url": "https://api.github.com/repos/pavlobu/deskreen/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "oldest_release_seen": {
    "value": "2026-01-25",
    "source_url": "https://api.github.com/repos/pavlobu/deskreen/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "first_release": {
    "value": "2026-01-25",
    "source_url": "https://api.github.com/repos/pavlobu/deskreen/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "release_months_12": {
    "value": 4,
    "source_url": "https://api.github.com/repos/pavlobu/deskreen/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://deskreen.com/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   }
  }
 }

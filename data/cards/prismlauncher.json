@@ -11,105 +11,105 @@
   "x": null,
   "type": "Organization"
  },
- "fetched_at": "2026-12-23T16:40:01Z",
+ "fetched_at": "2026-12-24T16:33:01Z",
  "facts": {
   "installs_365d": {
-   "value": 12867,
+   "value": 12957,
    "source_url": "https://formulae.brew.sh/api/cask/prismlauncher.json",
    "field": "analytics.install.365d.prismlauncher",
-   "fetched_at": "2026-12-23T16:40:01Z",
+   "fetched_at": "2026-12-24T16:33:01Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 4530,
+   "value": 4611,
    "source_url": "https://formulae.brew.sh/api/cask/prismlauncher.json",
    "field": "analytics.install.90d.prismlauncher",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "installs_30d": {
-   "value": 2052,
+   "value": 2137,
    "source_url": "https://formulae.brew.sh/api/cask/prismlauncher.json",
    "field": "analytics.install.30d.prismlauncher",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/prismlauncher.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "stars": {
-   "value": 11463,
+   "value": 11473,
    "source_url": "https://api.github.com/repos/PrismLauncher/PrismLauncher",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "license": {
    "value": "GPL-3.0",
    "source_url": "https://api.github.com/repos/PrismLauncher/PrismLauncher",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "created_at": {
    "value": "2022-10-17",
    "source_url": "https://api.github.com/repos/PrismLauncher/PrismLauncher",
    "field": "created_at",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "pushed_at": {
    "value": "2026-12-23",
    "source_url": "https://api.github.com/repos/PrismLauncher/PrismLauncher",
    "field": "pushed_at",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/PrismLauncher/PrismLauncher",
    "field": "archived",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "releases": {
    "value": 36,
    "source_url": "https://api.github.com/repos/PrismLauncher/PrismLauncher/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "release_downloads": {
-   "value": 14290048,
+   "value": 14316641,
    "source_url": "https://api.github.com/repos/PrismLauncher/PrismLauncher/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 36 releases",
-   "fetched_at": "2026-12-23T16:40:01Z",
+   "fetched_at": "2026-12-24T16:33:01Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-12-01",
    "source_url": "https://api.github.com/repos/PrismLauncher/PrismLauncher/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "oldest_release_seen": {
    "value": "2022-10-19",
    "source_url": "https://api.github.com/repos/PrismLauncher/PrismLauncher/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "first_release": {
    "value": "2022-10-19",
    "source_url": "https://api.github.com/repos/PrismLauncher/PrismLauncher/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "release_months_12": {
    "value": 5,
    "source_url": "https://api.github.com/repos/PrismLauncher/PrismLauncher/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://prismlauncher.org/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   }
  }
 }

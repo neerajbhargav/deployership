@@ -11,105 +11,105 @@
   "x": null,
   "type": "Organization"
  },
- "fetched_at": "2026-12-23T16:40:01Z",
+ "fetched_at": "2026-12-24T16:33:01Z",
  "facts": {
   "installs_365d": {
-   "value": 7763,
+   "value": 8121,
    "source_url": "https://formulae.brew.sh/api/cask/agentsview.json",
    "field": "analytics.install.365d.agentsview",
-   "fetched_at": "2026-12-23T16:40:01Z",
+   "fetched_at": "2026-12-24T16:33:01Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 3230,
+   "value": 3566,
    "source_url": "https://formulae.brew.sh/api/cask/agentsview.json",
    "field": "analytics.install.90d.agentsview",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "installs_30d": {
-   "value": 2402,
+   "value": 2569,
    "source_url": "https://formulae.brew.sh/api/cask/agentsview.json",
    "field": "analytics.install.30d.agentsview",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/agentsview.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "stars": {
-   "value": 6777,
+   "value": 6784,
    "source_url": "https://api.github.com/repos/kenn-io/agentsview",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "license": {
    "value": "MIT",
    "source_url": "https://api.github.com/repos/kenn-io/agentsview",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "created_at": {
    "value": "2026-02-19",
    "source_url": "https://api.github.com/repos/kenn-io/agentsview",
    "field": "created_at",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "pushed_at": {
-   "value": "2026-12-23",
+   "value": "2026-12-24",
    "source_url": "https://api.github.com/repos/kenn-io/agentsview",
    "field": "pushed_at",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/kenn-io/agentsview",
    "field": "archived",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "releases": {
    "value": 91,
    "source_url": "https://api.github.com/repos/kenn-io/agentsview/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "release_downloads": {
-   "value": 85629,
+   "value": 86341,
    "source_url": "https://api.github.com/repos/kenn-io/agentsview/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 91 releases",
-   "fetched_at": "2026-12-23T16:40:01Z",
+   "fetched_at": "2026-12-24T16:33:01Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-12-22",
    "source_url": "https://api.github.com/repos/kenn-io/agentsview/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "oldest_release_seen": {
    "value": "2026-02-21",
    "source_url": "https://api.github.com/repos/kenn-io/agentsview/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "first_release": {
    "value": "2026-02-21",
    "source_url": "https://api.github.com/repos/kenn-io/agentsview/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "release_months_12": {
    "value": 10,
    "source_url": "https://api.github.com/repos/kenn-io/agentsview/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://www.agentsview.io/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   }
  }
 }

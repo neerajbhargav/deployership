@@ -11,105 +11,105 @@
   "x": null,
   "type": "Organization"
  },
- "fetched_at": "2026-12-23T16:40:01Z",
+ "fetched_at": "2026-12-24T16:33:01Z",
  "facts": {
   "installs_365d": {
-   "value": 2072,
+   "value": 2088,
    "source_url": "https://formulae.brew.sh/api/cask/vcmi.json",
    "field": "analytics.install.365d.vcmi",
-   "fetched_at": "2026-12-23T16:40:01Z",
+   "fetched_at": "2026-12-24T16:33:01Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 788,
+   "value": 790,
    "source_url": "https://formulae.brew.sh/api/cask/vcmi.json",
    "field": "analytics.install.90d.vcmi",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "installs_30d": {
-   "value": 173,
+   "value": 186,
    "source_url": "https://formulae.brew.sh/api/cask/vcmi.json",
    "field": "analytics.install.30d.vcmi",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/vcmi.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "stars": {
-   "value": 6111,
+   "value": 6113,
    "source_url": "https://api.github.com/repos/vcmi/vcmi",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "license": {
    "value": "GPL-2.0",
    "source_url": "https://api.github.com/repos/vcmi/vcmi",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "created_at": {
    "value": "2014-04-06",
    "source_url": "https://api.github.com/repos/vcmi/vcmi",
    "field": "created_at",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "pushed_at": {
-   "value": "2026-12-23",
+   "value": "2026-12-24",
    "source_url": "https://api.github.com/repos/vcmi/vcmi",
    "field": "pushed_at",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/vcmi/vcmi",
    "field": "archived",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "releases": {
    "value": 41,
    "source_url": "https://api.github.com/repos/vcmi/vcmi/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "release_downloads": {
-   "value": 300665,
+   "value": 301400,
    "source_url": "https://api.github.com/repos/vcmi/vcmi/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 41 releases",
-   "fetched_at": "2026-12-23T16:40:01Z",
+   "fetched_at": "2026-12-24T16:33:01Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-08-15",
    "source_url": "https://api.github.com/repos/vcmi/vcmi/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "oldest_release_seen": {
    "value": "2014-07-01",
    "source_url": "https://api.github.com/repos/vcmi/vcmi/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "first_release": {
    "value": "2014-07-01",
    "source_url": "https://api.github.com/repos/vcmi/vcmi/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "release_months_12": {
    "value": 5,
    "source_url": "https://api.github.com/repos/vcmi/vcmi/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://vcmi.eu/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-23T16:40:01Z"
+   "fetched_at": "2026-12-24T16:33:01Z"
   }
  }
 }
