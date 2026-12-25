@@ -11,105 +11,105 @@
   "x": "objective_see",
   "type": "User"
  },
- "fetched_at": "2026-12-24T16:33:01Z",
+ "fetched_at": "2026-12-25T16:37:42Z",
  "facts": {
   "installs_365d": {
-   "value": 6360,
+   "value": 6403,
    "source_url": "https://formulae.brew.sh/api/cask/knockknock.json",
    "field": "analytics.install.365d.knockknock",
-   "fetched_at": "2026-12-24T16:33:01Z",
+   "fetched_at": "2026-12-25T16:37:42Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 2050,
+   "value": 2083,
    "source_url": "https://formulae.brew.sh/api/cask/knockknock.json",
    "field": "analytics.install.90d.knockknock",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "installs_30d": {
-   "value": 690,
+   "value": 725,
    "source_url": "https://formulae.brew.sh/api/cask/knockknock.json",
    "field": "analytics.install.30d.knockknock",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/knockknock.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "stars": {
-   "value": 866,
+   "value": 867,
    "source_url": "https://api.github.com/repos/objective-see/KnockKnock",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "license": {
    "value": "GPL-3.0",
    "source_url": "https://api.github.com/repos/objective-see/KnockKnock",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "created_at": {
    "value": "2021-02-01",
    "source_url": "https://api.github.com/repos/objective-see/KnockKnock",
    "field": "created_at",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "pushed_at": {
    "value": "2026-09-15",
    "source_url": "https://api.github.com/repos/objective-see/KnockKnock",
    "field": "pushed_at",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/objective-see/KnockKnock",
    "field": "archived",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "releases": {
    "value": 19,
    "source_url": "https://api.github.com/repos/objective-see/KnockKnock/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "release_downloads": {
-   "value": 1246223,
+   "value": 1247856,
    "source_url": "https://api.github.com/repos/objective-see/KnockKnock/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 19 releases",
-   "fetched_at": "2026-12-24T16:33:01Z",
+   "fetched_at": "2026-12-25T16:37:42Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-09-15",
    "source_url": "https://api.github.com/repos/objective-see/KnockKnock/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "oldest_release_seen": {
    "value": "2021-02-26",
    "source_url": "https://api.github.com/repos/objective-see/KnockKnock/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "first_release": {
    "value": "2021-02-26",
    "source_url": "https://api.github.com/repos/objective-see/KnockKnock/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "release_months_12": {
    "value": 2,
    "source_url": "https://api.github.com/repos/objective-see/KnockKnock/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://objective-see.org/products/knockknock.html",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   }
  }
 }

@@ -11,105 +11,105 @@
   "x": "folo_is",
   "type": "Organization"
  },
- "fetched_at": "2026-12-24T16:33:01Z",
+ "fetched_at": "2026-12-25T16:37:42Z",
  "facts": {
   "installs_365d": {
-   "value": 1378,
+   "value": 1377,
    "source_url": "https://formulae.brew.sh/api/cask/folo.json",
    "field": "analytics.install.365d.folo",
-   "fetched_at": "2026-12-24T16:33:01Z",
+   "fetched_at": "2026-12-25T16:37:42Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 379,
+   "value": 383,
    "source_url": "https://formulae.brew.sh/api/cask/folo.json",
    "field": "analytics.install.90d.folo",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "installs_30d": {
-   "value": 177,
+   "value": 178,
    "source_url": "https://formulae.brew.sh/api/cask/folo.json",
    "field": "analytics.install.30d.folo",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/folo.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "stars": {
-   "value": 39558,
+   "value": 39569,
    "source_url": "https://api.github.com/repos/RSSNext/Folo",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "license": {
    "value": "AGPL-3.0",
    "source_url": "https://api.github.com/repos/RSSNext/Folo",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "created_at": {
    "value": "2024-04-08",
    "source_url": "https://api.github.com/repos/RSSNext/Folo",
    "field": "created_at",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "pushed_at": {
-   "value": "2026-12-21",
+   "value": "2026-12-25",
    "source_url": "https://api.github.com/repos/RSSNext/Folo",
    "field": "pushed_at",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/RSSNext/Folo",
    "field": "archived",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "releases": {
    "value": 100,
    "source_url": "https://api.github.com/repos/RSSNext/Folo/releases?per_page=100",
    "field": "count of the 100 releases read; more exist",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "release_downloads": {
-   "value": 630876,
+   "value": 631198,
    "source_url": "https://api.github.com/repos/RSSNext/Folo/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 100 releases",
-   "fetched_at": "2026-12-24T16:33:01Z",
+   "fetched_at": "2026-12-25T16:37:42Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-12-11",
    "source_url": "https://api.github.com/repos/RSSNext/Folo/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "oldest_release_seen": {
    "value": "2024-11-09",
    "source_url": "https://api.github.com/repos/RSSNext/Folo/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "first_release": {
    "value": null,
    "source_url": "https://api.github.com/repos/RSSNext/Folo/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "release_months_12": {
    "value": 11,
    "source_url": "https://api.github.com/repos/RSSNext/Folo/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://folo.is/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   }
  }
 }

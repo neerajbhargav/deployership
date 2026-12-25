@@ -11,105 +11,105 @@
   "x": null,
   "type": "Organization"
  },
- "fetched_at": "2026-12-24T16:33:01Z",
+ "fetched_at": "2026-12-25T16:37:42Z",
  "facts": {
   "installs_365d": {
-   "value": 36875,
+   "value": 37769,
    "source_url": "https://formulae.brew.sh/api/cask/thaw.json",
    "field": "analytics.install.365d.thaw",
-   "fetched_at": "2026-12-24T16:33:01Z",
+   "fetched_at": "2026-12-25T16:37:42Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 10620,
+   "value": 11396,
    "source_url": "https://formulae.brew.sh/api/cask/thaw.json",
    "field": "analytics.install.90d.thaw",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "installs_30d": {
-   "value": 4467,
+   "value": 5287,
    "source_url": "https://formulae.brew.sh/api/cask/thaw.json",
    "field": "analytics.install.30d.thaw",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/thaw.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "stars": {
-   "value": 13398,
+   "value": 13408,
    "source_url": "https://api.github.com/repos/thaw-app/Thaw",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "license": {
    "value": "GPL-3.0",
    "source_url": "https://api.github.com/repos/thaw-app/Thaw",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "created_at": {
    "value": "2026-01-29",
    "source_url": "https://api.github.com/repos/thaw-app/Thaw",
    "field": "created_at",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "pushed_at": {
-   "value": "2026-12-24",
+   "value": "2026-12-25",
    "source_url": "https://api.github.com/repos/thaw-app/Thaw",
    "field": "pushed_at",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/thaw-app/Thaw",
    "field": "archived",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "releases": {
    "value": 107,
    "source_url": "https://api.github.com/repos/thaw-app/Thaw/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "release_downloads": {
-   "value": 347816,
+   "value": 350377,
    "source_url": "https://api.github.com/repos/thaw-app/Thaw/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 100 releases",
-   "fetched_at": "2026-12-24T16:33:01Z",
+   "fetched_at": "2026-12-25T16:37:42Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-12-23",
    "source_url": "https://api.github.com/repos/thaw-app/Thaw/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "oldest_release_seen": {
    "value": "2026-01-30",
    "source_url": "https://api.github.com/repos/thaw-app/Thaw/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "first_release": {
    "value": "2026-01-30",
    "source_url": "https://api.github.com/repos/thaw-app/Thaw/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "release_months_12": {
    "value": 5,
    "source_url": "https://api.github.com/repos/thaw-app/Thaw/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://github.com/thaw-app/Thaw/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   }
  }
 }

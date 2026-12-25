@@ -11,105 +11,105 @@
   "x": "nodeful",
   "type": "Organization"
  },
- "fetched_at": "2026-12-24T16:33:01Z",
+ "fetched_at": "2026-12-25T16:37:42Z",
  "facts": {
   "installs_365d": {
-   "value": 5898,
+   "value": 5936,
    "source_url": "https://formulae.brew.sh/api/cask/eqmac.json",
    "field": "analytics.install.365d.eqmac",
-   "fetched_at": "2026-12-24T16:33:01Z",
+   "fetched_at": "2026-12-25T16:37:42Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 1912,
+   "value": 1933,
    "source_url": "https://formulae.brew.sh/api/cask/eqmac.json",
    "field": "analytics.install.90d.eqmac",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "installs_30d": {
-   "value": 640,
+   "value": 668,
    "source_url": "https://formulae.brew.sh/api/cask/eqmac.json",
    "field": "analytics.install.30d.eqmac",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/eqmac.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "stars": {
    "value": 6860,
    "source_url": "https://api.github.com/repos/bitgapp/eqMac",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "license": {
    "value": "Apache-2.0",
    "source_url": "https://api.github.com/repos/bitgapp/eqMac",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "created_at": {
    "value": "2017-07-23",
    "source_url": "https://api.github.com/repos/bitgapp/eqMac",
    "field": "created_at",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "pushed_at": {
    "value": "2026-09-19",
    "source_url": "https://api.github.com/repos/bitgapp/eqMac",
    "field": "pushed_at",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/bitgapp/eqMac",
    "field": "archived",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "releases": {
    "value": 53,
    "source_url": "https://api.github.com/repos/bitgapp/eqMac/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "release_downloads": {
-   "value": 2648676,
+   "value": 2650480,
    "source_url": "https://api.github.com/repos/bitgapp/eqMac/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 53 releases",
-   "fetched_at": "2026-12-24T16:33:01Z",
+   "fetched_at": "2026-12-25T16:37:42Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-09-19",
    "source_url": "https://api.github.com/repos/bitgapp/eqMac/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "oldest_release_seen": {
    "value": "2017-12-02",
    "source_url": "https://api.github.com/repos/bitgapp/eqMac/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "first_release": {
    "value": "2017-12-02",
    "source_url": "https://api.github.com/repos/bitgapp/eqMac/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "release_months_12": {
    "value": 2,
    "source_url": "https://api.github.com/repos/bitgapp/eqMac/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://eqmac.app/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   }
  }
 }

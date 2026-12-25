@@ -11,105 +11,105 @@
   "x": "Jason_Young1231",
   "type": "User"
  },
- "fetched_at": "2026-12-24T16:33:01Z",
+ "fetched_at": "2026-12-25T16:37:42Z",
  "facts": {
   "installs_365d": {
-   "value": 146672,
+   "value": 148191,
    "source_url": "https://formulae.brew.sh/api/cask/cc-switch.json",
    "field": "analytics.install.365d.cc-switch",
-   "fetched_at": "2026-12-24T16:33:01Z",
+   "fetched_at": "2026-12-25T16:37:42Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 36533,
+   "value": 37949,
    "source_url": "https://formulae.brew.sh/api/cask/cc-switch.json",
    "field": "analytics.install.90d.cc-switch",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "installs_30d": {
-   "value": 21524,
+   "value": 22444,
    "source_url": "https://formulae.brew.sh/api/cask/cc-switch.json",
    "field": "analytics.install.30d.cc-switch",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/cc-switch.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "stars": {
-   "value": 163766,
+   "value": 164031,
    "source_url": "https://api.github.com/repos/farion1231/cc-switch",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "license": {
    "value": "MIT",
    "source_url": "https://api.github.com/repos/farion1231/cc-switch",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "created_at": {
    "value": "2025-08-04",
    "source_url": "https://api.github.com/repos/farion1231/cc-switch",
    "field": "created_at",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "pushed_at": {
-   "value": "2026-12-24",
+   "value": "2026-12-25",
    "source_url": "https://api.github.com/repos/farion1231/cc-switch",
    "field": "pushed_at",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/farion1231/cc-switch",
    "field": "archived",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "releases": {
-   "value": 117,
+   "value": 118,
    "source_url": "https://api.github.com/repos/farion1231/cc-switch/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "release_downloads": {
-   "value": 14458928,
+   "value": 14507246,
    "source_url": "https://api.github.com/repos/farion1231/cc-switch/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 100 releases",
-   "fetched_at": "2026-12-24T16:33:01Z",
+   "fetched_at": "2026-12-25T16:37:42Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
-   "value": "2026-12-23",
+   "value": "2026-12-25",
    "source_url": "https://api.github.com/repos/farion1231/cc-switch/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "oldest_release_seen": {
    "value": "2025-08-22",
    "source_url": "https://api.github.com/repos/farion1231/cc-switch/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "first_release": {
    "value": "2025-08-22",
    "source_url": "https://api.github.com/repos/farion1231/cc-switch/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "release_months_12": {
    "value": 12,
    "source_url": "https://api.github.com/repos/farion1231/cc-switch/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://github.com/farion1231/cc-switch",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-24T16:33:01Z"
+   "fetched_at": "2026-12-25T16:37:42Z"
   }
  }
 }
