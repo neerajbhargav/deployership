@@ -11,105 +11,105 @@
   "x": "EMQTech",
   "type": "Organization"
  },
- "fetched_at": "2026-12-26T15:43:29Z",
+ "fetched_at": "2026-12-27T16:15:53Z",
  "facts": {
   "installs_365d": {
-   "value": 4577,
+   "value": 4688,
    "source_url": "https://formulae.brew.sh/api/cask/mqttx.json",
    "field": "analytics.install.365d.mqttx",
-   "fetched_at": "2026-12-26T15:43:29Z",
+   "fetched_at": "2026-12-27T16:15:53Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 1808,
+   "value": 1914,
    "source_url": "https://formulae.brew.sh/api/cask/mqttx.json",
    "field": "analytics.install.90d.mqttx",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   },
   "installs_30d": {
-   "value": 1016,
+   "value": 1116,
    "source_url": "https://formulae.brew.sh/api/cask/mqttx.json",
    "field": "analytics.install.30d.mqttx",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/mqttx.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   },
   "stars": {
-   "value": 5129,
+   "value": 5130,
    "source_url": "https://api.github.com/repos/emqx/MQTTX",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   },
   "license": {
    "value": "Apache-2.0",
    "source_url": "https://api.github.com/repos/emqx/MQTTX",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   },
   "created_at": {
    "value": "2019-05-24",
    "source_url": "https://api.github.com/repos/emqx/MQTTX",
    "field": "created_at",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   },
   "pushed_at": {
    "value": "2026-12-25",
    "source_url": "https://api.github.com/repos/emqx/MQTTX",
    "field": "pushed_at",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/emqx/MQTTX",
    "field": "archived",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   },
   "releases": {
    "value": 64,
    "source_url": "https://api.github.com/repos/emqx/MQTTX/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   },
   "release_downloads": {
-   "value": 746468,
+   "value": 748895,
    "source_url": "https://api.github.com/repos/emqx/MQTTX/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 64 releases",
-   "fetched_at": "2026-12-26T15:43:29Z",
+   "fetched_at": "2026-12-27T16:15:53Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-12-23",
    "source_url": "https://api.github.com/repos/emqx/MQTTX/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   },
   "oldest_release_seen": {
    "value": "2019-11-11",
    "source_url": "https://api.github.com/repos/emqx/MQTTX/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   },
   "first_release": {
    "value": "2019-11-11",
    "source_url": "https://api.github.com/repos/emqx/MQTTX/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   },
   "release_months_12": {
    "value": 4,
    "source_url": "https://api.github.com/repos/emqx/MQTTX/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://mqttx.app/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   }
  }
 }

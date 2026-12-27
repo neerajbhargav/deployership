@@ -11,105 +11,105 @@
   "x": null,
   "type": "Organization"
  },
- "fetched_at": "2026-12-26T15:43:29Z",
+ "fetched_at": "2026-12-27T16:15:53Z",
  "facts": {
   "installs_365d": {
-   "value": 9703,
+   "value": 10001,
    "source_url": "https://formulae.brew.sh/api/cask/thaw@beta.json",
    "field": "analytics.install.365d.thaw@beta",
-   "fetched_at": "2026-12-26T15:43:29Z",
+   "fetched_at": "2026-12-27T16:15:53Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 7118,
+   "value": 7397,
    "source_url": "https://formulae.brew.sh/api/cask/thaw@beta.json",
    "field": "analytics.install.90d.thaw@beta",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   },
   "installs_30d": {
-   "value": 3463,
+   "value": 3715,
    "source_url": "https://formulae.brew.sh/api/cask/thaw@beta.json",
    "field": "analytics.install.30d.thaw@beta",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/thaw@beta.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   },
   "stars": {
-   "value": 13414,
+   "value": 13431,
    "source_url": "https://api.github.com/repos/thaw-app/Thaw",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   },
   "license": {
    "value": "GPL-3.0",
    "source_url": "https://api.github.com/repos/thaw-app/Thaw",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   },
   "created_at": {
    "value": "2026-01-29",
    "source_url": "https://api.github.com/repos/thaw-app/Thaw",
    "field": "created_at",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   },
   "pushed_at": {
-   "value": "2026-12-26",
+   "value": "2026-12-27",
    "source_url": "https://api.github.com/repos/thaw-app/Thaw",
    "field": "pushed_at",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/thaw-app/Thaw",
    "field": "archived",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   },
   "releases": {
-   "value": 108,
+   "value": 109,
    "source_url": "https://api.github.com/repos/thaw-app/Thaw/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   },
   "release_downloads": {
-   "value": 352717,
+   "value": 355227,
    "source_url": "https://api.github.com/repos/thaw-app/Thaw/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 100 releases",
-   "fetched_at": "2026-12-26T15:43:29Z",
+   "fetched_at": "2026-12-27T16:15:53Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
-   "value": "2026-12-26",
+   "value": "2026-12-27",
    "source_url": "https://api.github.com/repos/thaw-app/Thaw/releases?per_page=100",
    "field": "max published_at, prereleases included (channel cask)",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   },
   "oldest_release_seen": {
    "value": "2026-01-30",
    "source_url": "https://api.github.com/repos/thaw-app/Thaw/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   },
   "first_release": {
    "value": "2026-01-30",
    "source_url": "https://api.github.com/repos/thaw-app/Thaw/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   },
   "release_months_12": {
    "value": 11,
    "source_url": "https://api.github.com/repos/thaw-app/Thaw/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases included (channel cask)",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://www.getthaw.app/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-26T15:43:29Z"
+   "fetched_at": "2026-12-27T16:15:53Z"
   }
  }
 }
