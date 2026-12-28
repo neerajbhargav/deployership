@@ -11,105 +11,105 @@
   "x": "momenbassel",
   "type": "User"
  },
- "fetched_at": "2026-12-27T16:15:53Z",
+ "fetched_at": "2026-12-28T20:03:54Z",
  "facts": {
   "installs_365d": {
-   "value": 27332,
+   "value": 27718,
    "source_url": "https://formulae.brew.sh/api/cask/puremac.json",
    "field": "analytics.install.365d.puremac",
-   "fetched_at": "2026-12-27T16:15:53Z",
+   "fetched_at": "2026-12-28T20:03:54Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 14144,
+   "value": 14471,
    "source_url": "https://formulae.brew.sh/api/cask/puremac.json",
    "field": "analytics.install.90d.puremac",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "installs_30d": {
-   "value": 8469,
+   "value": 8743,
    "source_url": "https://formulae.brew.sh/api/cask/puremac.json",
    "field": "analytics.install.30d.puremac",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/puremac.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "stars": {
-   "value": 8947,
+   "value": 8982,
    "source_url": "https://api.github.com/repos/momenbasel/PureMac",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "license": {
    "value": "MIT",
    "source_url": "https://api.github.com/repos/momenbasel/PureMac",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "created_at": {
    "value": "2026-04-08",
    "source_url": "https://api.github.com/repos/momenbasel/PureMac",
    "field": "created_at",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "pushed_at": {
-   "value": "2026-12-27",
+   "value": "2026-12-28",
    "source_url": "https://api.github.com/repos/momenbasel/PureMac",
    "field": "pushed_at",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/momenbasel/PureMac",
    "field": "archived",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "releases": {
    "value": 38,
    "source_url": "https://api.github.com/repos/momenbasel/PureMac/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "release_downloads": {
-   "value": 330751,
+   "value": 333720,
    "source_url": "https://api.github.com/repos/momenbasel/PureMac/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 38 releases",
-   "fetched_at": "2026-12-27T16:15:53Z",
+   "fetched_at": "2026-12-28T20:03:54Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-12-22",
    "source_url": "https://api.github.com/repos/momenbasel/PureMac/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "oldest_release_seen": {
    "value": "2026-04-08",
    "source_url": "https://api.github.com/repos/momenbasel/PureMac/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "first_release": {
    "value": "2026-04-08",
    "source_url": "https://api.github.com/repos/momenbasel/PureMac/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "release_months_12": {
    "value": 8,
    "source_url": "https://api.github.com/repos/momenbasel/PureMac/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://github.com/momenbasel/PureMac",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   }
  }
 }

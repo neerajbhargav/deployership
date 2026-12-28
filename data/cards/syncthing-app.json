@@ -11,105 +11,105 @@
   "x": null,
   "type": "Organization"
  },
- "fetched_at": "2026-12-27T16:15:53Z",
+ "fetched_at": "2026-12-28T20:03:54Z",
  "facts": {
   "installs_365d": {
-   "value": 19015,
+   "value": 19162,
    "source_url": "https://formulae.brew.sh/api/cask/syncthing-app.json",
    "field": "analytics.install.365d.syncthing-app",
-   "fetched_at": "2026-12-27T16:15:53Z",
+   "fetched_at": "2026-12-28T20:03:54Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 8057,
+   "value": 8173,
    "source_url": "https://formulae.brew.sh/api/cask/syncthing-app.json",
    "field": "analytics.install.90d.syncthing-app",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "installs_30d": {
-   "value": 4790,
+   "value": 4922,
    "source_url": "https://formulae.brew.sh/api/cask/syncthing-app.json",
    "field": "analytics.install.30d.syncthing-app",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/syncthing-app.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "stars": {
-   "value": 4115,
+   "value": 4121,
    "source_url": "https://api.github.com/repos/syncthing/syncthing-macos",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "license": {
    "value": "MIT",
    "source_url": "https://api.github.com/repos/syncthing/syncthing-macos",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "created_at": {
    "value": "2016-06-12",
    "source_url": "https://api.github.com/repos/syncthing/syncthing-macos",
    "field": "created_at",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "pushed_at": {
    "value": "2026-12-21",
    "source_url": "https://api.github.com/repos/syncthing/syncthing-macos",
    "field": "pushed_at",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/syncthing/syncthing-macos",
    "field": "archived",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "releases": {
    "value": 98,
    "source_url": "https://api.github.com/repos/syncthing/syncthing-macos/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "release_downloads": {
-   "value": 2172946,
+   "value": 2175852,
    "source_url": "https://api.github.com/repos/syncthing/syncthing-macos/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 98 releases",
-   "fetched_at": "2026-12-27T16:15:53Z",
+   "fetched_at": "2026-12-28T20:03:54Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-12-10",
    "source_url": "https://api.github.com/repos/syncthing/syncthing-macos/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "oldest_release_seen": {
    "value": "2016-06-12",
    "source_url": "https://api.github.com/repos/syncthing/syncthing-macos/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "first_release": {
    "value": "2016-06-12",
    "source_url": "https://api.github.com/repos/syncthing/syncthing-macos/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "release_months_12": {
    "value": 4,
    "source_url": "https://api.github.com/repos/syncthing/syncthing-macos/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://syncthing.net/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   }
  }
 }

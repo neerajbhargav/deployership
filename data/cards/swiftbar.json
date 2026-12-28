@@ -11,105 +11,105 @@
   "x": null,
   "type": "Organization"
  },
- "fetched_at": "2026-12-27T16:15:53Z",
+ "fetched_at": "2026-12-28T20:03:54Z",
  "facts": {
   "installs_365d": {
-   "value": 36843,
+   "value": 36937,
    "source_url": "https://formulae.brew.sh/api/cask/swiftbar.json",
    "field": "analytics.install.365d.swiftbar",
-   "fetched_at": "2026-12-27T16:15:53Z",
+   "fetched_at": "2026-12-28T20:03:54Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 12581,
+   "value": 12553,
    "source_url": "https://formulae.brew.sh/api/cask/swiftbar.json",
    "field": "analytics.install.90d.swiftbar",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "installs_30d": {
-   "value": 3447,
+   "value": 3430,
    "source_url": "https://formulae.brew.sh/api/cask/swiftbar.json",
    "field": "analytics.install.30d.swiftbar",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/swiftbar.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "stars": {
-   "value": 4918,
+   "value": 4920,
    "source_url": "https://api.github.com/repos/swiftbar/SwiftBar",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "license": {
    "value": "MIT",
    "source_url": "https://api.github.com/repos/swiftbar/SwiftBar",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "created_at": {
    "value": "2020-10-25",
    "source_url": "https://api.github.com/repos/swiftbar/SwiftBar",
    "field": "created_at",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "pushed_at": {
-   "value": "2026-11-08",
+   "value": "2026-12-28",
    "source_url": "https://api.github.com/repos/swiftbar/SwiftBar",
    "field": "pushed_at",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/swiftbar/SwiftBar",
    "field": "archived",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "releases": {
-   "value": 60,
+   "value": 62,
    "source_url": "https://api.github.com/repos/swiftbar/SwiftBar/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "release_downloads": {
-   "value": 289725,
+   "value": 290744,
    "source_url": "https://api.github.com/repos/swiftbar/SwiftBar/releases?per_page=100",
-   "field": "assets[].download_count, app files only, latest 60 releases",
-   "fetched_at": "2026-12-27T16:15:53Z",
+   "field": "assets[].download_count, app files only, latest 62 releases",
+   "fetched_at": "2026-12-28T20:03:54Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-08-11",
    "source_url": "https://api.github.com/repos/swiftbar/SwiftBar/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "oldest_release_seen": {
    "value": "2020-11-05",
    "source_url": "https://api.github.com/repos/swiftbar/SwiftBar/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "first_release": {
    "value": "2020-11-05",
    "source_url": "https://api.github.com/repos/swiftbar/SwiftBar/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "release_months_12": {
    "value": 1,
    "source_url": "https://api.github.com/repos/swiftbar/SwiftBar/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://swiftbar.app/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-27T16:15:53Z"
+   "fetched_at": "2026-12-28T20:03:54Z"
   }
  }
 }
