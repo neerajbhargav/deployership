@@ -7,7 +7,9 @@ import { SITE } from "./site";
 import "./globals.css";
 
 const serif = Bodoni_Moda({ subsets: ["latin"], axes: ["opsz"], variable: "--font-serif" });
-const sans = Zen_Kaku_Gothic_New({ subsets: ["latin"], weight: ["400", "500", "700"], variable: "--font-sans" });
+// No preload: Google labels only the last slices of this Japanese family, so next/font takes 239 of its files for Latin.
+// Preloading them all held back the first text on every page.
+const sans = Zen_Kaku_Gothic_New({ subsets: ["latin"], weight: ["400", "500", "700"], variable: "--font-sans", preload: false });
 const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-mono" });
 
 const description = "Cards for what you build, from the ideas you never shipped to the apps people install. Every finish and every number is earned from public evidence.";
