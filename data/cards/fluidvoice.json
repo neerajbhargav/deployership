@@ -11,105 +11,105 @@
   "x": "FluidVoiceApp",
   "type": "User"
  },
- "fetched_at": "2026-12-28T20:03:54Z",
+ "fetched_at": "2026-12-29T17:19:02Z",
  "facts": {
   "installs_365d": {
-   "value": 16551,
+   "value": 16820,
    "source_url": "https://formulae.brew.sh/api/cask/fluidvoice.json",
    "field": "analytics.install.365d.fluidvoice",
-   "fetched_at": "2026-12-28T20:03:54Z",
+   "fetched_at": "2026-12-29T17:19:02Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 5973,
+   "value": 6199,
    "source_url": "https://formulae.brew.sh/api/cask/fluidvoice.json",
    "field": "analytics.install.90d.fluidvoice",
-   "fetched_at": "2026-12-28T20:03:54Z"
+   "fetched_at": "2026-12-29T17:19:02Z"
   },
   "installs_30d": {
-   "value": 2685,
+   "value": 2915,
    "source_url": "https://formulae.brew.sh/api/cask/fluidvoice.json",
    "field": "analytics.install.30d.fluidvoice",
-   "fetched_at": "2026-12-28T20:03:54Z"
+   "fetched_at": "2026-12-29T17:19:02Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/fluidvoice.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-28T20:03:54Z"
+   "fetched_at": "2026-12-29T17:19:02Z"
   },
   "stars": {
-   "value": 13873,
+   "value": 13893,
    "source_url": "https://api.github.com/repos/altic-dev/FluidVoice",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-28T20:03:54Z"
+   "fetched_at": "2026-12-29T17:19:02Z"
   },
   "license": {
    "value": "GPL-3.0",
    "source_url": "https://api.github.com/repos/altic-dev/FluidVoice",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-28T20:03:54Z"
+   "fetched_at": "2026-12-29T17:19:02Z"
   },
   "created_at": {
    "value": "2025-09-21",
    "source_url": "https://api.github.com/repos/altic-dev/FluidVoice",
    "field": "created_at",
-   "fetched_at": "2026-12-28T20:03:54Z"
+   "fetched_at": "2026-12-29T17:19:02Z"
   },
   "pushed_at": {
-   "value": "2026-12-28",
+   "value": "2026-12-29",
    "source_url": "https://api.github.com/repos/altic-dev/FluidVoice",
    "field": "pushed_at",
-   "fetched_at": "2026-12-28T20:03:54Z"
+   "fetched_at": "2026-12-29T17:19:02Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/altic-dev/FluidVoice",
    "field": "archived",
-   "fetched_at": "2026-12-28T20:03:54Z"
+   "fetched_at": "2026-12-29T17:19:02Z"
   },
   "releases": {
    "value": 69,
    "source_url": "https://api.github.com/repos/altic-dev/FluidVoice/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-28T20:03:54Z"
+   "fetched_at": "2026-12-29T17:19:02Z"
   },
   "release_downloads": {
-   "value": 316665,
+   "value": 318431,
    "source_url": "https://api.github.com/repos/altic-dev/FluidVoice/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 69 releases",
-   "fetched_at": "2026-12-28T20:03:54Z",
+   "fetched_at": "2026-12-29T17:19:02Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-12-26",
    "source_url": "https://api.github.com/repos/altic-dev/FluidVoice/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-28T20:03:54Z"
+   "fetched_at": "2026-12-29T17:19:02Z"
   },
   "oldest_release_seen": {
    "value": "2025-09-22",
    "source_url": "https://api.github.com/repos/altic-dev/FluidVoice/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-28T20:03:54Z"
+   "fetched_at": "2026-12-29T17:19:02Z"
   },
   "first_release": {
    "value": "2025-09-22",
    "source_url": "https://api.github.com/repos/altic-dev/FluidVoice/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-28T20:03:54Z"
+   "fetched_at": "2026-12-29T17:19:02Z"
   },
   "release_months_12": {
    "value": 12,
    "source_url": "https://api.github.com/repos/altic-dev/FluidVoice/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-28T20:03:54Z"
+   "fetched_at": "2026-12-29T17:19:02Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://altic.dev/fluid",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-28T20:03:54Z"
+   "fetched_at": "2026-12-29T17:19:02Z"
   }
  }
 }
