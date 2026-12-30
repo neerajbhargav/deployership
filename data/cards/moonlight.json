@@ -11,105 +11,105 @@
   "x": null,
   "type": "Organization"
  },
- "fetched_at": "2026-12-29T17:19:02Z",
+ "fetched_at": "2026-12-30T17:03:14Z",
  "facts": {
   "installs_365d": {
-   "value": 20951,
+   "value": 21201,
    "source_url": "https://formulae.brew.sh/api/cask/moonlight.json",
    "field": "analytics.install.365d.moonlight",
-   "fetched_at": "2026-12-29T17:19:02Z",
+   "fetched_at": "2026-12-30T17:03:14Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 9660,
+   "value": 9869,
    "source_url": "https://formulae.brew.sh/api/cask/moonlight.json",
    "field": "analytics.install.90d.moonlight",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   },
   "installs_30d": {
-   "value": 4247,
+   "value": 4421,
    "source_url": "https://formulae.brew.sh/api/cask/moonlight.json",
    "field": "analytics.install.30d.moonlight",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/moonlight.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   },
   "stars": {
-   "value": 20598,
+   "value": 20620,
    "source_url": "https://api.github.com/repos/moonlight-stream/moonlight-qt",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   },
   "license": {
    "value": "GPL-3.0",
    "source_url": "https://api.github.com/repos/moonlight-stream/moonlight-qt",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   },
   "created_at": {
    "value": "2018-04-28",
    "source_url": "https://api.github.com/repos/moonlight-stream/moonlight-qt",
    "field": "created_at",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   },
   "pushed_at": {
    "value": "2026-12-29",
    "source_url": "https://api.github.com/repos/moonlight-stream/moonlight-qt",
    "field": "pushed_at",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/moonlight-stream/moonlight-qt",
    "field": "archived",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   },
   "releases": {
    "value": 49,
    "source_url": "https://api.github.com/repos/moonlight-stream/moonlight-qt/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   },
   "release_downloads": {
-   "value": 11692704,
+   "value": 11712456,
    "source_url": "https://api.github.com/repos/moonlight-stream/moonlight-qt/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 49 releases",
-   "fetched_at": "2026-12-29T17:19:02Z",
+   "fetched_at": "2026-12-30T17:03:14Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-10-04",
    "source_url": "https://api.github.com/repos/moonlight-stream/moonlight-qt/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   },
   "oldest_release_seen": {
    "value": "2018-07-28",
    "source_url": "https://api.github.com/repos/moonlight-stream/moonlight-qt/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   },
   "first_release": {
    "value": "2018-07-28",
    "source_url": "https://api.github.com/repos/moonlight-stream/moonlight-qt/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   },
   "release_months_12": {
    "value": 1,
    "source_url": "https://api.github.com/repos/moonlight-stream/moonlight-qt/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://moonlight-stream.org/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   }
  }
 }

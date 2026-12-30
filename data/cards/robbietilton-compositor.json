@@ -11,114 +11,114 @@
   "x": null,
   "type": "User"
  },
- "fetched_at": "2026-12-29T17:19:02Z",
+ "fetched_at": "2026-12-30T17:03:14Z",
  "facts": {
   "installs_365d": {
-   "value": 5715,
+   "value": 5812,
    "source_url": "https://formulae.brew.sh/api/cask/robbietilton-compositor.json",
    "field": "analytics.install.365d.robbietilton-compositor",
-   "fetched_at": "2026-12-29T17:19:02Z",
+   "fetched_at": "2026-12-30T17:03:14Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 5379,
+   "value": 5412,
    "source_url": "https://formulae.brew.sh/api/cask/robbietilton-compositor.json",
    "field": "analytics.install.90d.robbietilton-compositor",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   },
   "installs_30d": {
-   "value": 2397,
+   "value": 2394,
    "source_url": "https://formulae.brew.sh/api/cask/robbietilton-compositor.json",
    "field": "analytics.install.30d.robbietilton-compositor",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/robbietilton-compositor.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   },
   "stars": {
-   "value": 19510,
+   "value": 19527,
    "source_url": "https://api.github.com/repos/robbietilton/Compositor",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   },
   "license": {
    "value": "MIT",
    "source_url": "https://api.github.com/repos/robbietilton/Compositor",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   },
   "created_at": {
    "value": "2026-09-16",
    "source_url": "https://api.github.com/repos/robbietilton/Compositor",
    "field": "created_at",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   },
   "pushed_at": {
-   "value": "2026-12-29",
+   "value": "2026-12-30",
    "source_url": "https://api.github.com/repos/robbietilton/Compositor",
    "field": "pushed_at",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/robbietilton/Compositor",
    "field": "archived",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   },
   "releases": {
-   "value": 97,
+   "value": 99,
    "source_url": "https://api.github.com/repos/robbietilton/Compositor/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   },
   "release_downloads": {
-   "value": 178994,
+   "value": 180455,
    "source_url": "https://api.github.com/repos/robbietilton/Compositor/releases?per_page=100",
-   "field": "assets[].download_count, app files only, latest 97 releases",
-   "fetched_at": "2026-12-29T17:19:02Z",
+   "field": "assets[].download_count, app files only, latest 99 releases",
+   "fetched_at": "2026-12-30T17:03:14Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
-   "value": "2026-12-25",
+   "value": "2026-12-30",
    "source_url": "https://api.github.com/repos/robbietilton/Compositor/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   },
   "oldest_release_seen": {
    "value": "2026-09-16",
    "source_url": "https://api.github.com/repos/robbietilton/Compositor/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   },
   "first_release": {
    "value": "2026-09-16",
    "source_url": "https://api.github.com/repos/robbietilton/Compositor/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   },
   "release_months_12": {
    "value": 3,
    "source_url": "https://api.github.com/repos/robbietilton/Compositor/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://robbietilton.com/compositor",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   },
   "sparkle": {
    "value": {
-    "version": "2.2.1",
-    "date": "2026-12-25"
+    "version": "2.3.1",
+    "date": "2026-12-30"
    },
    "source_url": "https://raw.githubusercontent.com/robbietilton/Compositor/main/appcast.xml",
    "field": "newest item: version, pubDate",
-   "fetched_at": "2026-12-29T17:19:02Z"
+   "fetched_at": "2026-12-30T17:03:14Z"
   }
  }
 }
