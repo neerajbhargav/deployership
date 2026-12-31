@@ -11,105 +11,105 @@
   "x": null,
   "type": "User"
  },
- "fetched_at": "2026-12-30T17:03:14Z",
+ "fetched_at": "2026-12-31T17:15:19Z",
  "facts": {
   "installs_365d": {
-   "value": 3823,
+   "value": 3996,
    "source_url": "https://formulae.brew.sh/api/cask/rio.json",
    "field": "analytics.install.365d.rio",
-   "fetched_at": "2026-12-30T17:03:14Z",
+   "fetched_at": "2026-12-31T17:15:19Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 1360,
+   "value": 1543,
    "source_url": "https://formulae.brew.sh/api/cask/rio.json",
    "field": "analytics.install.90d.rio",
-   "fetched_at": "2026-12-30T17:03:14Z"
+   "fetched_at": "2026-12-31T17:15:19Z"
   },
   "installs_30d": {
-   "value": 755,
+   "value": 937,
    "source_url": "https://formulae.brew.sh/api/cask/rio.json",
    "field": "analytics.install.30d.rio",
-   "fetched_at": "2026-12-30T17:03:14Z"
+   "fetched_at": "2026-12-31T17:15:19Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/rio.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-30T17:03:14Z"
+   "fetched_at": "2026-12-31T17:15:19Z"
   },
   "stars": {
-   "value": 7875,
+   "value": 7877,
    "source_url": "https://api.github.com/repos/raphamorim/rio",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-30T17:03:14Z"
+   "fetched_at": "2026-12-31T17:15:19Z"
   },
   "license": {
    "value": "MIT",
    "source_url": "https://api.github.com/repos/raphamorim/rio",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-30T17:03:14Z"
+   "fetched_at": "2026-12-31T17:15:19Z"
   },
   "created_at": {
    "value": "2022-10-05",
    "source_url": "https://api.github.com/repos/raphamorim/rio",
    "field": "created_at",
-   "fetched_at": "2026-12-30T17:03:14Z"
+   "fetched_at": "2026-12-31T17:15:19Z"
   },
   "pushed_at": {
-   "value": "2026-12-29",
+   "value": "2026-12-30",
    "source_url": "https://api.github.com/repos/raphamorim/rio",
    "field": "pushed_at",
-   "fetched_at": "2026-12-30T17:03:14Z"
+   "fetched_at": "2026-12-31T17:15:19Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/raphamorim/rio",
    "field": "archived",
-   "fetched_at": "2026-12-30T17:03:14Z"
+   "fetched_at": "2026-12-31T17:15:19Z"
   },
   "releases": {
    "value": 100,
    "source_url": "https://api.github.com/repos/raphamorim/rio/releases?per_page=100",
    "field": "count of the 100 releases read; more exist",
-   "fetched_at": "2026-12-30T17:03:14Z"
+   "fetched_at": "2026-12-31T17:15:19Z"
   },
   "release_downloads": {
-   "value": 289352,
+   "value": 290512,
    "source_url": "https://api.github.com/repos/raphamorim/rio/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 100 releases",
-   "fetched_at": "2026-12-30T17:03:14Z",
+   "fetched_at": "2026-12-31T17:15:19Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-12-29",
    "source_url": "https://api.github.com/repos/raphamorim/rio/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-30T17:03:14Z"
+   "fetched_at": "2026-12-31T17:15:19Z"
   },
   "oldest_release_seen": {
    "value": "2024-09-07",
    "source_url": "https://api.github.com/repos/raphamorim/rio/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-30T17:03:14Z"
+   "fetched_at": "2026-12-31T17:15:19Z"
   },
   "first_release": {
    "value": null,
    "source_url": "https://api.github.com/repos/raphamorim/rio/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-30T17:03:14Z"
+   "fetched_at": "2026-12-31T17:15:19Z"
   },
   "release_months_12": {
    "value": 8,
    "source_url": "https://api.github.com/repos/raphamorim/rio/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-30T17:03:14Z"
+   "fetched_at": "2026-12-31T17:15:19Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://github.com/raphamorim/rio/",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-30T17:03:14Z"
+   "fetched_at": "2026-12-31T17:15:19Z"
   }
  }
 }
