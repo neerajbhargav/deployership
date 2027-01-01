@@ -11,105 +11,105 @@
   "x": "vorssaint",
   "type": "User"
  },
- "fetched_at": "2026-12-31T17:15:19Z",
+ "fetched_at": "2027-01-01T17:29:01Z",
  "facts": {
   "installs_365d": {
-   "value": 67727,
+   "value": 68215,
    "source_url": "https://formulae.brew.sh/api/cask/vorssaint.json",
    "field": "analytics.install.365d.vorssaint",
-   "fetched_at": "2026-12-31T17:15:19Z",
+   "fetched_at": "2027-01-01T17:29:01Z",
    "note": "install events, not people"
   },
   "installs_90d": {
-   "value": 41866,
+   "value": 41229,
    "source_url": "https://formulae.brew.sh/api/cask/vorssaint.json",
    "field": "analytics.install.90d.vorssaint",
-   "fetched_at": "2026-12-31T17:15:19Z"
+   "fetched_at": "2027-01-01T17:29:01Z"
   },
   "installs_30d": {
-   "value": 17188,
+   "value": 17416,
    "source_url": "https://formulae.brew.sh/api/cask/vorssaint.json",
    "field": "analytics.install.30d.vorssaint",
-   "fetched_at": "2026-12-31T17:15:19Z"
+   "fetched_at": "2027-01-01T17:29:01Z"
   },
   "cask_deprecated": {
    "value": false,
    "source_url": "https://formulae.brew.sh/api/cask/vorssaint.json",
    "field": "deprecated or disabled",
-   "fetched_at": "2026-12-31T17:15:19Z"
+   "fetched_at": "2027-01-01T17:29:01Z"
   },
   "stars": {
-   "value": 40637,
+   "value": 40690,
    "source_url": "https://api.github.com/repos/vorssaint/vorssaint-utils",
    "field": "stargazers_count",
-   "fetched_at": "2026-12-31T17:15:19Z"
+   "fetched_at": "2027-01-01T17:29:01Z"
   },
   "license": {
    "value": "GPL-3.0",
    "source_url": "https://api.github.com/repos/vorssaint/vorssaint-utils",
    "field": "license.spdx_id",
-   "fetched_at": "2026-12-31T17:15:19Z"
+   "fetched_at": "2027-01-01T17:29:01Z"
   },
   "created_at": {
    "value": "2026-06-12",
    "source_url": "https://api.github.com/repos/vorssaint/vorssaint-utils",
    "field": "created_at",
-   "fetched_at": "2026-12-31T17:15:19Z"
+   "fetched_at": "2027-01-01T17:29:01Z"
   },
   "pushed_at": {
-   "value": "2026-12-21",
+   "value": "2026-12-31",
    "source_url": "https://api.github.com/repos/vorssaint/vorssaint-utils",
    "field": "pushed_at",
-   "fetched_at": "2026-12-31T17:15:19Z"
+   "fetched_at": "2027-01-01T17:29:01Z"
   },
   "archived": {
    "value": false,
    "source_url": "https://api.github.com/repos/vorssaint/vorssaint-utils",
    "field": "archived",
-   "fetched_at": "2026-12-31T17:15:19Z"
+   "fetched_at": "2027-01-01T17:29:01Z"
   },
   "releases": {
    "value": 98,
    "source_url": "https://api.github.com/repos/vorssaint/vorssaint-utils/releases?per_page=100",
    "field": "count of releases",
-   "fetched_at": "2026-12-31T17:15:19Z"
+   "fetched_at": "2027-01-01T17:29:01Z"
   },
   "release_downloads": {
-   "value": 2032385,
+   "value": 2042412,
    "source_url": "https://api.github.com/repos/vorssaint/vorssaint-utils/releases?per_page=100",
    "field": "assets[].download_count, app files only, latest 98 releases",
-   "fetched_at": "2026-12-31T17:15:19Z",
+   "fetched_at": "2027-01-01T17:29:01Z",
    "note": "installers only; may include auto-updates; not unique users"
   },
   "latest_release": {
    "value": "2026-12-21",
    "source_url": "https://api.github.com/repos/vorssaint/vorssaint-utils/releases?per_page=100",
    "field": "max published_at, prereleases left out",
-   "fetched_at": "2026-12-31T17:15:19Z"
+   "fetched_at": "2027-01-01T17:29:01Z"
   },
   "oldest_release_seen": {
    "value": "2026-06-12",
    "source_url": "https://api.github.com/repos/vorssaint/vorssaint-utils/releases?per_page=100",
    "field": "min published_at of the releases read",
-   "fetched_at": "2026-12-31T17:15:19Z"
+   "fetched_at": "2027-01-01T17:29:01Z"
   },
   "first_release": {
    "value": "2026-06-12",
    "source_url": "https://api.github.com/repos/vorssaint/vorssaint-utils/releases?per_page=100",
    "field": "min published_at, all releases read",
-   "fetched_at": "2026-12-31T17:15:19Z"
+   "fetched_at": "2027-01-01T17:29:01Z"
   },
   "release_months_12": {
-   "value": 6,
+   "value": 7,
    "source_url": "https://api.github.com/repos/vorssaint/vorssaint-utils/releases?per_page=100",
    "field": "calendar months with a release, of the 12 complete months, prereleases left out",
-   "fetched_at": "2026-12-31T17:15:19Z"
+   "fetched_at": "2027-01-01T17:29:01Z"
   },
   "homepage_status": {
    "value": 200,
    "source_url": "https://github.com/vorssaint/vorssaint-utils",
    "field": "HTTP status (HEAD, then GET)",
-   "fetched_at": "2026-12-31T17:15:19Z"
+   "fetched_at": "2027-01-01T17:29:01Z"
   }
  }
 }
